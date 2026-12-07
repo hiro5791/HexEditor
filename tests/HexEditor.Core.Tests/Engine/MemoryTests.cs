@@ -96,6 +96,18 @@ public sealed class MemoryTests
     }
 
     [Fact]
+    public void A_timer_tick_that_runs_after_dispose_does_nothing()
+    {
+        // タイマーを止めても、すでに始まった呼び出しは止まらない。Dispose の後に来た呼び出しが、閉じた OS の通知のハンドルを
+        // 使って例外を出し、プロセスごと落ちていた (2026-12-07 の毎晩のテスト)。
+        var memory = new EngineMemory();
+        var monitor = new MemoryMonitor(memory, TimeSpan.FromHours(1));
+        monitor.Dispose();
+        monitor.Tick();
+        monitor.Dispose();
+    }
+
+    [Fact]
     public void RepeatedLowMemoryReportsAreCoalesced()
     {
         // OS の通知が数秒ごとに立っても、ログは間隔ごとに 1 回 (まとめた回数つき)。
