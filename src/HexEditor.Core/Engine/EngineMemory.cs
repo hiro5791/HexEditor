@@ -207,6 +207,8 @@ public sealed class MemoryMonitor : IDisposable
     private readonly EngineMemory _memory;
     private readonly ITimer _timer;
     private readonly SafeWaitHandle? _notification;
+    private readonly object _gate = new();
+    private bool _disposed;
     private bool _wasLow;
     private MemoryStatus _lastStatus;
 
@@ -238,37 +240,67 @@ public sealed class MemoryMonitor : IDisposable
         LowMemory?.Invoke(this, EventArgs.Empty);
     }
 
-    private void CheckLowMemory()
+    /// <summary>
+    /// タイマーの 1 回分 (テストからも呼ぶ)。タイマーを止めても、すでに始まった呼び出しは止まらないため、
+    /// <see cref="Dispose"/> の後の呼び出しは何もしない。前の呼び出しが終わっていなければ、その回は飛ばす。
+    /// </summary>
+    internal void Tick()
     {
-        // 立った時に 1 回だけ処理する。
-        bool low = _notification is not null && QueryMemoryResourceNotification(_notification, out bool state) && state;
-        if (low && !_wasLow)
+        bool overLimit;
+        bool becameLow;
+        if (!Monitor.TryEnter(_gate))
         {
-            SimulateLowMemory();
+            return;
         }
 
-        _wasLow = low;
-    }
+        try
+        {
+            if (_disposed)
+            {
+                return;
+            }
 
-    private void Tick()
-    {
-        MemoryStatus status = _memory.Enforce();
-        if (status == MemoryStatus.OverLimit && _lastStatus != MemoryStatus.OverLimit)
+            MemoryStatus status = _memory.Enforce();
+            overLimit = status == MemoryStatus.OverLimit && _lastStatus != MemoryStatus.OverLimit;
+            _lastStatus = status;
+
+            // OS の通知は、立った時に 1 回だけ処理する。
+            bool low = _notification is not null && QueryMemoryResourceNotification(_notification, out bool state) && state;
+            becameLow = low && !_wasLow;
+            _wasLow = low;
+        }
+        finally
+        {
+            Monitor.Exit(_gate);
+        }
+
+        // 通知の受け手が Dispose を呼んでもよいように、通知はロックの外で出す。
+        if (overLimit)
         {
             OverLimit?.Invoke(this, EventArgs.Empty);
         }
 
-        _lastStatus = status;
-        if (_notification is not null)
+        if (becameLow)
         {
-            CheckLowMemory();
+            SimulateLowMemory();
         }
     }
 
     public void Dispose()
     {
         _timer.Dispose();
-        _notification?.Dispose();
+
+        // 実行中の呼び出しが通知のハンドルを使い終わるのを待ってから閉じる。
+        lock (_gate)
+        {
+            if (_disposed)
+            {
+                return;
+            }
+
+            _disposed = true;
+            _notification?.Dispose();
+        }
     }
 
     private const int LowMemoryResourceNotification = 0;
