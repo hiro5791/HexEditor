@@ -457,4 +457,182 @@ public sealed class ManualCaptureTests
             await shots.TakeAsync(app, "nightsky", what + "。夜空 (手順 3〜7 はこの上にグレースケール。手順 9 は Hex の文字の読みやすさ)", settleMs: 1200);
         }
     }, TimeSpan.FromMinutes(15));
+
+    // ---- Word・Excel で見るもの (出力のファイルを作る。Office での確認は別のスクリプトで行う) ----
+
+    /// <summary>テスト用の保存先の選択の結果を差し替える。</summary>
+    private static Task SavePickerAsync(AppSession app, string path) =>
+        app.SendAsync("setHooks", new JsonObject { ["settings"] = new JsonObject { ["savePicker"] = path } });
+
+    private static async Task WaitFileAsync(AppSession app, string path, string what)
+    {
+        await app.WaitUntilAsync(() => Task.FromResult(File.Exists(path) && new FileInfo(path).Length > 0), Wait, what);
+        await app.WaitUntilAsync(async () => (await app.StateAsync())["activeOperations"]?.GetValue<int>() is null or 0, Wait, "the operations");
+        await app.IdleAsync();
+    }
+
+    private static string Notices(JsonObject state) =>
+        string.Join(" | ", state["notifications"]!.AsArray().Select(n => n!["message"]?.GetValue<string>() ?? string.Empty));
+
+    [CaptureFact]
+    public Task TC_EDIT_25_06() => CaptureAsync("TC-EDIT-25-06", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-EDIT-25-06");
+
+        // 準備: 0x05 に FF を入力する (変更されたバイト)。
+        await app.GoToAsync(5);
+        await app.TypeAsync("FF");
+        await app.IdleAsync();
+        JsonObject doc = await app.DocumentAsync();
+        shots.Note($"準備: 0x05 に FF を入力した。bytes[0..0x20]={Convert.ToHexString(await app.BytesAsync(0, 0x20))} undoCount={doc["undoCount"]}");
+
+        // 手順 1: Ctrl+E で 0、0x20 を選ぶ。
+        await EditCommandTests.SelectRangeAsync(app, "0", "0x20");
+        doc = await app.DocumentAsync();
+        shots.Note($"手順 1: 選択 start={doc["selectionStart"]} length={doc["selectionLength"]}");
+
+        // 手順 2〜4: Ctrl+Shift+C、HTML、色付けを含める、コピー。
+        shots.Note("手順 2: Ctrl+Shift+C → " + (await app.KeyAsync("C", ctrl: true, shift: true))["handledBy"]);
+        await app.WaitForAsync("CopyAsDialog");
+        await app.IdleAsync();
+        JsonArray items = (await app.SendAsync("listItems", new JsonObject { ["id"] = "CopyAs_Formats" }))["items"]!.AsArray();
+        int html = items.Select(i => i!["text"]!.GetValue<string>()).ToList().FindIndex(t => t.EndsWith("HTML", StringComparison.Ordinal));
+        Assert.True(html >= 0, items.ToJsonString());
+        await app.SendAsync("setSelectedIndex", new JsonObject { ["id"] = "CopyAs_Formats", ["index"] = html });
+        await app.IdleAsync();
+        await app.WaitForAsync("CopyAs_Colors");
+        await app.SendAsync("setChecked", new JsonObject { ["id"] = "CopyAs_Colors", ["value"] = true });
+        await app.IdleAsync();
+        shots.Note($"手順 3: 形式 [{html}] {items[html]!["text"]} を選び、CopyAs_Colors をオンにした。");
+        await shots.TakeAsync(app, "standard", "手順 3: コピーの形式のダイアログ (HTML、色付けを含める)");
+        string previewText = (await app.WaitForAsync("CopyAs_Preview")).Patterns.Value.Pattern.Value.Value ?? string.Empty;
+
+        // TextBox は改行を \r にするので、コピーの出力 (CopyFormatter は \r\n) に戻す。
+        string fragment = previewText.Replace("\r\n", "\r", StringComparison.Ordinal).Replace("\r", "\r\n", StringComparison.Ordinal);
+        shots.Note("注: プレビューの TextBox の値は改行が CR だけになっている (" + previewText.Count(c => c == (char)13) + " 個) ため、CRLF に戻して保存した (Core の TC-EDIT-25-05 は 2 行が CRLF で区切られることを確かめている)。");
+        await EditCommandTests.PressAsync(app);
+        JsonObject clip = await app.SendAsync("clipboard");
+        shots.Note("手順 4: コピー後のアプリの中のクリップボード (テスト用のビルドはシステムのクリップボードを使わない): formats=" + clip["formats"]?.ToJsonString());
+        File.WriteAllText(Path.Combine(Folder, "TC-EDIT-25-06-clipboard-text.txt"), clip["text"]?.GetValue<string>() ?? string.Empty, new System.Text.UTF8Encoding(false));
+        File.WriteAllText(Path.Combine(Folder, "TC-EDIT-25-06-fragment.html"), fragment, new System.Text.UTF8Encoding(false));
+        File.WriteAllText(Path.Combine(Folder, "TC-EDIT-25-06-cfhtml.txt"), HexEditor.Core.Clipboard.HtmlClipboard.Wrap(fragment), new System.Text.UTF8Encoding(false));
+        shots.Note("TC-EDIT-25-06-fragment.html: ダイアログのプレビュー (CopyAs_Preview。コピーと同じ WriteCopyAs の出力、先頭 4 KiB まで) の HTML の断片。長さ " + fragment.Length + " 文字。");
+        shots.Note("TC-EDIT-25-06-cfhtml.txt: 上の断片を、アプリが「HTML Format」に入れるのと同じ HtmlClipboard.Wrap で包んだもの (Word に貼るためにシステムのクリップボードに入れる中身)。");
+        shots.Note("TC-EDIT-25-06-clipboard-text.txt: コピーでアプリの中のクリップボードに入ったテキスト形式 (画面表示どおりのダンプ)。");
+    });
+
+    [CaptureFact]
+    public Task TC_FIND_21_04() => CaptureAsync("TC-FIND-21-04", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-FIND-21-04");
+        string csv = Path.Combine(Folder, "r.csv");
+        File.Delete(csv);
+        await SearchResultsTests.OpenFindAsync(app, 1, string.Empty, incremental: false);
+        JsonObject enc = await app.SendAsync("listItems", new JsonObject { ["id"] = "Find_Encoding" });
+        int utf8 = enc["items"]!.AsArray().Select(i => i!["text"]?.GetValue<string>() ?? string.Empty).ToList().FindIndex(t => t.StartsWith("UTF-8", StringComparison.Ordinal));
+        Assert.True(utf8 >= 0, enc.ToJsonString());
+        await app.SendAsync("setSelectedIndex", new JsonObject { ["id"] = "Find_Encoding", ["index"] = utf8 });
+        await app.UiaSetValueAsync("Find_Query", "日本");
+        await app.IdleAsync();
+        JsonObject kind = await app.SendAsync("listItems", new JsonObject { ["id"] = "Find_Kind" });
+        enc = await app.SendAsync("listItems", new JsonObject { ["id"] = "Find_Encoding" });
+        shots.Note($"手順 1〜2: 種類 [{kind["selectedIndex"]}] {kind["items"]![kind["selectedIndex"]!.GetValue<int>()]!["text"]}、文字コード [{enc["selectedIndex"]}] {enc["items"]![enc["selectedIndex"]!.GetValue<int>()]!["text"]}、検索欄「日本」");
+        await SearchResultsTests.FindAllAsync(app);
+        JsonObject results = await SearchResultsTests.WaitForResultsAsync(app, r => r["state"]?.GetValue<string>() == "Completed" && !r["running"]!.GetValue<bool>(), "the results");
+        shots.Note($"手順 3: Alt+Enter の結果 {results["count"]} 件。行: " + (await SearchResultsTests.ResultsAsync(app, 0, 50))["rows"]?.ToJsonString());
+        await SavePickerAsync(app, csv);
+        Assert.True((await app.SendAsync("execute", new JsonObject { ["id"] = "search.results.export" }))["executed"]!.GetValue<bool>());
+        await WaitFileAsync(app, csv, "r.csv");
+        shots.Note("手順 4: 結果一覧のエクスポート (コマンド search.results.export、保存先は r.csv) → " + csv + "。通知: " + Notices(await app.StateAsync()));
+        await shots.TakeAsync(app, "standard", "手順 4 の後の画面 (結果一覧)");
+    });
+
+    [CaptureFact]
+    public Task TC_INSP_30_03() => CaptureAsync("TC-INSP-30-03", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-INSP-30-03");
+        if (!await app.IsShownAsync("BookmarksPanel"))
+        {
+            await app.CommandAsync("Command_ToggleBookmarks");
+        }
+
+        await app.WaitForAsync("BookmarksPanel");
+        await app.IdleAsync();
+        JsonObject before = await app.SendAsync("bookmarks");
+        File.WriteAllText(Path.Combine(Folder, "TC-INSP-30-03-bookmarks-before.json"), before.ToJsonString(new System.Text.Json.JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping }), new System.Text.UTF8Encoding(false));
+        shots.Note($"手順 1 の前: ブックマーク {before["count"]} 件 → TC-INSP-30-03-bookmarks-before.json");
+        await shots.TakeAsync(app, "standard", "手順 1 の前: ブックマーク一覧");
+
+        string csv = Path.Combine(Folder, "bm.csv");
+        string done = csv + ".excel-done";
+        File.Delete(csv);
+        File.Delete(done);
+        await SavePickerAsync(app, csv);
+        Assert.True((await app.SendAsync("execute", new JsonObject { ["id"] = "file.exportBookmarks" }))["executed"]!.GetValue<bool>());
+        await WaitFileAsync(app, csv, "bm.csv");
+        File.Copy(csv, Path.Combine(Folder, "bm-exported.csv"), overwrite: true);
+        shots.Note("手順 1: エクスポート (コマンド file.exportBookmarks) → bm.csv (書き出した直後の写しは bm-exported.csv)。通知: " + Notices(await app.StateAsync()));
+
+        // 手順 2〜4 は Excel の操作 (別のスクリプト)。終わると bm.csv.excel-done ができる。
+        shots.Note("手順 2〜4: Excel のスクリプトの終了 (bm.csv.excel-done) を待つ。");
+        await app.WaitUntilAsync(() => Task.FromResult(File.Exists(done)), TimeSpan.FromMinutes(20), "the Excel step (bm.csv.excel-done)");
+        shots.Note("手順 2〜4: Excel のスクリプトが終わった: " + File.ReadAllText(done).Trim());
+
+        // 手順 5: インポート → 置き換える。
+        await app.SendAsync("setHooks", new JsonObject { ["settings"] = new JsonObject { ["openPicker"] = new JsonArray(csv) } });
+        await app.SendAsync("startCommand", new JsonObject { ["id"] = "file.importBookmarks" });
+        (await app.WaitForAsync("Bookmarks_ImportReplace")).Patterns.SelectionItem.Pattern.Select();
+        await app.IdleAsync();
+        await app.UiaInvokeAsync("Bookmarks_ImportOk");
+        await app.IdleAsync();
+        await Task.Delay(1000);
+        await app.IdleAsync();
+
+        // 手順 6: 一覧を見る。
+        JsonObject state = await app.StateAsync();
+        JsonObject after = await app.SendAsync("bookmarks");
+        File.WriteAllText(Path.Combine(Folder, "TC-INSP-30-03-bookmarks-after.json"), after.ToJsonString(new System.Text.Json.JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping }), new System.Text.UTF8Encoding(false));
+        shots.Note($"手順 5〜6: インポート (置き換える) の後: ブックマーク {after["count"]} 件 → TC-INSP-30-03-bookmarks-after.json");
+        shots.Note("InfoBar (通知): " + Notices(state));
+        await shots.TakeAsync(app, "standard", "手順 6: インポートの後のブックマーク一覧と InfoBar");
+    });
+
+    [CaptureFact]
+    public Task TC_TPL_25_03() => CaptureAsync("TC-TPL-25-03", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-TPL-25-03");
+        await TemplateUiTests.WaitTemplatesAsync(app);
+        string csv = Path.Combine(Folder, "tpl-ja.csv");
+        File.Delete(csv);
+        await SavePickerAsync(app, csv);
+        await app.SendAsync("startCommand", new JsonObject { ["id"] = "templates.export" });
+        FlaUI.Core.AutomationElements.AutomationElement format = await app.WaitForAsync("TplExport_Format");
+        await app.IdleAsync();
+        FlaUI.Core.AutomationElements.AutomationElement csvItem = format.FindFirstDescendant(cf => cf.ByName("CSV"))
+            ?? throw new InvalidOperationException("The CSV item was not found.");
+        csvItem.Patterns.SelectionItem.Pattern.Select();
+        await app.IdleAsync();
+        shots.Note("手順 1〜2: テンプレートの結果のエクスポート (コマンド templates.export) のダイアログで CSV を選んだ。");
+        await shots.TakeAsync(app, "standard", "手順 2: エクスポートのダイアログ (CSV)");
+        await app.SendAsync("dialogButton", new JsonObject { ["name"] = "PrimaryButton" });
+        await WaitFileAsync(app, csv, "tpl-ja.csv");
+        shots.Note("手順 3: 保存 → " + csv + "。通知: " + Notices(await app.StateAsync()));
+    });
+
+    [CaptureFact]
+    public Task TC_TOOL_10_03() => CaptureAsync("TC-TOOL-10-03", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-TOOL-10-03");
+        string rtf = Path.Combine(Folder, "dump.rtf");
+        File.Delete(rtf);
+        await app.SendAsync("startCommand", new JsonObject { ["id"] = "file.export" });
+        await app.WaitForDialogAsync("ExportDialog");
+        JsonObject state = await app.SendAsync("transfer", new JsonObject { ["format"] = "rtf", ["target"] = 0, ["path"] = rtf });
+        shots.Note("手順 1〜3: ファイル > エクスポート (file.export)、形式 rtf、保存先 dump.rtf。ダイアログの状態: format=" + state["format"] + " fields=" + state["fields"]?.ToJsonString() + " summary=" + state["summary"]);
+        File.WriteAllText(Path.Combine(Folder, "TC-TOOL-10-03-preview.txt"), state["preview"]?.GetValue<string>() ?? string.Empty, new System.Text.UTF8Encoding(false));
+        await shots.TakeAsync(app, "standard", "手順 2〜3: エクスポートのダイアログ (RTF)");
+        await app.SendAsync("dialogButton", new JsonObject { ["name"] = "PrimaryButton" });
+        await WaitFileAsync(app, rtf, "dump.rtf");
+        shots.Note("手順 4: エクスポート → " + rtf + " (" + new FileInfo(rtf).Length + " bytes)。通知: " + Notices(await app.StateAsync()));
+    });
 }

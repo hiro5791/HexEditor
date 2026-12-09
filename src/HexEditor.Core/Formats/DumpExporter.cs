@@ -201,7 +201,45 @@ public sealed class DumpExporter
         }
 
         _w.Write(table.Append('}').ToString());
-        _w.Write($"{_nl}\\f0\\fs{size} ");
+        _w.Write($"{_nl}{RtfPageSetup(size)}\\f0\\fs{size} ");
+    }
+
+    /// <summary>
+    /// 1 行が折り返されない用紙の設定 (TOOL-10 の仕様 2)。余白は 0.5 インチ。A4 縦の幅に収まらなければ A4 横にする。
+    /// 用紙を指定しない場合の大きさは開くソフトの既定 (Word は Letter) なので、狭い方の A4 縦で判定する。
+    /// </summary>
+    private string RtfPageSetup(int halfPoints)
+    {
+        const int Margin = 720; // twip (0.5 インチ)
+        // 等幅フォントの字幅は 0.6 em 前後 (Cascadia Mono 0.6、Consolas 0.55)。少し余裕を見る。
+        double charTwips = halfPoints / 2.0 * 20 * 0.62;
+        int needed = (int)Math.Ceiling(LineChars() * charTwips);
+        string margins = $"\\margl{Margin}\\margr{Margin}\\margt{Margin}\\margb{Margin}";
+        return needed <= 11906 - 2 * Margin ? margins + " " : $"\\paperw16838\\paperh11906\\landscape{margins} ";
+    }
+
+    /// <summary>1 行の文字数 (オフセット・Hex・テキストの各列と区切り)。</summary>
+    private int LineChars()
+    {
+        int perRow = _row.Length;
+        var widths = new List<int>();
+        if (_o.ShowOffset)
+        {
+            widths.Add(OffsetDigits);
+        }
+
+        if (_o.ShowHex)
+        {
+            widths.Add(HexWidth(perRow));
+        }
+
+        if (_o.ShowText)
+        {
+            widths.Add(perRow);
+        }
+
+        int sep = _o.Separator == DumpColumnSeparator.Bar ? 3 : 2;
+        return widths.Sum() + sep * Math.Max(0, widths.Count - 1);
     }
 
     // ---- 行 ----
@@ -334,7 +372,7 @@ public sealed class DumpExporter
     private int HexWidth(int cells)
     {
         int width = cells * 3 - (cells > 0 ? 1 : 0);
-        if (_o.GroupSize > 0 && cells > 0)
+        if (_o.GroupSize > 1 && cells > 0)
         {
             width += (cells - 1) / _o.GroupSize;
         }
@@ -369,7 +407,7 @@ public sealed class DumpExporter
             {
                 if (i > 0)
                 {
-                    _w.Write(_o.GroupSize > 0 && i % _o.GroupSize == 0 ? "  " : " ");
+                    _w.Write(_o.GroupSize > 1 && i % _o.GroupSize == 0 ? "  " : " ");
                 }
 
                 WriteCell(cells[i].Text, cells[i].Mark);

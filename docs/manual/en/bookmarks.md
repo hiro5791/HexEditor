@@ -123,7 +123,7 @@ These formats are available.
 | Format | Contents |
 | --- | --- |
 | HexEditor bookmarks (`.hexbm.json`) | Everything (groups, numbers, types, position expressions, comments) |
-| CSV | Start offset, length, name, color, group, comment. You can edit it in Excel |
+| CSV | Start offset, length, name, color, group, comment, number (1 to 9, empty if none). You can edit it in Excel |
 | wxHexEditor tags (XML) | Range, tag text, colors. Information that does not fit is dropped |
 
 When you import, choose **Add to the current bookmarks** or **Replace the current bookmarks**. If you type an expression such as `+0x200` in **Offset shift**, every bookmark is loaded that far away. Bookmarks that fall outside the document are not loaded. When it finishes, you are told how many were loaded and how many were skipped. If the file is not valid, the place and the reason are shown and nothing is loaded.

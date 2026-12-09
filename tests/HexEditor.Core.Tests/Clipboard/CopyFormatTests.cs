@@ -247,7 +247,7 @@ public sealed class CopyFormatTests
         Assert.Equal(utf8.Length, endHtml);
         Assert.Equal(fragment, System.Text.Encoding.UTF8.GetString(utf8, startFragment, endFragment - startFragment));
 
-        Assert.StartsWith("<pre style=\"font-family: 'Cascadia Mono', Consolas, monospace;\">", fragment);
+        Assert.StartsWith("<pre style=\"font-family: 'Cascadia Mono', Consolas, monospace; font-size: 9pt;\">", fragment);
         Assert.EndsWith("</pre>", fragment);
         Assert.Equal(2, fragment.Split("\r\n").Length);
         Assert.Contains("<span style=\"color: #C42B1C; font-weight: bold;\">FF</span>", fragment);

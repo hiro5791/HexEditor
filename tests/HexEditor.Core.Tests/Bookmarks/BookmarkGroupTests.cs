@@ -248,6 +248,31 @@ public sealed class BookmarkGroupTests
     }
 
     [Fact]
+    [Trait(TC, "TC-INSP-30-02")]
+    public void Csv_keeps_bookmark_numbers()
+    {
+        // 番号の列: 書き出して読み直すと番号が残る (TC-INSP-30-03 で Excel を通しても同じ)。読めない値は番号を外して報告する。
+        string csv = "start,length,name,color,group,comment,number\r\n"
+            + "0x10,4,a,#FF0000,,,1\r\n"
+            + "0x20,4,b,#FF0000,,,\r\n"
+            + "0x30,4,c,#FF0000,,,x\r\n";
+        byte[] file = Encoding.UTF8.GetBytes(csv);
+        (Document doc, BookmarkCollection bm) = Create();
+        using Document _ = doc;
+        BookmarkImportReport report = BookmarkExchange.Apply(bm, BookmarkExchange.Parse(BookmarkFileFormat.Csv, file), BookmarkImportMode.Append, 0, doc.Length);
+        Assert.Equal([1, 0, 0], Snapshot(bm).Select(b => b.Item6));
+        Assert.Equal(1, report.NumbersDropped);
+
+        bm.SetNumber(bm.Ordered[1], 2);
+        byte[] exported = BookmarkExchange.Export(BookmarkFileFormat.Csv, bm, bm.Ordered);
+        Assert.Contains("0x20,4,b,#FF0000,,,2\r\n", Encoding.UTF8.GetString(exported), StringComparison.Ordinal);
+        (Document doc2, BookmarkCollection again) = Create();
+        using Document __ = doc2;
+        BookmarkExchange.Apply(again, BookmarkExchange.Parse(BookmarkFileFormat.Csv, exported), BookmarkImportMode.Replace, 0, doc2.Length);
+        Assert.Equal(Snapshot(bm), Snapshot(again));
+    }
+
+    [Fact]
     [Trait(TC, "TC-INSP-30-04")]
     public void Import_with_an_offset_shift_and_out_of_range_items()
     {
