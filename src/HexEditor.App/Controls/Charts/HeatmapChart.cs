@@ -38,7 +38,7 @@ public sealed partial class HeatmapChart : UserControl
         _root.Children.Add(_focus);
         _root.Background = (Brush)Application.Current.Resources["SubtleFillColorTransparentBrush"];
         Content = _root;
-        ActualThemeChanged += (_, _) => Render();
+        ChartSupport.RedrawOnThemeChange(this, Render);
         SizeChanged += (_, _) => DrawFocus();
         PointerMoved += (_, e) =>
         {

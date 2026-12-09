@@ -129,7 +129,7 @@ public sealed partial class MinimapView : Grid
             Core.Statistics.DataClassifier.Remembered -= Classifier_Remembered;
             Core.Statistics.DataClassifier.Remembered += Classifier_Remembered;
         };
-        ActualThemeChanged += (_, _) => QueueDraw();
+        Charts.ChartSupport.RedrawOnThemeChange(this, QueueDraw);
     }
 
     /// <summary>表示内容 (仕様 3)。</summary>

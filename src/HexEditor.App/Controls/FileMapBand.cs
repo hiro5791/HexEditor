@@ -127,7 +127,7 @@ public sealed partial class FileMapBand : UserControl
         AutomationProperties.SetAutomationId(_scroll, "FileMap_BandScroll");
         AutomationProperties.SetName(_scroll, Loc.Get("FileMap_BandScroll"));
         _canvas.SizeChanged += (_, _) => Redraw();
-        ActualThemeChanged += (_, _) => Redraw();
+        Charts.ChartSupport.RedrawOnThemeChange(this, Redraw);
         _scroll.ValueChanged += (_, e) =>
         {
             if (!_syncing)

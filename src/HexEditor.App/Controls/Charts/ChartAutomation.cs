@@ -1,4 +1,5 @@
 using HexEditor.App.Services;
+using Microsoft.UI.Dispatching;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Automation;
 using Microsoft.UI.Xaml.Automation.Peers;
@@ -208,6 +209,42 @@ internal static class ChartSupport
     public static bool IsHighContrast => ForcedHighContrast || Accessibility.HighContrast;
 
     public static Brush Brush(string key, FrameworkElement scope) => AnnotationBrushes.Get(key, scope, IsHighContrast);
+
+    /// <summary>テーマ・コントラストテーマの色が変わった (UI スレッド。ウィンドウの見えない見本のブラシが変わった時)。</summary>
+    public static event Action? ColorsChanged;
+
+    internal static void RaiseColorsChanged() => ColorsChanged?.Invoke();
+
+    /// <summary>
+    /// テーマ・コントラストテーマが変わったら描き直す。ブラシを描いた時に読み込む要素用。ハイコントラストの切り替えでは
+    /// ActualThemeChanged が来ない場合があるため、<see cref="ColorsChanged"/> も見る (画面にある間だけ購読する)。
+    /// </summary>
+    public static void RedrawOnThemeChange(FrameworkElement element, Action redraw)
+    {
+        element.ActualThemeChanged += (_, _) => redraw();
+
+        // ブラシが変わった直後は、ハイコントラストかどうかの判定 (AccessibilitySettings) がまだ古いことがあるため、少し後にもう一度描く。
+        DispatcherQueueTimer? later = null;
+        void OnColors()
+        {
+            redraw();
+            later ??= element.DispatcherQueue.CreateTimer();
+            later.Interval = TimeSpan.FromMilliseconds(800);
+            later.IsRepeating = false;
+            later.Tick -= Later;
+            later.Tick += Later;
+            later.Start();
+        }
+
+        void Later(DispatcherQueueTimer t, object o) => redraw();
+        Action onColors = OnColors;
+        element.Loaded += (_, _) =>
+        {
+            ColorsChanged -= onColors;
+            ColorsChanged += onColors;
+        };
+        element.Unloaded += (_, _) => ColorsChanged -= onColors;
+    }
 
     public static Windows.UI.Color Color(string key, FrameworkElement scope) =>
         Brush(key, scope) is SolidColorBrush s ? s.Color : default;

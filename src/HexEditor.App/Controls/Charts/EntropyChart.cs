@@ -81,7 +81,7 @@ public sealed partial class EntropyChart : UserControl, IChartItems
         Content = _root;
         _scroll.Scroll += (_, e) => SetView(_zoom, e.NewValue);
         _canvas.SizeChanged += (_, _) => Redraw();
-        ActualThemeChanged += (_, _) => Redraw();
+        ChartSupport.RedrawOnThemeChange(this, Redraw);
         _canvas.PointerPressed += (_, e) =>
         {
             Focus(FocusState.Pointer);

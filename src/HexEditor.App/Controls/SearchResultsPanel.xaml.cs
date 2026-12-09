@@ -89,7 +89,7 @@ public sealed partial class SearchResultsPanel : UserControl
         InitializeComponent();
         AutomationProperties.SetName(ListHost, Loc.Get("SearchResults_List_Name"));
         AutomationProperties.SetName(FilterBox, Loc.Get("SearchResults_Filter_Name"));
-        ActualThemeChanged += (_, _) => Render();
+        Charts.ChartSupport.RedrawOnThemeChange(this, Render);
         AutomationProperties.SetName(PinButton, Loc.Get("SearchResults_Pin_Name"));
         ToolTipService.SetToolTip(PinButton, Loc.Get("SearchResults_Pin_Name"));
         InitializeListMenu();
