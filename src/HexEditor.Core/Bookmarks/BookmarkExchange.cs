@@ -116,7 +116,7 @@ public sealed record BookmarkImportReport(int Imported, int SkippedOutOfRange, i
 /// ブックマークとタグのインポート / エクスポート (INSP-30)。形式の細部:
 /// <list type="bullet">
 /// <item>JSON: 先頭に形式の版 (<c>"version": 1</c>)。グループ・番号・色・コメントなどすべての情報を持つ。</item>
-/// <item>CSV: 見出し <c>start,length,name,color,group,comment</c>。開始は <c>0x</c> 付きの 16 進、色は <c>#RRGGBB</c>、グループは <c>/</c> 区切りのパス。
+/// <item>CSV: 見出し <c>start,length,name,color,group,comment,number</c>。番号 (number) は 1〜9、なければ空。開始は <c>0x</c> 付きの 16 進、色は <c>#RRGGBB</c>、グループは <c>/</c> 区切りのパス。
 /// 値にカンマ・改行・<c>"</c> があれば <c>"</c> で囲む (Excel の「CSV UTF-8」と同じ)。BOM 付き UTF-8、改行は CRLF。</item>
 /// <item>wxHexEditor: <c>&lt;wxHexEditor_XML_TAG&gt;&lt;filename path=".."&gt;&lt;TAG id=".."&gt;</c> の下に <c>start_offset</c>・
 /// <c>end_offset</c> (このバイトを含む)・<c>tag_text</c>・<c>font_colour</c>・<c>note_colour</c>。対応しない情報は捨てる。</item>
@@ -274,7 +274,7 @@ public static class BookmarkExchange
 
     private static string ExportCsv(IReadOnlyList<BookmarkExportItem> items, ExportStep step)
     {
-        var text = new StringBuilder("start,length,name,color,group,comment\r\n");
+        var text = new StringBuilder("start,length,name,color,group,comment,number\r\n");
         for (int i = 0; i < items.Count; i++)
         {
             step.At(i);
@@ -284,7 +284,8 @@ public static class BookmarkExchange
                 .Append(CsvField(b.Name)).Append(',')
                 .Append(b.EffectiveColor.HexText).Append(',')
                 .Append(CsvField(b.Group ?? string.Empty)).Append(',')
-                .Append(CsvField(b.Comment)).Append("\r\n");
+                .Append(CsvField(b.Comment)).Append(',')
+                .Append(b.Number != 0 ? b.Number.ToString(CultureInfo.InvariantCulture) : string.Empty).Append("\r\n");
         }
 
         return text.ToString();
@@ -448,7 +449,12 @@ public static class BookmarkExchange
             }
 
             string group = Field("group").Trim();
-            items.Add(new BookmarkImportItem(start, length, Field("name"), color, group.Length > 0 ? group : null, 0,
+
+            // 番号の列 (なくてもよい)。空は番号なし。読めない値は -1 にして、番号を外して報告に含める (仕様 4)。
+            string numberText = Field("number").Trim();
+            int number = numberText.Length == 0 ? 0
+                : int.TryParse(numberText, NumberStyles.Integer, CultureInfo.InvariantCulture, out int n) ? n : -1;
+            items.Add(new BookmarkImportItem(start, length, Field("name"), color, group.Length > 0 ? group : null, number,
                 Field("comment").Replace("\r\n", "\n", StringComparison.Ordinal)));
         }
 

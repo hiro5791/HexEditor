@@ -235,6 +235,24 @@ public sealed partial class DumpExportTests
         var options = new DumpOptions { ShowText = false, OffsetRadix = Core.View.OffsetRadix.Decimal, GroupSize = 4, UpperCase = false, BaseAddress = 0x100 };
         string text = Dump(FormatIds.DumpText, [0xAB, 0xCD, 0xEF, 0x01, 0x23], options);
         Assert.Equal("00000256 | ab cd ef 01  23\r\n", text);
+
+        // グループの大きさ 1 はグループ化しない (画面と同じく空白 1 つ)。
+        string single = Dump(FormatIds.DumpText, [0xAB, 0xCD, 0xEF], new DumpOptions { ShowText = false, GroupSize = 1 });
+        Assert.Equal("00000000 | AB CD EF\r\n", single);
+    }
+
+    [Fact]
+    [Trait(TC, "TC-TOOL-10-02")]
+    public void Rtf_page_fits_one_row_without_wrapping()
+    {
+        // 既定 (16 バイト、10pt): 余白 0.5 インチで A4 縦に収まる。Word が既定の余白で開くと行が折り返す (TC-TOOL-10-03)。
+        string rtf = Dump(FormatIds.Rtf, Bytes256, new DumpOptions { GroupSize = 1 });
+        Assert.Contains("\\margl720\\margr720", rtf, StringComparison.Ordinal);
+        Assert.DoesNotContain("\\landscape", rtf, StringComparison.Ordinal);
+
+        // 1 行 32 バイトは A4 縦に収まらないので A4 横にする。
+        string wide = Dump(FormatIds.Rtf, Bytes256, new DumpOptions { BytesPerRow = 32 });
+        Assert.Contains("\\paperw16838\\paperh11906\\landscape", wide, StringComparison.Ordinal);
     }
 
     [RequiresToolFact("pdflatex")]

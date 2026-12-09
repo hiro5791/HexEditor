@@ -547,7 +547,8 @@ internal sealed class DumpWriter(TextWriter writer, CopyOptions options, CopyFor
 
     public override void Begin()
     {
-        string font = "font-family: 'Cascadia Mono', Consolas, monospace;";
+        // 文字の大きさを決めておく: 指定しないと Word が 12pt で貼り、1 行 (16 バイト) が A4 の幅に収まらず折り返す (TC-EDIT-25-06)。
+        string font = "font-family: 'Cascadia Mono', Consolas, monospace; font-size: 9pt;";
         switch (format)
         {
             case CopyFormat.Html when Table:
