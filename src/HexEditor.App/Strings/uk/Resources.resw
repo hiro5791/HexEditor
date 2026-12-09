@@ -180,6 +180,10 @@
   <data name="Menu_Help_Documentation.AccessKey" xml:space="preserve"><value>Д</value></data>
   <data name="Menu_Help_Report.AccessKey" xml:space="preserve"><value>П</value></data>
   <data name="Menu_Help_About.AccessKey" xml:space="preserve"><value>Р</value></data>
+  <data name="Menu_More.Title" xml:space="preserve"><value>…</value></data>
+  <data name="Menu_More.AccessKey" xml:space="preserve"><value>М</value></data>
+  <data name="Menu_More.AutomationProperties.Name" xml:space="preserve"><value>Інші меню</value></data>
+  <data name="Menu_More.ToolTipService.ToolTip" xml:space="preserve"><value>Інші меню</value></data>
   <data name="About_Version" xml:space="preserve"><value>Версія</value></data>
   <data name="About_Channel" xml:space="preserve"><value>Канал</value></data>
   <data name="About_Distribution" xml:space="preserve"><value>Тип розповсюдження</value></data>

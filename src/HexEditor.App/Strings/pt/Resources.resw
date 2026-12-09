@@ -180,6 +180,10 @@
   <data name="Menu_Help_Documentation.AccessKey" xml:space="preserve"><value>D</value></data>
   <data name="Menu_Help_Report.AccessKey" xml:space="preserve"><value>R</value></data>
   <data name="Menu_Help_About.AccessKey" xml:space="preserve"><value>S</value></data>
+  <data name="Menu_More.Title" xml:space="preserve"><value>…</value></data>
+  <data name="Menu_More.AccessKey" xml:space="preserve"><value>Q</value></data>
+  <data name="Menu_More.AutomationProperties.Name" xml:space="preserve"><value>Mais menus</value></data>
+  <data name="Menu_More.ToolTipService.ToolTip" xml:space="preserve"><value>Mais menus</value></data>
   <data name="About_Version" xml:space="preserve"><value>Versão</value></data>
   <data name="About_Channel" xml:space="preserve"><value>Canal</value></data>
   <data name="About_Distribution" xml:space="preserve"><value>Distribuição</value></data>

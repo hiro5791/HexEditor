@@ -180,6 +180,10 @@
   <data name="Menu_Help_Documentation.AccessKey" xml:space="preserve"><value>م</value></data>
   <data name="Menu_Help_Report.AccessKey" xml:space="preserve"><value>گ</value></data>
   <data name="Menu_Help_About.AccessKey" xml:space="preserve"><value>د</value></data>
+  <data name="Menu_More.Title" xml:space="preserve"><value>…</value></data>
+  <data name="Menu_More.AccessKey" xml:space="preserve"><value>ش</value></data>
+  <data name="Menu_More.AutomationProperties.Name" xml:space="preserve"><value>منوهای بیشتر</value></data>
+  <data name="Menu_More.ToolTipService.ToolTip" xml:space="preserve"><value>منوهای بیشتر</value></data>
   <data name="About_Version" xml:space="preserve"><value>نسخه</value></data>
   <data name="About_Channel" xml:space="preserve"><value>کانال</value></data>
   <data name="About_Distribution" xml:space="preserve"><value>نوع توزیع</value></data>
