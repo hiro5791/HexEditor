@@ -709,6 +709,65 @@ public sealed class ManualCaptureTests
         await RecordAsync($"手順 5〜6: 元のモニター {primary.Device} へ戻した後", primary.Dpi);
     });
 
+    /// <summary>
+    /// 2 台目のモニター (主でないもの) をあらかじめ 200% にしてから実行する。TC-VIEW-01-07 と同じく、SetWindowPos (アクティブにしない) で
+    /// 2 台目へ移し、また戻す。200% で 2 台目に収まるよう、100% では 800x520 (物理ピクセル) にしておく。
+    /// </summary>
+    [CaptureFact]
+    public Task TC_UI_53_03() => CaptureAsync("TC-UI-53-03", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-UI-53-03");
+        List<Dpi.Monitor> monitors = Dpi.Monitors();
+        foreach (Dpi.Monitor m in monitors)
+        {
+            shots.Note($"モニター {m.Device}: primary={m.Primary} rect=({m.Left},{m.Top})-({m.Right},{m.Bottom}) work=({m.WorkLeft},{m.WorkTop})-({m.WorkRight},{m.WorkBottom}) GetDpiForMonitor={m.Dpi}");
+        }
+
+        Dpi.Monitor primary = monitors.Single(m => m.Primary);
+        Dpi.Monitor other = monitors.First(m => !m.Primary);
+        Dpi.Move(app.Hwnd, primary.WorkLeft + 40, primary.WorkTop + 40, 800, 520);
+        await app.IdleAsync();
+        await Task.Delay(1000);
+        int step = 0;
+
+        async Task RecordAsync(string what, uint expectedDpi)
+        {
+            await app.WaitUntilAsync(async () =>
+            {
+                await app.IdleAsync();
+                return Dpi.WindowDpi(app.Hwnd) == expectedDpi
+                    && Math.Abs((await app.RenderAsync())["rasterizationScale"]!.GetValue<double>() - (expectedDpi / 96.0)) < 0.001;
+            }, Wait, "the DPI change " + expectedDpi);
+            await app.IdleAsync();
+            await Task.Delay(1500);
+            await app.IdleAsync();
+            JsonObject doc = await app.DocumentAsync();
+            JsonObject render = await app.RenderAsync();
+            (int x, int y, int w, int h) = Dpi.Rect(app.Hwnd);
+            nint fg = Dpi.Foreground();
+            step++;
+            string name = $"TC-UI-53-03-{step}.png";
+            WindowImage image = Dpi.Capture(app.Hwnd);
+            image.SavePng(Path.Combine(Folder, name));
+            double scale = render["rasterizationScale"]!.GetValue<double>();
+            double cell = render["cellWidth"]!.GetValue<double>();
+            double row = render["rowHeight"]!.GetValue<double>();
+            shots.Note($"[{step}] {what}");
+            shots.Note($"    GetDpiForWindow={Dpi.WindowDpi(app.Hwnd)}  rasterizationScale={scale}  monitor={Dpi.MonitorOf(app.Hwnd)}");
+            shots.Note($"    fontSize={render["fontSize"]} (DIP)  cellWidth={cell} DIP = {cell * scale:0.###} px  rowHeight={row} DIP = {row * scale:0.###} px  proportional={render["proportional"]}");
+            shots.Note($"    window rect (physical) x={x} y={y} w={w} h={h}  surface={render["surfaceWidth"]}x{render["surfaceHeight"]} DIP  visibleRows={render["visibleRows"]}");
+            shots.Note($"    cursor=0x{doc["cursor"]!.GetValue<long>():X}  topRow={doc["topRow"]}  first drawn row offsetText={render["rows"]?[0]?["offsetText"]?.GetValue<string>()}");
+            shots.Note($"    foreground hwnd=0x{fg:X} (app hwnd=0x{app.Hwnd:X}, app is foreground={fg == app.Hwnd})");
+            shots.Note($"    {name} ({image.Width}x{image.Height})");
+        }
+
+        await RecordAsync("前提: 100% のモニターで TD-SEQ-1M を開いた状態", primary.Dpi);
+        Dpi.Move(app.Hwnd, other.WorkLeft + 40, other.WorkTop + 20, 0, 0);
+        await RecordAsync($"手順 1〜2: ウィンドウを {other.Device} (GetDpiForMonitor={other.Dpi}) へ移した後", other.Dpi);
+        Dpi.Move(app.Hwnd, primary.WorkLeft + 40, primary.WorkTop + 40, 0, 0);
+        await RecordAsync($"手順 3〜4: 元のモニター {primary.Device} へ戻した後", primary.Dpi);
+    });
+
     /// <summary>TC-VIEW-01-07 用。スレッドの DPI 認識を Per-Monitor V2 にして呼ぶ。</summary>
     private static class Dpi
     {
