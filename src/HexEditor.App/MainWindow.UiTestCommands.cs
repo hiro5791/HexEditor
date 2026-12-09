@@ -47,6 +47,7 @@ public sealed partial class MainWindow
         "viewPresets" => TestViewPresets(request),
         "stats" => await TestStatisticsAsync(request),
         "fileType" => await TestFileTypeAsync(request),
+        "systemColorsChanged" => await TestSystemColorsChangedAsync(request),
 
         // ファイル・セッションの命令 (MainWindow.FilesTestCommands.cs)、コマンド・パネル・設定の命令 (MainWindow.FrameworkTestCommands.cs)。
         _ => await HandleFilesTestCommandAsync(cmd, request) ?? await HandleToolsCalcTestCommandAsync(cmd, request) ?? await HandleFrameworkTestCommandAsync(cmd, request)
@@ -81,6 +82,33 @@ public sealed partial class MainWindow
             ?? await HandleFileMapTestCommandsAsync(cmd, request),
     };
 
+    /// <summary>
+    /// コントラストテーマの切り替えの知らせ (UISettings.ColorValuesChanged) を、UI スレッド以外から続けて <c>count</c> 回送る
+    /// (OS の設定を変えずに、1 回の切り替えで知らせが続けて来る状況を作る)。反映が終わってから、背景素材を置き換えた回数を返す。
+    /// </summary>
+    private async Task<JsonObject> TestSystemColorsChangedAsync(JsonObject request)
+    {
+        int count = request["count"]?.GetValue<int>() ?? 1;
+        int before = Appearance.BackdropReplacements;
+        await Task.Run(() =>
+        {
+            for (int i = 0; i < count; i++)
+            {
+                App.OnSystemColorsChanged();
+            }
+        });
+
+        // 積まれた反映が動き終わるのを待つ (低い優先度の処理は、先に積まれた反映の後に動く)。
+        var done = new TaskCompletionSource();
+        DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, () => done.SetResult());
+        await done.Task;
+        return new JsonObject
+        {
+            ["replacements"] = Appearance.BackdropReplacements - before,
+            ["backdrop"] = Appearance.AppliedBackdrop,
+        };
+    }
+
     /// <summary>状態の表示の追加の項目。</summary>
     private void AddTestStateExtras(JsonObject state)
     {
@@ -100,6 +128,7 @@ public sealed partial class MainWindow
         state["statusOverflow"] = new JsonArray([.. StatusOverflowIds.Select(id => (JsonNode?)id)]);
         state["findBarProgress"] = FindBar.IsProgressVisible;
         state["backdrop"] = Appearance.AppliedBackdrop;
+        state["backdropReplacements"] = Appearance.BackdropReplacements;
         state["culture"] = CultureInfo.CurrentCulture.Name;
         state["uiCulture"] = CultureInfo.CurrentUICulture.Name;
         state["flowDirection"] = Root.FlowDirection.ToString();

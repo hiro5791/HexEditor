@@ -45,6 +45,33 @@ public partial class App : Application
 
     private Microsoft.UI.Dispatching.DispatcherQueueTimer? _recoveryTimer;
 
+    private static int _systemColorsQueued;
+
+    /// <summary>
+    /// アプリモード・コントラストテーマの切り替え (UI-26 の仕様 3)。UI スレッド以外から呼ばれる。1 回の切り替えで知らせが何度も続けて
+    /// 来るので、UI スレッドでまだ動いていない反映があれば、それにまとめる (反映は動いた時点の状態を読む)。
+    /// </summary>
+    internal static void OnSystemColorsChanged()
+    {
+        if (Interlocked.Exchange(ref _systemColorsQueued, 1) == 1)
+        {
+            return;
+        }
+
+        if (!DispatcherQueue.TryEnqueue(() =>
+        {
+            Volatile.Write(ref _systemColorsQueued, 0);
+            foreach (MainWindow w in WindowManager.Windows)
+            {
+                w.ApplyAppearance();
+            }
+        }))
+        {
+            // 終了の途中で積めなかった。
+            Volatile.Write(ref _systemColorsQueued, 0);
+        }
+    }
+
     /// <summary>復旧用データの保存間隔を反映する (0 = 無効なら止める。ENG-27 の仕様 1)。</summary>
     private void ApplyRecoveryInterval()
     {
@@ -202,13 +229,7 @@ public partial class App : Application
         // 設定・キー割り当てを書けなかった (UI-22 の「エラー」)。値はセッション中だけ有効にする。
         Settings.WriteFailed += reason => DispatcherQueue.TryEnqueue(() => WindowManager.Current.ShowSettingsSaveFailed(reason));
         Commands.CommandService.SaveFailed += reason => DispatcherQueue.TryEnqueue(() => WindowManager.Current.ShowSettingsSaveFailed(reason));
-        Appearance.SystemColorsChanged += () => DispatcherQueue.TryEnqueue(() =>
-        {
-            foreach (MainWindow w in WindowManager.Windows)
-            {
-                w.ApplyAppearance();
-            }
-        });
+        Appearance.SystemColorsChanged += OnSystemColorsChanged;
         try
         {
             Settings.StartWatching();
