@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices;
 using System.Text.Json.Nodes;
 using HexEditor.ManualTests;
 using HexEditor.UITests.Infrastructure;
@@ -635,4 +636,187 @@ public sealed class ManualCaptureTests
         await WaitFileAsync(app, rtf, "dump.rtf");
         shots.Note("手順 4: エクスポート → " + rtf + " (" + new FileInfo(rtf).Length + " bytes)。通知: " + Notices(await app.StateAsync()));
     });
+
+    // ---- 表示倍率の異なるモニター (TC-VIEW-01-07) ----
+
+    /// <summary>
+    /// 2 台目のモニター (主でないもの) をあらかじめ 150% にしてから実行する。ウィンドウを SetWindowPos (アクティブにしない) で
+    /// 2 台目へ移し、また戻す。座標はスレッドの DPI 認識を Per-Monitor V2 にして物理ピクセルで扱う。
+    /// </summary>
+    [CaptureFact]
+    public Task TC_VIEW_01_07() => CaptureAsync("TC-VIEW-01-07", async (ctx, shots) =>
+    {
+        (AppSession app, _) = await StartPreparedAsync(ctx, "TC-VIEW-01-07");
+        List<Dpi.Monitor> monitors = Dpi.Monitors();
+        foreach (Dpi.Monitor m in monitors)
+        {
+            shots.Note($"モニター {m.Device}: primary={m.Primary} rect=({m.Left},{m.Top})-({m.Right},{m.Bottom}) work=({m.WorkLeft},{m.WorkTop})-({m.WorkRight},{m.WorkBottom}) GetDpiForMonitor={m.Dpi}");
+        }
+
+        Dpi.Monitor primary = monitors.Single(m => m.Primary);
+        Dpi.Monitor other = monitors.First(m => !m.Primary);
+
+        // 100% のモニターに、150% にしても 2 台目に収まる大きさで置く。
+        Dpi.Move(app.Hwnd, primary.WorkLeft + 40, primary.WorkTop + 40, 1100, 720);
+        await app.IdleAsync();
+        await Task.Delay(1000);
+
+        await ViewOps.GoToAsync(app, "0x12340");
+        int step = 0;
+
+        async Task RecordAsync(string what, uint expectedDpi)
+        {
+            await app.WaitUntilAsync(async () =>
+            {
+                await app.IdleAsync();
+                return Dpi.WindowDpi(app.Hwnd) == expectedDpi
+                    && Math.Abs((await app.RenderAsync())["rasterizationScale"]!.GetValue<double>() - (expectedDpi / 96.0)) < 0.001;
+            }, Wait, "the DPI change " + expectedDpi);
+            await app.IdleAsync();
+            await Task.Delay(1500);
+            await app.IdleAsync();
+            JsonObject doc = await app.DocumentAsync();
+            JsonObject render = await app.RenderAsync();
+            long cursor = doc["cursor"]!.GetValue<long>();
+            long topRow = doc["topRow"]!.GetValue<long>();
+            int bytesPerRow = render["bytesPerRow"]!.GetValue<int>();
+            string firstRowText = render["rows"]?[0]?["offsetText"]?.GetValue<string>() ?? "?";
+            string statusOffset = await app.UiaNameAsync("Status_Offset");
+            string statusPosition = app.TextOrEmpty("Status_Position");
+            (int x, int y, int w, int h) = Dpi.Rect(app.Hwnd);
+            string monitor = Dpi.MonitorOf(app.Hwnd);
+            nint fg = Dpi.Foreground();
+            step++;
+            string name = $"TC-VIEW-01-07-{step}.png";
+            WindowImage image = Dpi.Capture(app.Hwnd);
+            image.SavePng(Path.Combine(Folder, name));
+            shots.Note($"[{step}] {what}");
+            shots.Note($"    cursor (document)=0x{cursor:X}  status Status_Offset=\"{statusOffset}\"  Status_Position=\"{statusPosition}\"");
+            shots.Note($"    topRow={topRow} (x {bytesPerRow} = top offset 0x{topRow * bytesPerRow:X})  first drawn row offsetText={firstRowText}  visibleRows={render["visibleRows"]}");
+            shots.Note($"    GetDpiForWindow={Dpi.WindowDpi(app.Hwnd)}  rasterizationScale={render["rasterizationScale"]}  monitor={monitor}");
+            shots.Note($"    window rect (physical) x={x} y={y} w={w} h={h}  cellWidth={render["cellWidth"]} rowHeight={render["rowHeight"]} fontSize={render["fontSize"]} surface={render["surfaceWidth"]}x{render["surfaceHeight"]}");
+            shots.Note($"    foreground hwnd=0x{fg:X} (app hwnd=0x{app.Hwnd:X}, app is foreground={fg == app.Hwnd})");
+            shots.Note($"    {name} ({image.Width}x{image.Height})");
+        }
+
+        uint dpi0 = Dpi.WindowDpi(app.Hwnd);
+        await RecordAsync("手順 2: 100% のモニターで 0x12340 へ移動した後", dpi0);
+
+        Dpi.Move(app.Hwnd, other.WorkLeft + 60, other.WorkTop + 60, 0, 0);
+        await RecordAsync($"手順 3〜4: ウィンドウ全体を {other.Device} (GetDpiForMonitor={other.Dpi}) へ移した後", other.Dpi);
+
+        Dpi.Move(app.Hwnd, primary.WorkLeft + 40, primary.WorkTop + 40, 0, 0);
+        await RecordAsync($"手順 5〜6: 元のモニター {primary.Device} へ戻した後", primary.Dpi);
+    });
+
+    /// <summary>TC-VIEW-01-07 用。スレッドの DPI 認識を Per-Monitor V2 にして呼ぶ。</summary>
+    private static class Dpi
+    {
+        public sealed record Monitor(string Device, bool Primary, int Left, int Top, int Right, int Bottom, int WorkLeft, int WorkTop, int WorkRight, int WorkBottom, uint Dpi);
+
+        private const nint PerMonitorV2 = -4;
+
+        [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
+        private struct MonitorInfoEx
+        {
+            public int Size;
+            public int L, T, R, B, WL, WT, WR, WB;
+            public uint Flags;
+            [MarshalAs(UnmanagedType.ByValTStr, SizeConst = 32)]
+            public string Device;
+        }
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct Rc
+        {
+            public int L, T, R, B;
+        }
+
+        private delegate bool MonEnum(nint mon, nint dc, nint rect, nint data);
+
+        [DllImport("user32.dll")]
+        private static extern nint SetThreadDpiAwarenessContext(nint ctx);
+
+        [DllImport("user32.dll")]
+        private static extern bool EnumDisplayMonitors(nint dc, nint clip, MonEnum cb, nint data);
+
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        private static extern bool GetMonitorInfoW(nint mon, ref MonitorInfoEx mi);
+
+        [DllImport("shcore.dll")]
+        private static extern int GetDpiForMonitor(nint mon, int type, out uint x, out uint y);
+
+        [DllImport("user32.dll")]
+        private static extern uint GetDpiForWindow(nint hwnd);
+
+        [DllImport("user32.dll")]
+        private static extern bool SetWindowPos(nint hwnd, nint after, int x, int y, int cx, int cy, uint flags);
+
+        [DllImport("user32.dll")]
+        private static extern bool GetWindowRect(nint hwnd, out Rc rect);
+
+        [DllImport("user32.dll")]
+        private static extern nint MonitorFromWindow(nint hwnd, uint flags);
+
+        [DllImport("user32.dll")]
+        private static extern nint GetForegroundWindow();
+
+        private static T Aware<T>(Func<T> f)
+        {
+            nint old = SetThreadDpiAwarenessContext(PerMonitorV2);
+            try
+            {
+                return f();
+            }
+            finally
+            {
+                SetThreadDpiAwarenessContext(old);
+            }
+        }
+
+        private static Monitor Info(nint mon)
+        {
+            var mi = new MonitorInfoEx { Size = Marshal.SizeOf<MonitorInfoEx>() };
+            GetMonitorInfoW(mon, ref mi);
+            GetDpiForMonitor(mon, 0, out uint x, out _);
+            return new Monitor(mi.Device, (mi.Flags & 1) != 0, mi.L, mi.T, mi.R, mi.B, mi.WL, mi.WT, mi.WR, mi.WB, x);
+        }
+
+        public static List<Monitor> Monitors() => Aware(() =>
+        {
+            var list = new List<Monitor>();
+            EnumDisplayMonitors(0, 0, (mon, _, _, _) =>
+            {
+                list.Add(Info(mon));
+                return true;
+            }, 0);
+            return list;
+        });
+
+        public static string MonitorOf(nint hwnd) => Aware(() => Info(MonitorFromWindow(hwnd, 2)).Device);
+
+        public static uint WindowDpi(nint hwnd) => GetDpiForWindow(hwnd);
+
+        public static nint Foreground() => GetForegroundWindow();
+
+        /// <summary>SWP_NOACTIVATE | SWP_NOZORDER (cx = 0 なら SWP_NOSIZE も)。</summary>
+        public static void Move(nint hwnd, int x, int y, int cx, int cy) => Aware(() =>
+        {
+            uint flags = 0x0010 | 0x0004 | (cx == 0 ? 0x0001u : 0u);
+            if (!SetWindowPos(hwnd, 0, x, y, cx, cy, flags))
+            {
+                throw new InvalidOperationException("SetWindowPos failed: " + Marshal.GetLastPInvokeError());
+            }
+
+            return true;
+        });
+
+        public static (int X, int Y, int W, int H) Rect(nint hwnd) => Aware(() =>
+        {
+            GetWindowRect(hwnd, out Rc r);
+            return (r.L, r.T, r.R - r.L, r.B - r.T);
+        });
+
+        public static WindowImage Capture(nint hwnd) => Aware(() => WindowImage.Capture(hwnd));
+    }
 }
