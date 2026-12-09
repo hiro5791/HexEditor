@@ -334,6 +334,7 @@ public sealed partial class HexView
         {
             ["visible"] = RulerBar.Visibility == Visibility.Visible,
             ["offsetHeader"] = OffsetHeaderText.Text,
+            ["offsetHeaderName"] = Microsoft.UI.Xaml.Automation.AutomationProperties.GetName(OffsetHeader),
             ["labels"] = labels,
             ["top"] = double.IsNaN(top) ? null : top,
             ["shift"] = RulerShift.X,

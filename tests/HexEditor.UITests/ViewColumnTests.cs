@@ -86,7 +86,8 @@ public sealed class ViewColumnTests
     {
         AppSession app = await ctx.StartAsync(new AppOptions { Files = [ctx.TestData("TD-SEQ-1M")] });
         JsonObject render = await app.RenderAsync();
-        Assert.Equal("Offset (h)", render["ruler"]!["offsetHeader"]!.GetValue<string>());
+        Assert.Equal("Offset (h)", render["ruler"]!["offsetHeaderName"]!.GetValue<string>());
+        Assert.EndsWith("(h)", render["ruler"]!["offsetHeader"]!.GetValue<string>(), StringComparison.Ordinal);
 
         // 2. 見出しを Invoke パターンで押すと、基数を選ぶメニューが出る。
         await app.UiaInvokeAsync("HexView_OffsetHeader");
@@ -96,10 +97,22 @@ public sealed class ViewColumnTests
         await app.SendAsync("chooseRadix", new JsonObject { ["radix"] = "Decimal" });
         await app.IdleAsync();
         render = await app.RenderAsync();
-        Assert.Equal("Offset (d)", render["ruler"]!["offsetHeader"]!.GetValue<string>());
+        Assert.Equal("Offset (d)", render["ruler"]!["offsetHeaderName"]!.GetValue<string>());
+        Assert.EndsWith("(d)", render["ruler"]!["offsetHeader"]!.GetValue<string>(), StringComparison.Ordinal);
         string second = render["rows"]![1]!["offsetText"]!.GetValue<string>();
         Assert.Equal("16", second.Trim());
         Assert.True(second.Length > 2 && second.StartsWith(' '), $"right aligned: '{second}'");
+    });
+
+    [Fact]
+    [Trait(UiTest.TC, "TC-VIEW-05-04")]
+    public Task Offset_header_that_does_not_fit_shows_only_the_radix() => UiTestContext.RunAsync(async ctx =>
+    {
+        // 日本語の「オフセット (h)」は 8 桁のオフセット列に収まらないので「(h)」だけを出す。読み上げの名前は省略しない。
+        AppSession app = await ctx.StartAsync(new AppOptions { UiLanguage = "ja", Files = [ctx.TestData("TD-SEQ-1M")] });
+        JsonObject ruler = (await app.RenderAsync())["ruler"]!.AsObject();
+        Assert.Equal("(h)", ruler["offsetHeader"]!.GetValue<string>());
+        Assert.Equal("オフセット (h)", ruler["offsetHeaderName"]!.GetValue<string>());
     });
 
     // ---- VIEW-06 ----

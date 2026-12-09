@@ -62,6 +62,32 @@ public sealed partial class HexView
         RulerBar.Height = _rowHeight;
     }
 
+    private string _offsetHeaderFull = string.Empty;
+
+    /// <summary>
+    /// 見出しの文字がオフセット列の幅に収まらないとき (日本語の「オフセット (h)」など)、かっこの部分 (「(h)」) だけを出す
+    /// (VIEW の仕様 7)。読み上げの名前は省略しない。
+    /// </summary>
+    private void FitOffsetHeader()
+    {
+        string text = _offsetHeaderFull;
+        int paren = text.LastIndexOf('(');
+        if (paren > 0 && !double.IsNaN(OffsetHeader.Width))
+        {
+            OffsetHeaderText.Text = text;
+            OffsetHeaderText.Measure(new Windows.Foundation.Size(double.PositiveInfinity, double.PositiveInfinity));
+            if (OffsetHeaderText.DesiredSize.Width > OffsetHeader.Width - LeftPadding)
+            {
+                text = text[paren..];
+            }
+        }
+
+        if (OffsetHeaderText.Text != text)
+        {
+            OffsetHeaderText.Text = text;
+        }
+    }
+
     /// <summary>見出しの位置を、オフセット列の幅と横スクロールに合わせる。</summary>
     private void LayoutRuler()
     {
@@ -69,6 +95,7 @@ public sealed partial class HexView
         OffsetHeader.Width = Math.Max(0, contentLeft - _cellWidth);
         OffsetHeader.Padding = new Thickness(LeftPadding, 0, 0, 0);
         OffsetHeader.Visibility = _showOffset ? Visibility.Visible : Visibility.Collapsed;
+        FitOffsetHeader();
         RulerViewport.Margin = new Thickness(contentLeft, 0, 0, 0);
         double width = Math.Max(0, Surface.ActualWidth - contentLeft);
         RulerViewportClip.Rect = new Windows.Foundation.Rect(0, 0, width, Math.Max(_rowHeight, 1));
@@ -95,11 +122,12 @@ public sealed partial class HexView
             OffsetRadix.Sector => "HexView_Ruler_OffsetSector",
             _ => "HexView_Ruler_OffsetHex",
         });
-        if (OffsetHeaderText.Text != header)
+        if (_offsetHeaderFull != header)
         {
-            OffsetHeaderText.Text = header;
+            _offsetHeaderFull = header;
             AutomationProperties.SetName(OffsetHeader, header);
             AutomationProperties.SetHelpText(OffsetHeader, Loc.Get("HexView_Ruler_OffsetHelp"));
+            FitOffsetHeader();
         }
 
         // 行の先頭のアドレスの下位の桁 (VIEW-05 の仕様 4)。行の先頭のずれがあると、行が …08 などから始まる。
