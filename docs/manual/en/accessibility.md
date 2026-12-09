@@ -6,6 +6,8 @@ You can do everything in HexEditor without a mouse. It also works with screen re
 
 Every command can have a key. Open menus with <kbd>Alt</kbd> or <kbd>F10</kbd> and choose items with their access keys (the underlined letters). If you only know a command's name, find it in the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>F1</kbd> ([Command palette](settings.md#command-palette)). You can change key assignments in [Keyboard shortcuts](settings.md#keyboard-shortcuts).
 
+When the window is too narrow for the whole menu bar, the menus that do not fit move into **…** at the right end of the menu bar. The access key of **…** is <kbd>Q</kbd>. For example, when **Help** is in **…**, press <kbd>Alt</kbd>, <kbd>Q</kbd>, <kbd>H</kbd> to open it. **File** always stays on the menu bar. When you make the window wider, the menus go back to the menu bar.
+
 ### Move between areas of the window
 
 <kbd>F6</kbd> moves focus to the next area and <kbd>Shift</kbd>+<kbd>F6</kbd> to the previous one. The areas are, in order: tab strip, editor, right panel, bottom panel, left panel and status bar.

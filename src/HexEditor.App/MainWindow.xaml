@@ -96,7 +96,7 @@
                     有効状態は MenuBinder がコマンドから取る (キーの振り分けは KeyDispatcher。KeyboardAccelerator は置かない)。
                 -->
                 <MenuBar x:Name="MainMenu" Grid.Column="1" VerticalAlignment="Center" AutomationProperties.AutomationId="MainMenu">
-                    <MenuBarItem x:Uid="Menu_File">
+                    <MenuBarItem x:Uid="Menu_File" AutomationProperties.AutomationId="Menu_File">
                         <MenuFlyoutItem x:Uid="Menu_File_New" cmd:CommandUi.Id="file.new" AutomationProperties.AutomationId="Command_New" />
                         <MenuFlyoutItem x:Uid="Menu_File_NewWithSize" cmd:CommandUi.Id="file.newWithSize" AutomationProperties.AutomationId="Command_NewWithSize" />
                         <MenuFlyoutItem x:Uid="Menu_File_Open" cmd:CommandUi.Id="file.open" AutomationProperties.AutomationId="Command_Open" />
@@ -172,7 +172,7 @@
                         <MenuFlyoutItem x:Uid="Menu_File_CloseAll" cmd:CommandUi.Id="file.closeAll" AutomationProperties.AutomationId="Command_CloseAll" />
                         <MenuFlyoutItem x:Uid="Menu_File_Exit" cmd:CommandUi.Id="file.exit" AutomationProperties.AutomationId="Command_Exit" />
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_Edit">
+                    <MenuBarItem x:Uid="Menu_Edit" AutomationProperties.AutomationId="Menu_Edit">
                         <MenuFlyoutItem x:Uid="Menu_Edit_Undo" cmd:CommandUi.Id="edit.undo" AutomationProperties.AutomationId="Command_Undo" />
                         <MenuFlyoutItem x:Uid="Menu_Edit_Redo" cmd:CommandUi.Id="edit.redo" AutomationProperties.AutomationId="Command_Redo" />
                         <MenuFlyoutSeparator />
@@ -230,7 +230,7 @@
                         <MenuFlyoutItem x:Uid="Menu_Edit_ToggleInsert" cmd:CommandUi.Id="edit.toggleInsert" AutomationProperties.AutomationId="Command_ToggleInsert" />
                         <ToggleMenuFlyoutItem x:Name="ReadOnlyToggle" x:Uid="Menu_Edit_ReadOnly" cmd:CommandUi.Id="edit.readOnly" AutomationProperties.AutomationId="Command_ReadOnly" />
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_Search">
+                    <MenuBarItem x:Uid="Menu_Search" AutomationProperties.AutomationId="Menu_Search">
                         <MenuFlyoutItem x:Uid="Menu_Search_Find" cmd:CommandUi.Id="search.find" AutomationProperties.AutomationId="Command_Find" />
                         <MenuFlyoutItem x:Uid="Menu_Search_Next" cmd:CommandUi.Id="search.findNext" AutomationProperties.AutomationId="Command_FindNext" />
                         <MenuFlyoutItem x:Uid="Menu_Search_Previous" cmd:CommandUi.Id="search.findPrevious" AutomationProperties.AutomationId="Command_FindPrevious" />
@@ -242,7 +242,7 @@
                         <MenuFlyoutSeparator />
                         <MenuFlyoutItem x:Uid="Menu_Search_ClearHistory" cmd:CommandUi.Id="search.clearHistory" AutomationProperties.AutomationId="Command_ClearSearchHistory" />
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_Go">
+                    <MenuBarItem x:Uid="Menu_Go" AutomationProperties.AutomationId="Menu_Go">
                         <MenuFlyoutItem x:Uid="Menu_Go_GoTo" cmd:CommandUi.Id="go.goTo" AutomationProperties.AutomationId="Command_GoTo" />
                         <MenuFlyoutItem x:Uid="Menu_Go_Back" cmd:CommandUi.Id="go.back" AutomationProperties.AutomationId="Command_GoBack" />
                         <MenuFlyoutItem x:Uid="Menu_Go_Forward" cmd:CommandUi.Id="go.forward" AutomationProperties.AutomationId="Command_GoForward" />
@@ -278,7 +278,7 @@
                         <MenuFlyoutItem x:Name="GoNextFragmentItem" x:Uid="Menu_Go_NextFragment" cmd:CommandUi.Id="forensics.fs.nextFragment" AutomationProperties.AutomationId="Command_GoNextFragment" Visibility="Collapsed" />
                         <MenuFlyoutItem x:Name="GoPreviousFragmentItem" x:Uid="Menu_Go_PreviousFragment" cmd:CommandUi.Id="forensics.fs.previousFragment" AutomationProperties.AutomationId="Command_GoPreviousFragment" Visibility="Collapsed" />
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_View">
+                    <MenuBarItem x:Uid="Menu_View" AutomationProperties.AutomationId="Menu_View">
                         <MenuFlyoutSubItem x:Uid="Menu_View_Theme" AutomationProperties.AutomationId="Command_Theme">
                             <RadioMenuFlyoutItem x:Name="ThemeSystem" x:Uid="Menu_View_ThemeSystem" cmd:CommandUi.Id="view.theme.system" AutomationProperties.AutomationId="Command_ThemeSystem" GroupName="Theme" />
                             <RadioMenuFlyoutItem x:Name="ThemeLight" x:Uid="Menu_View_ThemeLight" cmd:CommandUi.Id="view.theme.light" AutomationProperties.AutomationId="Command_ThemeLight" GroupName="Theme" />
@@ -354,7 +354,7 @@
                         </MenuFlyoutSubItem>
                     </MenuBarItem>
                     <!--  データ (EDIT-31〜EDIT-39)  -->
-                    <MenuBarItem x:Uid="Menu_Data">
+                    <MenuBarItem x:Uid="Menu_Data" AutomationProperties.AutomationId="Menu_Data">
                         <MenuFlyoutItem x:Uid="Menu_Data_Operation" cmd:CommandUi.Id="data.operation" AutomationProperties.AutomationId="Command_DataOperation" />
                         <MenuFlyoutItem x:Uid="Menu_Data_RepeatOperation" cmd:CommandUi.Id="data.repeatOperation" AutomationProperties.AutomationId="Command_RepeatDataOperation" />
                         <!--  プラグインのデータ演算 (08 の AUTO-31 の IDataTransform)。項目は MainWindow.Plugins.cs が足す  -->
@@ -386,7 +386,7 @@
                             <MenuFlyoutItem x:Uid="Menu_Data_TransformApply" cmd:CommandUi.Id="data.transformView.applyToData" AutomationProperties.AutomationId="Command_TransformViewApply" />
                         </MenuFlyoutSubItem>
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_Analysis">
+                    <MenuBarItem x:Uid="Menu_Analysis" AutomationProperties.AutomationId="Menu_Analysis">
                         <!--  比較 (ANA-01、ANA-08)  -->
                         <MenuFlyoutSubItem x:Uid="Menu_Analysis_Compare" AutomationProperties.AutomationId="Command_CompareMenu">
                             <MenuFlyoutItem x:Uid="Menu_Analysis_CompareFiles" cmd:CommandUi.Id="analysis.compare" AutomationProperties.AutomationId="Command_Compare" />
@@ -430,7 +430,7 @@
                             <MenuFlyoutItem x:Uid="Menu_Templates_Online" cmd:CommandUi.Id="templates.online.browse" AutomationProperties.AutomationId="Command_TemplateOnline" />
                         </MenuFlyoutSubItem>
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_Tools">
+                    <MenuBarItem x:Uid="Menu_Tools" AutomationProperties.AutomationId="Menu_Tools">
                         <MenuFlyoutSubItem x:Name="ScriptsMenu" x:Uid="Menu_Tools_Scripts" AutomationProperties.AutomationId="Menu_Tools_Scripts">
                             <MenuFlyoutItem x:Uid="Menu_Tools_Scripts_List" cmd:CommandUi.Id="scripting.showList" AutomationProperties.AutomationId="Command_ScriptList" />
                             <MenuFlyoutItem x:Uid="Menu_Tools_Scripts_Console" cmd:CommandUi.Id="scripting.showConsole" AutomationProperties.AutomationId="Command_ScriptConsole" />
@@ -559,7 +559,7 @@
                         <MenuFlyoutSeparator />
                         <MenuFlyoutItem x:Uid="Menu_Forensics_Report" cmd:CommandUi.Id="forensics.report.create" AutomationProperties.AutomationId="Command_ReportCreate" />
                     </MenuBarItem>
-                    <MenuBarItem x:Uid="Menu_Help">
+                    <MenuBarItem x:Uid="Menu_Help" AutomationProperties.AutomationId="Menu_Help">
                         <MenuFlyoutItem x:Uid="Menu_Help_CommandPalette" cmd:CommandUi.Id="help.commandPalette" AutomationProperties.AutomationId="Command_CommandPalette" />
                         <MenuFlyoutItem x:Uid="Menu_Help_Shortcuts" cmd:CommandUi.Id="help.shortcuts" AutomationProperties.AutomationId="Command_Shortcuts" />
                         <MenuFlyoutSeparator />
@@ -571,6 +571,15 @@
                         <MenuFlyoutSeparator />
                         <MenuFlyoutItem x:Uid="Menu_Help_About" cmd:CommandUi.Id="help.about" AutomationProperties.AutomationId="Command_About" />
                     </MenuBarItem>
+                    <!--
+                        入りきらないメニューの「…」(UI-03 の仕様 8)。ウィンドウが狭く、メニューバーがタイトルバーに入りきらないときだけ表示し、
+                        末尾のメニューを同じ名前・アクセスキーのサブメニューとして並べる (MainWindow.MenuOverflow.cs)。
+                    -->
+                    <MenuBarItem
+                        x:Name="MenuOverflow"
+                        x:Uid="Menu_More"
+                        AutomationProperties.AutomationId="Menu_More"
+                        Visibility="Collapsed" />
                 </MenuBar>
                     <TextBlock
                         x:Name="WindowTitle"

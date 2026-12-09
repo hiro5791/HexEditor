@@ -49,25 +49,14 @@ public sealed partial class MainWindow
 
     /// <summary>
     /// タイトルの最大幅を、タイトルバーの幅から他の欄 (余白・操作ボタンの分・メニューバー) と入口のボタンの分を引いた幅にする。
+    /// メニューバーは、入りきらないメニューを「…」に移したあとの幅 (MainWindow.MenuOverflow.cs)。
     /// LeftHeader の欄は幅が Auto なので、上限がないと長いタイトルが省略されずに入口のボタンを右の外へ押し出す。
     /// </summary>
     private void UpdateTitleMaxWidth()
     {
-        if (AppTitleBar.ActualWidth <= 0
-            || VisualTreeHelper.GetChildrenCount(AppTitleBar) == 0
-            || VisualTreeHelper.GetChild(AppTitleBar, 0) is not Grid { ColumnDefinitions.Count: 12 } layoutRoot)
+        if (AppTitleBar.ActualWidth <= 0 || TitleBarFixedWidth() is not { } others)
         {
             return;
-        }
-
-        // 既定のテンプレートの列: 3 が LeftHeader、8 が Content。それ以外 (左右の余白・操作ボタンの分・最小のドラッグ領域) は固定の幅。
-        double others = 0;
-        for (int i = 0; i < layoutRoot.ColumnDefinitions.Count; i++)
-        {
-            if (i is not 3 and not 8)
-            {
-                others += layoutRoot.ColumnDefinitions[i].ActualWidth;
-            }
         }
 
         // タイトルの前 (左の余白・アイコン・メニューバー・間隔) の幅。ActualOffset は書字方向によらず親の中の位置。
@@ -91,6 +80,15 @@ public sealed partial class MainWindow
         DispatcherQueue.TryEnqueue(() =>
         {
             _titleBarRegionsQueued = false;
+
+            // 入りきらないメニューを「…」に移す (UI-03 の仕様 8)。移したら、メニューバーの幅が変わったレイアウトのあとでもう一度置き直す。
+            // 入口の文字列が入るかも確かめ直す (メニューバーが狭くなると、虫眼鏡のアイコンだけにしなくてよくなることがある)。
+            if (UpdateMenuOverflow())
+            {
+                ResetPaletteButtonFit();
+                return;
+            }
+
             UpdateTitleMaxWidth();
             UpdatePaletteButtonFit();
             ApplyTitleBarRegions();

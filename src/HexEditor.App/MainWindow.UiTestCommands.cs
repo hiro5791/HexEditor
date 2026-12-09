@@ -37,6 +37,7 @@ public sealed partial class MainWindow
         "focusItem" => TestFocusItem(request),
         "region" => Run(() => MoveToRegion(request["forward"]?.GetValue<bool>() ?? true)),
         "menuTexts" => TestMenuTexts(),
+        "menuOverflow" => TestMenuOverflow(request),
         "textCheck" => TestTextCheck(),
         "findKey" => TestFindKey(request),
         "sourceStats" => TestSourceStats(),
@@ -432,7 +433,8 @@ public sealed partial class MainWindow
             }
         }
 
-        foreach (MenuBarItem menu in MainMenu.Items.Where(m => AutomationProperties.GetAutomationId(m) != "TestMenu"))
+        // 「…」(UI-03 の仕様 8) は除く (中身は隠したメニューのサブメニューで、項目は元のメニューにある)。
+        foreach (MenuBarItem menu in MainMenu.Items.Where(m => AutomationProperties.GetAutomationId(m) != "TestMenu" && !ReferenceEquals(m, MenuOverflow)))
         {
             items.Add(new JsonObject { ["path"] = menu.Title, ["id"] = AutomationProperties.GetAutomationId(menu), ["text"] = menu.Title, ["accessKey"] = menu.AccessKey, ["menu"] = true });
             foreach (MenuFlyoutItemBase item in menu.Items)
