@@ -63,6 +63,9 @@
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
+        <!--  テーマ・コントラストテーマの切り替えを知るための見えない見本 (グラフや凡例を描き直す。ハイコントラストの切り替えでは ActualThemeChanged が来ない場合がある)。  -->
+        <Rectangle x:Name="ThemeProbe" Fill="{ThemeResource TextFillColorPrimaryBrush}" Visibility="Collapsed" />
+
         <!--
             タイトルバー (UI-02): アイコン、メニューバー (UI-03)、タイトルの順。タイトルは自分で表示する (TitleBar の Title では
             アイコンがメニューより後ろに出て、長いタイトルが省略されないため)。TitleBar は LeftHeader の欄全体を入力を通す領域にするので、

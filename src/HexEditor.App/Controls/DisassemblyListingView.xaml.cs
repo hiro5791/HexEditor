@@ -98,7 +98,7 @@ public sealed partial class DisassemblyListingView : UserControl
                 fe.RightTapped += Row_RightTapped;
             }
         };
-        ActualThemeChanged += (_, _) => DrawArrows();
+        Charts.ChartSupport.RedrawOnThemeChange(this, DrawArrows);
         AutomationProperties_SetName();
     }
 

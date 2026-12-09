@@ -37,7 +37,7 @@ public sealed partial class DiffMap : Grid
         _canvas.Children.Add(_viewport);
         PointerPressed += DiffMap_PointerPressed;
         SizeChanged += (_, _) => Refresh();
-        ActualThemeChanged += (_, _) => Refresh();
+        Charts.ChartSupport.RedrawOnThemeChange(this, Refresh);
     }
 
     /// <summary>描いた線 (テスト用): 種類と上端・高さ。</summary>

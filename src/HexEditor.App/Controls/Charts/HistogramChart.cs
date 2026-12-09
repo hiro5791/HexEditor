@@ -55,7 +55,7 @@ public sealed partial class HistogramChart : UserControl, IChartItems
         _canvas.Margin = new Thickness(0, 16, 0, 16);
         Content = _root;
         SizeChanged += (_, _) => Redraw();
-        ActualThemeChanged += (_, _) => Redraw();
+        ChartSupport.RedrawOnThemeChange(this, Redraw);
         Loaded += (_, _) => Redraw();
         DoubleTapped += (_, e) => InvokeItem(BinAt(e.GetPosition(_canvas).X));
         RightTapped += (_, e) =>

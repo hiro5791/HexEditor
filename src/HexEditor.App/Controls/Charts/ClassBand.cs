@@ -30,7 +30,7 @@ public sealed partial class ClassBand : UserControl, IChartItems
         Height = 28;
         Content = _canvas;
         _canvas.SizeChanged += (_, _) => Redraw();
-        ActualThemeChanged += (_, _) => Redraw();
+        ChartSupport.RedrawOnThemeChange(this, Redraw);
         PointerMoved += (_, e) => ChartSupport.SetToolTip(this, ItemName(RegionAt(e.GetCurrentPoint(_canvas).Position.X)));
         Tapped += (_, e) =>
         {
@@ -66,6 +66,12 @@ public sealed partial class ClassBand : UserControl, IChartItems
         _ => "TextFillColorDisabledBrush",
     };
 
+    /// <summary>塗りの色。ハイコントラストではシステムの背景色にして、模様だけで描く (ファイルマップと同じ。ANA-16 の仕様)。</summary>
+    public static string FillKey(DataClass c, bool highContrast) => highContrast ? "SystemColorWindowColorBrush" : BrushKey(c);
+
+    /// <summary>模様と枠の色。ハイコントラストではシステムの文字色。</summary>
+    public static string PatternKey(bool highContrast) => highContrast ? "SystemColorWindowTextColorBrush" : "TextFillColorPrimaryBrush";
+
     protected override AutomationPeer OnCreateAutomationPeer() => _peer = new ChartAutomationPeer(this, this, nameof(ClassBand));
 
     private int RegionAt(double x)
@@ -97,7 +103,8 @@ public sealed partial class ClassBand : UserControl, IChartItems
         }
 
         // 分類ごとに 1 つの塗りの Path と 1 つの模様の Path にまとめる (区間の数に関係なく要素は 14 個まで)。
-        Brush pattern = ChartSupport.Brush("TextFillColorPrimaryBrush", this);
+        bool hc = ChartSupport.IsHighContrast;
+        Brush pattern = ChartSupport.Brush(PatternKey(hc), this);
         foreach (IGrouping<DataClass, int> group in Enumerable.Range(0, r.Regions.Count).GroupBy(i => r.Regions[i].Class))
         {
             var fill = new GeometryGroup();
@@ -115,7 +122,7 @@ public sealed partial class ClassBand : UserControl, IChartItems
                 ChartSupport.AddPattern(marks, StatisticsViewModel.PatternOf(group.Key), rect, 6);
             }
 
-            _canvas.Children.Add(new Path { Data = fill, Fill = ChartSupport.Brush(BrushKey(group.Key), this) });
+            _canvas.Children.Add(new Path { Data = fill, Fill = ChartSupport.Brush(FillKey(group.Key, hc), this), Stroke = hc ? pattern : null, StrokeThickness = hc ? 1 : 0 });
             _canvas.Children.Add(new Path { Data = marks, Stroke = pattern, Fill = pattern, StrokeThickness = 1 });
         }
     }
@@ -190,7 +197,7 @@ public sealed partial class PatternSwatch : UserControl
         Height = 16;
         Content = _canvas;
         Loaded += (_, _) => Redraw();
-        ActualThemeChanged += (_, _) => Redraw();
+        ChartSupport.RedrawOnThemeChange(this, Redraw);
     }
 
     public DataClass Class
@@ -203,11 +210,12 @@ public sealed partial class PatternSwatch : UserControl
     {
         _canvas.Children.Clear();
         var rect = new Rect(0, 0, Width, Height);
-        Brush pattern = ChartSupport.Brush("TextFillColorPrimaryBrush", this);
+        bool hc = ChartSupport.IsHighContrast;
+        Brush pattern = ChartSupport.Brush(ClassBand.PatternKey(hc), this);
         _canvas.Children.Add(new Path
         {
             Data = new RectangleGeometry { Rect = rect },
-            Fill = ChartSupport.Brush(ClassBand.BrushKey(Class), this),
+            Fill = ChartSupport.Brush(ClassBand.FillKey(Class, hc), this),
             Stroke = pattern,
             StrokeThickness = 1,
         });

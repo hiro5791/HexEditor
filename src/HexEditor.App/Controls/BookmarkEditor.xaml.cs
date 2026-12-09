@@ -45,7 +45,7 @@ public sealed partial class BookmarkEditor : UserControl
             ColorChoices.Children.Add(radio);
         }
 
-        ActualThemeChanged += (_, _) => UpdateSwatches();
+        Charts.ChartSupport.RedrawOnThemeChange(this, UpdateSwatches);
     }
 
     /// <summary>コメントのリンクを押した (リンク先。<c>#0x100</c> などのドキュメント内の位置か URL)。</summary>

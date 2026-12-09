@@ -54,6 +54,8 @@ public sealed partial class FileMapPanel : UserControl, IPanelContent
         _window = window;
         FlowDirection = FlowDirection.LeftToRight;
         Background = (Brush)Application.Current.Resources["LayerFillColorDefaultBrush"];
+        // 凡例の見本は描いた時のブラシを使うため、テーマ・コントラストテーマが変わったら描き直す。
+        Charts.ChartSupport.RedrawOnThemeChange(this, () => RefreshLegend(Map));
 
         Setup(_create, "FileMap_Create", () => _window.Commands.ExecuteAsync("analysis.fileMap"));
         Setup(_rebuild, "FileMap_Rebuild", () => _window.Commands.ExecuteAsync("analysis.fileMap.rebuild"));
