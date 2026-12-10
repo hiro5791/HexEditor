@@ -410,6 +410,28 @@ public sealed partial class WindowTests
         Assert.Contains(await app.LogAsync(), l => l.Contains("Backdrop: Mica", StringComparison.Ordinal));
     });
 
+    /// <summary>
+    /// コントラストテーマの切り替えの知らせが続けて来ても、背景素材を付け直さない (不具合: 知らせのたびに新しい MicaBackdrop に
+    /// 置き換えていて、ハイコントラストを解除した直後に別のハイコントラストにすると 0xC000027B で落ちたことがある。手動テスト
+    /// TC-FOR-01-02 の撮影)。OS の設定は変えず、知らせだけをテスト用の命令で送る。
+    /// </summary>
+    [Fact]
+    [Trait(UiTest.TC, "TC-UI-27-01")]
+    public Task Repeated_system_color_changes_keep_the_backdrop() => UiTestContext.RunAsync(async ctx =>
+    {
+        AppSession app = await ctx.StartAsync(new AppOptions { Files = [ctx.TestData("TD-SEQ-1M")] });
+        string? before = (await app.StateAsync())["backdrop"]?.GetValue<string>();
+        for (int round = 0; round < 3; round++)
+        {
+            JsonObject result = await app.SendAsync("systemColorsChanged", new JsonObject { ["count"] = 20 });
+            Assert.Equal(0, result["replacements"]!.GetValue<int>());
+            Assert.Equal(before, result["backdrop"]?.GetValue<string>());
+        }
+
+        // 反映のあとも操作を受け付ける (プロセスが落ちていない)。
+        Assert.Equal(before, (await app.StateAsync())["backdrop"]?.GetValue<string>());
+    });
+
     [Fact]
     [Trait(UiTest.TC, "TC-UI-27-03")]
     public Task Accent_color_setting_is_used_by_accent_controls() => UiTestContext.RunAsync(async ctx =>

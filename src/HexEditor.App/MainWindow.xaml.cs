@@ -95,6 +95,12 @@ public sealed partial class MainWindow : Window
     /// <summary>テーマ・背景素材を反映する (UI-26、UI-27)。</summary>
     public void ApplyAppearance()
     {
+        // 閉じたウィンドウには付けない (DispatcherQueue に積んだ反映が閉じたあとに動くことがある。AppWindow が null で落ちる)。
+        if (_closingConfirmed || AppWindow is null)
+        {
+            return;
+        }
+
 #if HEX_TEST_HOOKS
         ElementTheme before = Root.ActualTheme;
 #endif

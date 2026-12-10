@@ -70,8 +70,18 @@ public static class Appearance
     public static void ApplyBackdrop(Window window, FrameworkElement root, SettingsStore settings)
     {
         string backdrop = settings.GetString(BackdropKey, BackdropDefault);
-        window.SystemBackdrop = IsHighContrast || backdrop == "none" ? null
-            : new MicaBackdrop { Kind = backdrop == "micaAlt" ? MicaKind.BaseAlt : MicaKind.Base };
+        MicaKind? wanted = IsHighContrast || backdrop == "none" ? null : backdrop == "micaAlt" ? MicaKind.BaseAlt : MicaKind.Base;
+
+        // 同じ種類の背景素材が付いていれば付け直さない。コントラストテーマの切り替えでは色の設定の変更の知らせが何度も続けて来て、
+        // そのたびに新しい MicaBackdrop に置き換えると、前の素材の後始末と次の素材の接続が重なる。ハイコントラストの解除の直後に
+        // 別のハイコントラストにすると、プロセスが 0xC000027B で落ちたことがある (手動テスト TC-FOR-01-02 の撮影)。
+        MicaKind? current = window.SystemBackdrop is MicaBackdrop mica ? mica.Kind : null;
+        if (window.SystemBackdrop is not null and not MicaBackdrop || current != wanted)
+        {
+            window.SystemBackdrop = wanted is { } kind ? new MicaBackdrop { Kind = kind } : null;
+            BackdropReplacements++;
+        }
+
         if (root is Microsoft.UI.Xaml.Controls.Panel panel)
         {
             panel.Background = window.SystemBackdrop is null ? AnnotationBrushes.Get("WindowSolidBackgroundBrush", root, IsHighContrast) : null;
@@ -79,6 +89,9 @@ public static class Appearance
     }
 
     private static string? _lastBackdrop;
+
+    /// <summary>ウィンドウの背景素材を置き換えた回数 (テスト用。種類が変わらない呼び出しでは増えない)。</summary>
+    public static int BackdropReplacements { get; private set; }
 
     /// <summary>ウィンドウに設定した背景素材 ("Mica"、"MicaAlt"、"None")。</summary>
     public static string? AppliedBackdrop => _lastBackdrop;
