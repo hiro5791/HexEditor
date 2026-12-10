@@ -10281,4 +10281,10 @@ SHA-256 指纹: {2}
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>已对 {0} 个嵌入文件应用模板。有 {1, plural, other {# 个文件}}未应用，因为一个文档最多只能有 {2} 个应用。</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>已将文件地图导出到 {0}。</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>无法导出文件地图：{0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>支持开发(N)...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>N</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>支持开发</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>捐赠 赞助 donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>支持开发</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor 是免费的。如果它对你有帮助，你可以通过以下服务之一支持它的开发。页面将在浏览器中打开。HexEditor 不处理任何付款信息。</value></data>
 </root>

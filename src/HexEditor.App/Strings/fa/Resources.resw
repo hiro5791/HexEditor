@@ -10283,4 +10283,10 @@
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>الگوها بر {0} فایل نهفته اعمال شد. {1, plural, one {# فایل} other {# فایل}} اعمال نشد، زیرا یک سند حداکثر {2} اعمال می‌تواند داشته باشد.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>نقشهٔ فایل در {0} صادر شد.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>نقشهٔ فایل صادر نشد: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>حمایت از توسعه...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>ح</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>حمایت از توسعه</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>کمک مالی حامی donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>حمایت از توسعه</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor رایگان است. اگر برایتان مفید است، می‌توانید از طریق یکی از این سرویس‌ها از توسعهٔ آن حمایت کنید. صفحه در مرورگر باز می‌شود. HexEditor هیچ اطلاعات پرداختی را پردازش نمی‌کند.</value></data>
 </root>

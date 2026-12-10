@@ -10280,4 +10280,10 @@
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Шаблоны применены к {0} встроенным файлам. {1, plural, one {# файл не применен} few {# файла не применены} many {# файлов не применены} other {# файла не применены}}, так как в документе может быть не более {2} применений.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Карта файла экспортирована в {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Не удалось экспортировать карту файла: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Поддержать разработку...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>А</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Поддержать разработку</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>пожертвование спонсор donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Поддержать разработку</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor бесплатен. Если он вам полезен, вы можете поддержать его разработку через один из этих сервисов. Страница откроется в браузере. HexEditor не обрабатывает платёжные данные.</value></data>
 </root>

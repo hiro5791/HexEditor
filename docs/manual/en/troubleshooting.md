@@ -145,3 +145,13 @@ To report without picking a string, select **Report without choosing**. When the
 To see the key of a string, turn on **Show resource keys in tooltips** in the settings. Then point at text on the screen to see its key.
 
 If you want to fix a translation yourself, you can also send a Pull Request that edits the resource file (`.resw`). The steps are in the description on the report page.
+
+## Supporting development {#support-development}
+
+HexEditor is free. If it helps you, you can support its development with a donation.
+
+1. Select **Help > Support development**. You can also open it from **Support development** in **Help > About HexEditor**.
+2. The donation services (GitHub Sponsors and Ko-fi) are listed. Select the one you want to use.
+3. The donation page of that service opens in your default browser.
+
+HexEditor does not handle any payment details. All features are the same whether you donate or not, and HexEditor never asks for donations on its own.

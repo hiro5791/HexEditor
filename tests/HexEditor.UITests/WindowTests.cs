@@ -561,6 +561,30 @@ public sealed partial class WindowTests
     });
 
     [Fact]
+    [Trait(UiTest.TC, "TC-UI-40-03")]
+    public Task Support_development_opens_the_donation_page_of_the_chosen_service() => UiTestContext.RunAsync(async ctx =>
+    {
+        // ブラウザは起動しない (テスト用のビルドは URL の起動をログに書く)。
+        AppSession app = await ctx.StartAsync();
+
+        // 1. ヘルプ > 開発を支援する で、寄付のサービスを並べたダイアログが出る。GitHub Sponsors を押すと、そのページが開く。
+        await app.CommandAsync("Command_Support");
+        await app.WaitForDialogAsync("SupportDialog");
+        await app.UiaInvokeAsync("Support_GitHubSponsors");
+        string line = await app.WaitForLogAsync(l => l.Contains("Test hooks: launch ", StringComparison.Ordinal), "the donation page");
+        Assert.EndsWith("Test hooks: launch https://github.com/sponsors/hiro5791", line.TrimEnd(), StringComparison.Ordinal);
+        await app.WaitUntilAsync(async () => !await app.IsShownAsync("SupportDialog"), TimeSpan.FromSeconds(10), "the dialog closed");
+
+        // 2. バージョン情報の「開発を支援する」からも、同じダイアログが出る。
+        await app.CommandAsync("Command_About");
+        await app.WaitForDialogAsync("AboutDialog");
+        await app.UiaInvokeAsync("About_Support");
+        await app.WaitForDialogAsync("SupportDialog");
+        await app.InvokeDialogButtonAsync("Close");
+        await app.WaitUntilAsync(async () => !await app.IsShownAsync("SupportDialog"), TimeSpan.FromSeconds(10), "the dialog closed");
+    });
+
+    [Fact]
     [Trait(UiTest.TC, "TC-PKG-28-03")]
     public Task About_shows_the_version_with_the_commit_hash() => UiTestContext.RunAsync(async ctx =>
     {

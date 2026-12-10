@@ -10283,4 +10283,10 @@
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>طُبّقت القوالب على {0} ملفًا مضمّنًا. لم يُطبَّق على {1, plural, zero {# ملف} one {ملف واحد} two {ملفان} few {# ملفات} many {# ملفًا} other {# ملف}} لأن المستند الواحد يمكن أن يحتوي على {2} تطبيقًا كحد أقصى.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>صُدّرت خريطة الملف إلى {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>تعذر تصدير خريطة الملف: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>دعم التطوير...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>د</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>دعم التطوير</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>تبرع رعاية donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>دعم التطوير</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor مجاني. إذا كان مفيدًا لك، يمكنك دعم تطويره عبر إحدى هذه الخدمات. تُفتح الصفحة في المتصفح. لا يتعامل HexEditor مع أي بيانات دفع.</value></data>
 </root>

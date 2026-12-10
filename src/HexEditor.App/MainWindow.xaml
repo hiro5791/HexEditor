@@ -568,6 +568,7 @@
                         <MenuFlyoutItem x:Uid="Menu_Help_Report" cmd:CommandUi.Id="help.reportProblem" AutomationProperties.AutomationId="Command_ReportProblem" />
                         <MenuFlyoutItem x:Uid="Menu_Help_ReportTranslation" cmd:CommandUi.Id="help.reportTranslation" AutomationProperties.AutomationId="Command_ReportTranslation" />
                         <MenuFlyoutItem x:Uid="Menu_Help_CheckForUpdates" cmd:CommandUi.Id="help.checkForUpdates" AutomationProperties.AutomationId="Command_CheckForUpdates" />
+                        <MenuFlyoutItem x:Uid="Menu_Help_Support" cmd:CommandUi.Id="help.support" AutomationProperties.AutomationId="Command_Support" />
                         <MenuFlyoutSeparator />
                         <MenuFlyoutItem x:Uid="Menu_Help_About" cmd:CommandUi.Id="help.about" AutomationProperties.AutomationId="Command_About" />
                     </MenuBarItem>

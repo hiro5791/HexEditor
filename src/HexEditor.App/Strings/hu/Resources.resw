@@ -10280,4 +10280,10 @@ A kapcsolat nem jön létre, hacsak nem dönt a kulcs cseréje mellett.</value><
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>A sablonok alkalmazva {0} beágyazott fájlra. {1, plural, one {# fájlra nem lett alkalmazva} other {# fájlra nem lett alkalmazva}}, mert egy dokumentumnak legfeljebb {2} alkalmazása lehet.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>A fájltérkép exportálva ide: {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>A fájltérképet nem sikerült exportálni: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>A fejlesztés támogatása...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>T</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>A fejlesztés támogatása</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>adomány szponzor donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>A fejlesztés támogatása</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>A HexEditor ingyenes. Ha hasznos az Ön számára, az alábbi szolgáltatások egyikén keresztül támogathatja a fejlesztését. Az oldal a böngészőben nyílik meg. A HexEditor nem kezel fizetési adatokat.</value></data>
 </root>

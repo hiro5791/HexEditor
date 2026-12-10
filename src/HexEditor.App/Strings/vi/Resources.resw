@@ -10281,4 +10281,10 @@ Kết nối sẽ không được thực hiện trừ khi bạn chọn thay khóa
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Đã áp dụng mẫu cho {0} tệp nhúng. {1, plural, other {# tệp}} chưa được áp dụng vì một tài liệu chỉ có thể có tối đa {2} lần áp dụng.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Đã xuất bản đồ tệp ra {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Không thể xuất bản đồ tệp: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Ủng hộ phát triển...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>N</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Ủng hộ phát triển</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>quyên góp tài trợ donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Ủng hộ phát triển</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor miễn phí. Nếu phần mềm hữu ích với bạn, bạn có thể ủng hộ việc phát triển qua một trong các dịch vụ sau. Trang sẽ mở trong trình duyệt. HexEditor không xử lý bất kỳ thông tin thanh toán nào.</value></data>
 </root>

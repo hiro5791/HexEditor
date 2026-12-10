@@ -10281,4 +10281,10 @@
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>ใช้เทมเพลตกับไฟล์ที่ฝังอยู่ {0} ไฟล์แล้ว {1, plural, other {# ไฟล์}}ไม่ได้ใช้ เพราะเอกสารหนึ่งมีการใช้เทมเพลตได้สูงสุด {2} รายการ</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>ส่งออกแผนที่ไฟล์ไปยัง {0} แล้ว</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>ส่งออกแผนที่ไฟล์ไม่ได้: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>สนับสนุนการพัฒนา(N)...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>N</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>สนับสนุนการพัฒนา</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>บริจาค สปอนเซอร์ donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>สนับสนุนการพัฒนา</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor ใช้งานได้ฟรี หากมีประโยชน์ต่อคุณ คุณสามารถสนับสนุนการพัฒนาผ่านบริการใดบริการหนึ่งต่อไปนี้ หน้าเว็บจะเปิดในเบราว์เซอร์ HexEditor ไม่จัดการข้อมูลการชำระเงินใด ๆ</value></data>
 </root>

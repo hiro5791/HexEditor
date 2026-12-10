@@ -10281,4 +10281,10 @@ SHA-256 지문: {2}
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>내장 파일 {0}개에 템플릿을 적용했습니다. 문서 하나에는 적용을 최대 {2}개까지만 둘 수 있어 {1, plural, other {파일 #개}}는 적용하지 않았습니다.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>파일 맵을 {0}에 내보냈습니다.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>파일 맵을 내보낼 수 없습니다: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>개발 지원(N)...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>N</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>개발 지원</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>후원 기부 donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>개발 지원</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor는 무료입니다. 도움이 되었다면 다음 서비스 중 하나를 통해 개발을 지원할 수 있습니다. 페이지는 브라우저에서 열립니다. HexEditor는 결제 정보를 다루지 않습니다.</value></data>
 </root>

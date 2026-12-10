@@ -109,6 +109,12 @@ public sealed partial class MainWindow
         };
         body.Children.Add(dataFolder);
         body.Children.Add(new TextBlock { Text = Loc.Get("About_NoTelemetry"), TextWrapping = TextWrapping.Wrap });
+
+        // 開発を支援する (UI-40 の仕様 6)。バージョン情報を閉じてから寄付の画面を出す。
+        bool showSupport = false;
+        var support = new HyperlinkButton { Content = Loc.Get("Support_Title"), Padding = new Thickness(0) };
+        AutomationProperties.SetAutomationId(support, "About_Support");
+        body.Children.Add(support);
         body.Children.Add(new TextBlock
         {
             Text = Loc.Get("About_License"),
@@ -129,6 +135,11 @@ public sealed partial class MainWindow
             DefaultButton = ContentDialogButton.Close,
         };
         AutomationProperties.SetAutomationId(dialog, "AboutDialog");
+        support.Click += (_, _) =>
+        {
+            showSupport = true;
+            dialog.Hide();
+        };
 
         // ボタンは 3 つを同じ幅で並べるため、既定の幅 (最大 548 px) では長い訳 (疑似翻訳で確認) が切れる。幅を広げる (UI-46)。
         dialog.Resources["ContentDialogMinWidth"] = 720.0;
@@ -143,9 +154,54 @@ public sealed partial class MainWindow
             SystemClipboard.SetContent(package);
         };
         ContentDialogResult result = await dialog.ShowQueuedAsync();
-        if (result == ContentDialogResult.Secondary)
+        if (showSupport)
+        {
+            await ShowSupportDialogAsync();
+        }
+        else if (result == ContentDialogResult.Secondary)
         {
             await ShowThirdPartyNoticesAsync();
+        }
+    }
+
+    /// <summary>
+    /// 開発を支援する (UI-40 の仕様 6〜8): 寄付を受け付けるサービスを並べ、押したサービスのページをブラウザで開く。
+    /// サービス名は固有名詞なので訳さない。アプリはページを開くだけで、支払いの情報は扱わない。
+    /// </summary>
+    private async Task ShowSupportDialogAsync()
+    {
+        var body = new StackPanel { Spacing = 12, MaxWidth = 460 };
+        body.Children.Add(new TextBlock { Text = Loc.Get("Support_Body"), TextWrapping = TextWrapping.Wrap });
+        ContentDialog dialog = NewDialog(Loc.Get("Support_Title"), body);
+        AutomationProperties.SetAutomationId(dialog, "SupportDialog");
+        dialog.CloseButtonText = Loc.Get("Common_Close");
+        dialog.DefaultButton = ContentDialogButton.Close;
+
+        Uri? chosen = null;
+        foreach (Core.Help.SupportLink link in Core.Help.SupportLinks.Available)
+        {
+            string name = link.Service switch
+            {
+                Core.Help.SupportService.GitHubSponsors => "GitHub Sponsors",
+                Core.Help.SupportService.KoFi => "Ko-fi",
+                _ => "PayPal",
+            };
+            var button = new Button { Content = name, HorizontalAlignment = HorizontalAlignment.Stretch, MinWidth = 240 };
+            AutomationProperties.SetAutomationId(button, "Support_" + link.Service);
+            ToolTipService.SetToolTip(button, link.Url.AbsoluteUri);
+            button.Click += (_, _) =>
+            {
+                chosen = link.Url;
+                dialog.Hide();
+            };
+            body.Children.Add(button);
+        }
+
+        await dialog.ShowQueuedAsync();
+        if (chosen is not null)
+        {
+            // ダイアログを閉じてから開く (オフラインモードの確認 UI-58 も ContentDialog のため、重ねて出せない)。
+            await OpenUriAsync(chosen);
         }
     }
 
