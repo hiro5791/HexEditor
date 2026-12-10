@@ -1,3 +1,4 @@
 # GitHub のリポジトリのページに「Sponsor」ボタンを出す (09 の UI-40 の仕様 6)。
 # アプリの「開発を支援する」と同じアカウントにする (src/HexEditor.Core/Help/SupportLinks.cs)。
 github: [hiro5791]
+ko_fi: hiro5791

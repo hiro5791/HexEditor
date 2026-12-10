@@ -23,7 +23,7 @@ public static partial class SupportLinks
     public const string GitHubSponsorsAccount = "hiro5791";
 
     /// <summary>Ko-fi のアカウント (https://ko-fi.com/&lt;名前&gt;)。空なら出さない。</summary>
-    public const string KoFiAccount = "";
+    public const string KoFiAccount = "hiro5791";
 
     /// <summary>PayPal.Me のアカウント (https://www.paypal.com/paypalme/&lt;名前&gt;)。空なら出さない。</summary>
     public const string PayPalMeAccount = "";
