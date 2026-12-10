@@ -67,7 +67,7 @@
 2. .NET と Windows App SDK はパッケージに同梱する (自己完結型。`WindowsAppSDKSelfContained=true`、`SelfContained=true`)。Windows App SDK のフレームワークパッケージに依存しない。
 3. パッケージは自分たちでは署名しない。Microsoft Store が署名して配る (PKG-04、PKG-25)。署名のない MSIX は一般の利用者がインストールできないため、Store の外では配らない。
 4. 更新は Microsoft Store の仕組みで行う (PKG-19)。
-5. パッケージの ID: `Name` は `HexEditor`、プレビュー版も同じ ID とする (PKG-21)。`PublisherDisplayName` は `Hiroyura`。`Publisher` (パッケージ ID の発行者の文字列) は Microsoft Store が割り当てた値を使う (Partner Center に表示される値をマニフェストに書く)。
+5. パッケージの ID: Microsoft Store で予約した名前は「TekuTeku Hex Editor」(Store ID `9NF82B7DTVZC`。「HexEditor」は他の発行者が使っていて予約できなかった)。`Name` は `9B6C9F60.TekuTekuHexEditor`、`Publisher` は `CN=E5A55C73-7E5B-4BF9-B37E-C562F23A3A5E` (どちらも Partner Center に表示される、Store が割り当てた値)、`PublisherDisplayName` は `Hiroyura`。プレビュー版も同じ ID とする (PKG-21)。パッケージの表示名 (`AppDisplayName`) は、Store の決まり (予約した名前と一致させる) により全言語で「TekuTeku Hex Editor」とする。アプリの画面の中の名前は HexEditor のまま。
 6. 最低の OS は `TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0"` (00-overview.md 4 章)。
 
 **画面**: Microsoft Store のインストールの画面 (アプリ側の UI はない)。

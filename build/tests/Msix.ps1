@@ -55,14 +55,14 @@ function New-SignedTestMsix([Parameter(Mandatory)][string]$Path) {
 function Install-TestMsix([Parameter(Mandatory)][string]$Path) {
     $signed = New-SignedTestMsix $Path
     try { Add-AppxPackage -Path $signed } finally { Remove-Item $signed -Force -ErrorAction SilentlyContinue }
-    $package = Get-AppxPackage -Name HexEditor
+    $package = Get-AppxPackage -Name 9B6C9F60.TekuTekuHexEditor
     if (-not $package) { throw 'the MSIX package was not installed' }
     $package
 }
 
 function Uninstall-TestMsix {
     Get-Process HexEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*\WindowsApps\*' } | Stop-Process -Force
-    foreach ($p in @(Get-AppxPackage -Name HexEditor)) { Remove-AppxPackage -Package $p.PackageFullName }
+    foreach ($p in @(Get-AppxPackage -Name 9B6C9F60.TekuTekuHexEditor)) { Remove-AppxPackage -Package $p.PackageFullName }
 }
 
 # The execution alias of the MSIX version (PKG-03): %LocalAppData%\Microsoft\WindowsApps\hexeditor.exe.

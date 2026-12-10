@@ -309,7 +309,7 @@ Délka: {2} (bajty: {3})</value></data>
   <data name="HexView_Char_Space" xml:space="preserve"><value>mezera</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>netisknutelný znak</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>Odstraněno bajtů: {0}</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Rychlý šestnáctkový editor pro soubory a disky libovolné velikosti</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Stávající okno nereaguje, proto se soubor otevřel v nové instanci.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Nastavení se nebude ukládat, protože do složky dat nelze zapisovat.</value></data>

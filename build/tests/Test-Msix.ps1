@@ -70,7 +70,7 @@ Invoke-TestCase 'TC-PKG-03-01' 'file type associations of the MSIX version' {
     Assert-True ($isoDefault -eq $isoDefaultBefore) "the default app of .iso changed: '$isoDefaultBefore' -> '$isoDefault'"
     $handlers = @([HexTest.ExplorerNative]::OpenWithHandlers('.iso'))
     Write-Host "Open with .iso: $($handlers -join '; ')"
-    Assert-True (@($handlers | Where-Object { $_ -match 'HexEditor' }).Count -ge 1) 'HexEditor is not an "Open with" handler of .iso'
+    Assert-True (@($handlers | Where-Object { $_ -match 'Hex ?Editor' }).Count -ge 1) 'HexEditor is not an "Open with" handler of .iso'
 }
 
 Invoke-TestCase 'TC-UI-55-01' 'Windows 11 context menu: one top-level "Open with HexEditor"' {
@@ -199,7 +199,7 @@ Invoke-TestCase 'TC-PKG-03-04' 'Start menu description in German' {
         Set-WinUserLanguageList -LanguageList de-DE, en-US -Force
         $query = @'
 $m = [Windows.Management.Deployment.PackageManager, Windows.Management.Deployment, ContentType = WindowsRuntime]::new()
-$p = $m.FindPackagesForUser('') | Where-Object { $_.Id.Name -eq 'HexEditor' } | Select-Object -First 1
+$p = $m.FindPackagesForUser('') | Where-Object { $_.Id.Name -eq '9B6C9F60.TekuTekuHexEditor' } | Select-Object -First 1
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $p.GetAppListEntries()[0].DisplayInfo.Description
 '@
@@ -219,7 +219,7 @@ if ($PreviewMsix -and $StableMsix) {
         $stable = Install-TestMsix $StableMsix
         # 2. The installed version.
         Assert-True ("$($stable.Version)" -eq '1.3.999.0') "the installed version is $($stable.Version), expected 1.3.999.0"
-        Assert-True (@(Get-AppxPackage -Name HexEditor).Count -eq 1) 'two HexEditor packages are installed'
+        Assert-True (@(Get-AppxPackage -Name 9B6C9F60.TekuTekuHexEditor).Count -eq 1) 'two HexEditor packages are installed'
     }
     Uninstall-TestMsix
 }

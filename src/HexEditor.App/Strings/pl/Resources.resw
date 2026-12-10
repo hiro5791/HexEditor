@@ -309,7 +309,7 @@ Długość: {2} (bajty: {3})</value></data>
   <data name="HexView_Char_Space" xml:space="preserve"><value>spacja</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>znak niedrukowalny</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>Usunięte bajty: {0}</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Szybki edytor szesnastkowy do plików i dysków dowolnej wielkości</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Istniejące okno nie odpowiada, więc otwarto w nowym wystąpieniu.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Ustawienia nie będą zapisywane, ponieważ nie można zapisywać w folderze danych.</value></data>

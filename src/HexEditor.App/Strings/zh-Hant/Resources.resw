@@ -309,7 +309,7 @@
   <data name="HexView_Char_Space" xml:space="preserve"><value>空格</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>無法列印的字元</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>已刪除 {0} 個位元組</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>可處理任何大小檔案和磁碟的快速十六進位編輯器</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>現有視窗沒有回應，因此已在新的執行個體中開啟。</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>無法寫入資料資料夾，因此不會儲存設定。</value></data>

@@ -258,7 +258,7 @@ jobs:
           & $signtool.FullName sign /fd SHA256 /sha1 $cert.Thumbprint $signed
           if ($LASTEXITCODE -ne 0) { throw 'signing the test package failed' }
           Add-AppxPackage -Path $signed
-          $pkg = Get-AppxPackage -Name HexEditor
+          $pkg = Get-AppxPackage -Name 9B6C9F60.TekuTekuHexEditor
           if (-not $pkg) { throw 'the MSIX package was not installed' }
           Start-Process "shell:AppsFolder\$($pkg.PackageFamilyName)!App"
           Start-Sleep -Seconds 10

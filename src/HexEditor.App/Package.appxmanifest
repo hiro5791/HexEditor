@@ -2,8 +2,7 @@
 <!--
   MSIX 版 (Microsoft Store 版) のマニフェスト (PKG-02、PKG-03)。
   - Identity の Version はビルド時に HexVersion から作る (PKG-28。HexEditor.App.csproj の HexGenerateAppxManifest)。ここの値は使わない。
-  - TODO(PKG-02 の仕様 5): Publisher は Partner Center でアプリ名を予約した後に、Store が割り当てた値 (CN=...) に置き換える。
-    それまでは仮の値。
+  - Name と Publisher は Partner Center で予約した「TekuTeku Hex Editor」(Store ID 9NF82B7DTVZC) に Store が割り当てた値 (PKG-02 の仕様 5)。
   - 表示名と説明は言語ごとのリソース (Strings/<言語>/Resources.resw の AppDisplayName、AppDescription)。
 -->
 <Package
@@ -16,8 +15,8 @@
   xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
   IgnorableNamespaces="uap rescap uap5 desktop4 desktop5 com">
   <Identity
-    Name="HexEditor"
-    Publisher="CN=Hiroyura"
+    Name="9B6C9F60.TekuTekuHexEditor"
+    Publisher="CN=E5A55C73-7E5B-4BF9-B37E-C562F23A3A5E"
     Version="0.0.0.0" />
   <Properties>
     <DisplayName>ms-resource:AppDisplayName</DisplayName>

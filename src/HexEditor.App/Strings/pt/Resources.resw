@@ -309,7 +309,7 @@ Comprimento: {2} ({3} bytes)</value></data>
   <data name="HexView_Char_Space" xml:space="preserve"><value>espaço</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>caractere não imprimível</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>{0} bytes excluídos</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Um editor hexadecimal rápido para arquivos e discos de qualquer tamanho</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>A janela existente não está respondendo, por isso o conteúdo foi aberto em uma nova instância.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>As configurações não serão salvas porque não é possível gravar na pasta de dados.</value></data>

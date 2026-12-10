@@ -309,7 +309,7 @@
   <data name="HexView_Char_Space" xml:space="preserve"><value>ช่องว่าง</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>อักขระที่พิมพ์ไม่ได้</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>ลบ {0} ไบต์แล้ว</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>ตัวแก้ไขเลขฐานสิบหกที่รวดเร็วสำหรับไฟล์และดิสก์ทุกขนาด</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>หน้าต่างที่มีอยู่ไม่ตอบสนอง จึงเปิดในอินสแตนซ์ใหม่</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>จะไม่บันทึกการตั้งค่า เนื่องจากไม่สามารถเขียนลงในโฟลเดอร์ข้อมูลได้</value></data>

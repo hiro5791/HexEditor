@@ -309,7 +309,7 @@ Lungime: {2} ({3} octeți)</value></data>
   <data name="HexView_Char_Space" xml:space="preserve"><value>spațiu</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>caracter neimprimabil</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>{0} octeți șterși</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Un editor hexazecimal rapid pentru fișiere și discuri de orice dimensiune</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Fereastra existentă nu răspunde, așa că s-a deschis într-o instanță nouă.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Setările nu vor fi salvate, deoarece nu se poate scrie în folderul de date.</value></data>

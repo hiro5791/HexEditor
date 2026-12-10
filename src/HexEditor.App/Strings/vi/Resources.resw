@@ -309,7 +309,7 @@ Cuối (bao gồm byte này): {1}
   <data name="HexView_Char_Space" xml:space="preserve"><value>dấu cách</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>ký tự không in được</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>Đã xóa {0} byte</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Trình chỉnh sửa hex nhanh cho tệp và ổ đĩa ở mọi kích thước</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Cửa sổ hiện tại không phản hồi nên nội dung này đã được mở trong một phiên bản mới.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Cài đặt sẽ không được lưu vì không thể ghi vào thư mục dữ liệu.</value></data>
