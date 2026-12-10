@@ -151,7 +151,7 @@ If you want to fix a translation yourself, you can also send a Pull Request that
 HexEditor is free. If it helps you, you can support its development with a donation.
 
 1. Select **Help > Support development**. You can also open it from **Support development** in **Help > About HexEditor**.
-2. The donation services (GitHub Sponsors, Ko-fi and PayPal) are listed. Select the one you want to use.
+2. The donation services (GitHub Sponsors and Ko-fi) are listed. Select the one you want to use.
 3. The donation page of that service opens in your default browser.
 
 HexEditor does not handle any payment details. All features are the same whether you donate or not, and HexEditor never asks for donations on its own.
