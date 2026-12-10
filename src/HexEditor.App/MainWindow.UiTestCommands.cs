@@ -49,6 +49,7 @@ public sealed partial class MainWindow
         "stats" => await TestStatisticsAsync(request),
         "fileType" => await TestFileTypeAsync(request),
         "systemColorsChanged" => await TestSystemColorsChangedAsync(request),
+        "captionFocus" => await TestCaptionFocusAsync(),
 
         // ファイル・セッションの命令 (MainWindow.FilesTestCommands.cs)、コマンド・パネル・設定の命令 (MainWindow.FrameworkTestCommands.cs)。
         _ => await HandleFilesTestCommandAsync(cmd, request) ?? await HandleToolsCalcTestCommandAsync(cmd, request) ?? await HandleFrameworkTestCommandAsync(cmd, request)
@@ -107,6 +108,46 @@ public sealed partial class MainWindow
         {
             ["replacements"] = Appearance.BackdropReplacements - before,
             ["backdrop"] = Appearance.AppliedBackdrop,
+        };
+    }
+
+    /// <summary>
+    /// タイトルバーを押したあとのフォーカスの戻し (MainWindow.CaptionFocus.cs)。Hex ビューにフォーカスを置き、見えない枠 (いちばん外側の
+    /// ScrollViewer) へ移してから戻す。実際のキャプションの押下は前面に出す必要があるため、ここでは押下のあとと同じ状態を作る。
+    /// </summary>
+    private async Task<JsonObject> TestCaptionFocusAsync()
+    {
+        HexView? view = CurrentView();
+        bool hexFocused = view?.Focus(FocusState.Programmatic) == true;
+
+        // フォーカスの移動の知らせ (FocusManager.GotFocus) は後から届く。実際の操作と同じく、届いてから次へ進む。
+        async Task IdleAsync()
+        {
+            var done = new TaskCompletionSource();
+            DispatcherQueue.TryEnqueue(Microsoft.UI.Dispatching.DispatcherQueuePriority.Low, () => done.SetResult());
+            await done.Task;
+        }
+
+        await IdleAsync();
+        DependencyObject top = Root;
+        while (VisualTreeHelper.GetParent(top) is { } parent)
+        {
+            top = parent;
+        }
+
+        bool moved = top is ScrollViewer scroller && IsRootScroller(scroller) && scroller.Focus(FocusState.Programmatic);
+        await IdleAsync();
+        string? during = (FocusManager.GetFocusedElement(Root.XamlRoot) as FrameworkElement)?.GetType().Name;
+        bool restored = RestoreFocusAfterCaption();
+        var after = FocusManager.GetFocusedElement(Root.XamlRoot) as FrameworkElement;
+        return new JsonObject
+        {
+            ["hexFocused"] = hexFocused,
+            ["moved"] = moved,
+            ["during"] = during,
+            ["restored"] = restored,
+            ["after"] = after?.GetType().Name,
+            ["afterIsCurrentView"] = after is not null && ReferenceEquals(after, view),
         };
     }
 
@@ -388,7 +429,8 @@ public sealed partial class MainWindow
 
         bool tabStop = top.IsTabStop;
         top.IsTabStop = true;
-        bool moved = top.Focus(FocusState.Pointer);
+        // ポインターでの移動は、タイトルバーを押したときの移動として取り消される (MainWindow.CaptionFocus.cs)。プログラムからの移動にする。
+        bool moved = top.Focus(FocusState.Programmatic);
         top.IsTabStop = tabStop;
         return moved;
     }
