@@ -267,6 +267,12 @@ if ($TestZip) {
         }
         Assert-True ([System.IO.File]::ReadAllBytes($file)[0] -eq 0xFF) 'the file was not saved'
 
+        if ($procmon -and $recorded.Total -eq 0) {
+            # Not a single registry event of any process: the driver did not record on this runner (it happens now and
+            # then on hosted runners). That says nothing about HexEditor; the export comparison below still runs.
+            Add-TestNote 'TC-PKG-06-01: Process Monitor recorded no registry events of any process on this runner; only the export of HKCU\Software before and after was compared.'
+            $procmon = $null
+        }
         if ($procmon) {
             Assert-True ($recorded.Processes.Count -gt 0) 'Process Monitor recorded no registry events of HexEditor.exe'
             $writes = @($recorded.Writes |

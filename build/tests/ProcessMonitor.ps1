@@ -19,7 +19,25 @@ function Get-ProcessMonitor([Parameter(Mandatory)][string]$Folder) {
 }
 
 # Starts recording every event into the backing file (no filter; the events are filtered after the export).
+# On some runners the driver records nothing at first; when the start probe sees no event, Process Monitor is
+# stopped and started again once.
 function Start-ProcessMonitor([Parameter(Mandatory)][string]$Exe, [Parameter(Mandatory)][string]$BackingFile) {
+    for ($try = 1; $try -le 2; $try++) {
+        if (Start-ProcessMonitorOnce $Exe $BackingFile) { return }
+        if ($try -eq 1) {
+            Write-Host 'Process Monitor: the backing file did not grow during the start probe; starting it again.'
+            Start-Process $Exe -ArgumentList '/AcceptEula /Terminate' -Wait
+            $deadline = (Get-Date).AddSeconds(30)
+            while ((Get-Date) -lt $deadline -and (Test-Path $BackingFile)) {
+                try { Remove-Item $BackingFile -Force -ErrorAction Stop } catch { Start-Sleep -Milliseconds 500 }
+            }
+        }
+    }
+    Write-Host 'Process Monitor: the backing file did not grow during the start probe; continuing (the caller checks the recording).'
+}
+
+# One start. Returns $true when the start probe proved that events are recorded.
+function Start-ProcessMonitorOnce([string]$Exe, [string]$BackingFile) {
     Start-Process $Exe -ArgumentList "/AcceptEula /Quiet /Minimized /BackingFile `"$BackingFile`""
     $deadline = (Get-Date).AddSeconds(60)
     $started = $false
@@ -35,10 +53,10 @@ function Start-ProcessMonitor([Parameter(Mandatory)][string]$Exe, [Parameter(Man
         & reg.exe query 'HKCU\Software' | Out-Null
         Start-Sleep -Milliseconds 700
         $now = (Get-Item $BackingFile).Length
-        if ($now -gt $size) { Start-Sleep -Seconds 2; return }
+        if ($now -gt $size) { Start-Sleep -Seconds 2; return $true }
         $size = $now
     }
-    Write-Host 'Process Monitor: the backing file did not grow during the start probe; continuing (the caller checks the recording).'
+    $false
 }
 
 # Registry writes. RegCreateKey also opens existing keys (RegCreateKeyEx), so it counts only when it created a key
@@ -116,5 +134,5 @@ function Read-RegistryWrites([Parameter(Mandatory)][string]$Csv, [Parameter(Mand
         }
     }
     Write-Host "Process Monitor: registry events of $(@($processes) -join ', '); $($rows.Count) writes. (registry events of all processes: $total; CSV lines: $lines)"
-    [pscustomobject]@{ Processes = @($processes); Writes = $rows.ToArray() }
+    [pscustomobject]@{ Processes = @($processes); Writes = $rows.ToArray(); Total = $total }
 }
