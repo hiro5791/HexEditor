@@ -6,6 +6,10 @@ The release workflow uses the section for the tagged version as the release note
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-10
+
+First release. In the Microsoft Store, HexEditor is listed as TekuTeku Hex Editor.
+
 ### Added
 
 - Opening, viewing, editing (overwrite and insert), searching and saving files of any size without loading them into memory.
@@ -28,3 +32,4 @@ The release workflow uses the section for the tagged version as the release note
 - Process snapshots and minidumps, GDB remote debugging targets, SFTP files and UDP capture with a packets panel.
 - Template visualizers (images, tables, colors and charts in the structure view) and an online template repository with signed indexes.
 - Automation through a JSON-RPC named pipe (off by default; current user only).
+- Help > Support development: donate through GitHub Sponsors or Ko-fi. HexEditor never asks for donations on its own, and every feature stays free.
