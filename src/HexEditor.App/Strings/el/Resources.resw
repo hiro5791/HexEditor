@@ -10283,4 +10283,10 @@ Byte προς αλλαγή: {2}
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Εφαρμόστηκαν πρότυπα σε {0} ενσωματωμένα αρχεία. {1, plural, one {# αρχείο δεν εφαρμόστηκε} other {# αρχεία δεν εφαρμόστηκαν}}, επειδή ένα έγγραφο μπορεί να έχει το πολύ {2} εφαρμογές.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Ο χάρτης αρχείου εξήχθη στο {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Ο χάρτης αρχείου δεν μπόρεσε να εξαχθεί: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Υποστήριξη ανάπτυξης...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>Υ</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Υποστήριξη ανάπτυξης</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>δωρεά χορηγός donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Υποστήριξη ανάπτυξης</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>Το HexEditor είναι δωρεάν. Αν σας βοηθά, μπορείτε να υποστηρίξετε την ανάπτυξή του μέσω μιας από αυτές τις υπηρεσίες. Η σελίδα ανοίγει στο πρόγραμμα περιήγησης. Το HexEditor δεν χειρίζεται στοιχεία πληρωμής.</value></data>
 </root>

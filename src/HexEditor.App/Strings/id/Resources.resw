@@ -10283,4 +10283,10 @@ Koneksi tidak dibuat kecuali Anda memilih untuk mengganti kunci.</value></data>
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Templat diterapkan ke {0} file tersemat. {1, plural, other {# file}} tidak diterapkan karena satu dokumen hanya dapat memiliki maksimal {2} penerapan.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Peta file diekspor ke {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Peta file tidak dapat diekspor: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Dukung Pengembangan...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>U</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Dukung pengembangan</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>donasi sponsor donate</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Dukung pengembangan</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor gratis. Jika bermanfaat bagi Anda, Anda dapat mendukung pengembangannya melalui salah satu layanan ini. Halaman dibuka di browser. HexEditor tidak menangani data pembayaran apa pun.</value></data>
 </root>

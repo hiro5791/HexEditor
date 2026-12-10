@@ -10280,4 +10280,10 @@ Spojení se nenaváže, pokud se nerozhodnete klíč nahradit.</value></data>
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Šablony byly použity u {0} vložených souborů. {1, plural, one {# soubor nebyl použit} few {# soubory nebyly použity} many {# souboru nebylo použito} other {# souborů nebylo použito}}, protože dokument může mít nejvýše {2} použití.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Mapa souboru byla exportována do {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Mapu souboru se nepodařilo exportovat: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Podpořit vývoj...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>T</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Podpořit vývoj</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>dar sponzor donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Podpořit vývoj</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor je zdarma. Pokud vám pomáhá, můžete podpořit jeho vývoj prostřednictvím jedné z těchto služeb. Stránka se otevře v prohlížeči. HexEditor nezpracovává žádné platební údaje.</value></data>
 </root>

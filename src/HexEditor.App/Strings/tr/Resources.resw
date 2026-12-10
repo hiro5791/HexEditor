@@ -10283,4 +10283,10 @@ Anahtarı değiştirmeyi seçmedikçe bağlantı kurulmaz.</value></data>
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>{0} gömülü dosyaya şablon uygulandı. Bir belgede en fazla {2} uygulama olabileceğinden {1, plural, one {# dosya} other {# dosya}} uygulanmadı.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Dosya haritası {0} konumuna dışarı aktarıldı.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Dosya haritası dışarı aktarılamadı: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Geliştirmeyi Destekle...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>D</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Geliştirmeyi destekle</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>bağış sponsor donate</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Geliştirmeyi destekle</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor ücretsizdir. İşinize yarıyorsa, bu hizmetlerden biri aracılığıyla geliştirilmesini destekleyebilirsiniz. Sayfa tarayıcıda açılır. HexEditor hiçbir ödeme bilgisini işlemez.</value></data>
 </root>

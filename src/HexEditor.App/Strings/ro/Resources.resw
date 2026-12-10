@@ -10280,4 +10280,10 @@ Conexiunea nu se stabilește decât dacă alegeți să înlocuiți cheia.</value
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Șabloane aplicate la {0} fișiere încorporate. {1, plural, one {# fișier nu a fost aplicat} few {# fișiere nu au fost aplicate} other {# de fișiere nu au fost aplicate}}, deoarece un document poate avea cel mult {2} aplicări.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Harta fișierului a fost exportată în {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Harta fișierului nu a putut fi exportată: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Susțineți dezvoltarea...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>S</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Susțineți dezvoltarea</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>donație sponsor donate</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Susțineți dezvoltarea</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor este gratuit. Dacă vă este util, puteți susține dezvoltarea sa prin unul dintre aceste servicii. Pagina se deschide în browser. HexEditor nu gestionează date de plată.</value></data>
 </root>

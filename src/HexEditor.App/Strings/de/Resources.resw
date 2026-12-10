@@ -10283,4 +10283,10 @@ Die Verbindung wird nur hergestellt, wenn Sie den Schlüssel ersetzen.</value></
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Vorlagen auf {0} eingebettete Dateien angewendet. {1, plural, one {# Datei wurde} other {# Dateien wurden}} nicht angewendet, weil ein Dokument höchstens {2} Anwendungen haben kann.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Die Dateikarte wurde nach {0} exportiert.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Die Dateikarte konnte nicht exportiert werden: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Entwicklung unterstützen...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>E</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Entwicklung unterstützen</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>spenden sponsor donate</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Entwicklung unterstützen</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor ist kostenlos. Wenn er Ihnen hilft, können Sie seine Entwicklung über einen dieser Dienste unterstützen. Die Seite wird im Browser geöffnet. HexEditor verarbeitet keine Zahlungsdaten.</value></data>
 </root>

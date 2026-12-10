@@ -277,6 +277,7 @@ public sealed partial class MainWindow
         Commands.Register("help.reportProblem", () => ReportProblem_Click(this, e));
         RegisterPackagingCommands();
         Commands.Register("help.about", () => About_Click(this, e));
+        Commands.Register("help.support", ShowSupportDialogAsync);
 
         // 引数を尋ねるコマンド (UI-17 の仕様 7) の処理。他の登録の後に呼ぶ。
         RegisterArgumentHandlers();

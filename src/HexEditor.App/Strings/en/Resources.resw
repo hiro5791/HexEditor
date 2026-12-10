@@ -10290,4 +10290,10 @@ The connection is not made unless you choose to replace the key.</value></data>
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Applied templates to {0} embedded files. {1, plural, one {# file was} other {# files were}} not applied because a document can have at most {2} applications.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Exported the file map to {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>The file map could not be exported: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Support development...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>P</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Support development</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>donate sponsor ko-fi paypal</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Support development</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor is free. If it helps you, you can support its development through one of these services. The page opens in your browser. HexEditor does not handle any payment details.</value></data>
 </root>

@@ -10283,4 +10283,10 @@ Połączenie nie zostanie nawiązane, dopóki nie wybierzesz zastąpienia klucza
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>Zastosowano szablony do {0} osadzonych plików. {1, plural, one {# pliku nie zastosowano} few {# plików nie zastosowano} many {# plików nie zastosowano} other {# pliku nie zastosowano}}, ponieważ dokument może mieć najwyżej {2} zastosowań.</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>Mapa pliku została wyeksportowana do {0}.</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>Nie można wyeksportować mapy pliku: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>Wesprzyj rozwój...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>W</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>Wesprzyj rozwój</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>darowizna sponsor donate</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>Wesprzyj rozwój</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor jest bezpłatny. Jeśli Ci pomaga, możesz wesprzeć jego rozwój za pomocą jednej z tych usług. Strona otworzy się w przeglądarce. HexEditor nie przetwarza żadnych danych płatniczych.</value></data>
 </root>

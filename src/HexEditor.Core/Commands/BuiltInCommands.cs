@@ -756,6 +756,7 @@ public static class BuiltInCommands
         new("help.reportProblem", "help"),
         new("help.reportTranslation", "help"),
         new("help.checkForUpdates", "help"),
+        new("help.support", "help"),
         new("help.about", "help"),
 
         // ---- フォレンジック: パーティションとファイルシステム (12 の FOR-06〜FOR-17)。既定のキーはなし ----

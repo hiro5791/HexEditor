@@ -10290,4 +10290,10 @@ SHA-256 のフィンガープリント: {2}
   <data name="FileMap_TemplatesLimit" xml:space="preserve"><value>埋め込まれたファイル {0} 個にテンプレートを適用しました。適用の数の上限 ({2} 個) に達したため、{1} 個は適用していません。</value></data>
   <data name="FileMap_Exported" xml:space="preserve"><value>ファイルマップを {0} に書き出しました。</value></data>
   <data name="FileMap_ExportFailed" xml:space="preserve"><value>ファイルマップを書き出せませんでした: {0}</value></data>
+  <data name="Menu_Help_Support.Text" xml:space="preserve"><value>開発を支援する(N)...</value></data>
+  <data name="Menu_Help_Support.AccessKey" xml:space="preserve"><value>N</value></data>
+  <data name="Cmd_help_support" xml:space="preserve"><value>開発を支援する</value></data>
+  <data name="CmdAlias_help_support" xml:space="preserve"><value>かいはつをしえん きふ donate sponsor</value></data>
+  <data name="Support_Title" xml:space="preserve"><value>開発を支援する</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>HexEditor は無料です。役に立ったら、次のサービスから開発を支援できます。ページはブラウザで開きます。HexEditor は支払いの情報を扱いません。</value></data>
 </root>
