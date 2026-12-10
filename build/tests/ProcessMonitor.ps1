@@ -50,7 +50,8 @@ function Start-ProcessMonitorOnce([string]$Exe, [string]$BackingFile) {
     # (reg.exe query only reads) until the file grows.
     $size = (Get-Item $BackingFile).Length
     while ((Get-Date) -lt $deadline) {
-        & reg.exe query 'HKCU\Software' | Out-Null
+        # Enough reads that Process Monitor writes them out (a few events can stay in its buffer).
+        & reg.exe query 'HKCU\Control Panel' /s | Out-Null
         Start-Sleep -Milliseconds 700
         $now = (Get-Item $BackingFile).Length
         if ($now -gt $size) { Start-Sleep -Seconds 2; return $true }
