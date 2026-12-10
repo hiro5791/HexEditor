@@ -469,13 +469,15 @@ public sealed class CarvingTests : IDisposable
     {
         CarvingSignature[] sigs = [Sig("A", "AA"), Sig("B", "BB")];
         var store = new CarvedFileStore(sigs, 512);
-        long before = GC.GetTotalMemory(true);
+        // GC.GetTotalMemory はプロセス全体の量で、並行して動くほかのテストの分まで数えてしまう。
+        // このスレッドが確保した量だけを測る (保持する量は確保した量を超えない)。
+        long before = GC.GetAllocatedBytesForCurrentThread();
         for (int i = 0; i < 1_200_000; i++)
         {
             store.Add(i & 1, i * 512L, 100, LengthMethod.MaxSize);
         }
 
-        long used = GC.GetTotalMemory(true) - before;
+        long used = GC.GetAllocatedBytesForCurrentThread() - before;
         Assert.Equal(1_200_000, store.Count);
         Assert.Equal((1_199_999 * 512L, "B"), (store[1_199_999].Offset, store[1_199_999].Type));
         Assert.Equal(1_200_000, store[1_199_999].Number);
