@@ -179,13 +179,13 @@ public sealed partial class MainWindow : Window
     private WindowId WindowId => AppWindow.Id;
 
     /// <summary>
-    /// タイトル (UI-02 の仕様 3): 「● 文書名 - HexEditor」。未保存の変更があれば ●、管理者として実行中は「(管理者)」、
-    /// セーフモードでは「(セーフモード)」を付ける。プレビュー版は「HexEditor Preview」。
+    /// タイトル (UI-02 の仕様 3): 「● 文書名 - TekuTeku Hex Editor」。未保存の変更があれば ●、管理者として実行中は「(管理者)」、
+    /// セーフモードでは「(セーフモード)」を付ける。プレビュー版は「TekuTeku Hex Editor Preview」。
     /// </summary>
     private void UpdateTitle()
     {
         IAppEnvironment env = Program.Environment;
-        string app = env.Channel == ReleaseChannel.Preview ? "HexEditor Preview" : "HexEditor";
+        string app = env.Channel == ReleaseChannel.Preview ? "TekuTeku Hex Editor Preview" : "TekuTeku Hex Editor";
         string title = Vm.Selected is { } d ? $"{(d.Document.IsModified ? "● " : string.Empty)}{d.DisplayName} - {app}" : app;
         if (TestHooks.ElevationOverride ?? env.IsElevated)
         {

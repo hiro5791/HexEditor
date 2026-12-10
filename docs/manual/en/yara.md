@@ -2,7 +2,7 @@
 
 YARA rules describe patterns of bytes and conditions. You can scan a document, the selection or the files in a folder with your own rules, and see where the rules match.
 
-HexEditor does not include any rules. Write your own, or use rules from a source you trust.
+TekuTeku Hex Editor does not include any rules. Write your own, or use rules from a source you trust.
 
 ## Scan a document {#scan}
 

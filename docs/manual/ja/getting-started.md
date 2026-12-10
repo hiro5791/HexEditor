@@ -1,6 +1,6 @@
 # はじめに
 
-このページでは、HexEditor をインストールし、ファイルを開いて書き換え、保存するまでを説明します。
+このページでは、TekuTeku Hex Editor をインストールし、ファイルを開いて書き換え、保存するまでを説明します。
 
 ## 動作環境 {#requirements}
 
@@ -10,7 +10,7 @@
 
 ## 版を選ぶ {#choose-an-edition}
 
-HexEditor には 3 つの版があります。機能は同じです。違うのは、インストールと更新の方法、設定の保存先です。
+TekuTeku Hex Editor には 3 つの版があります。機能は同じです。違うのは、インストールと更新の方法、設定の保存先です。
 
 | | Microsoft Store 版 | インストーラ版 | ポータブル版 |
 | --- | --- | --- | --- |
@@ -28,14 +28,14 @@ HexEditor には 3 つの版があります。機能は同じです。違うの�
 
 ### Microsoft Store 版 {#install-store}
 
-1. Microsoft Store を開き、**HexEditor** を検索します。
+1. Microsoft Store を開き、**TekuTeku Hex Editor** を検索します。
 2. **入手** (または **インストール**) を選びます。
-3. スタートメニューから HexEditor を起動します。
+3. スタートメニューから TekuTeku Hex Editor を起動します。
 
 ### インストーラ版 {#install-installer}
 
 1. GitHub Releases のページから `HexEditor-<版>-x64-Setup.exe` をダウンロードします (ARM64 の PC では `-arm64-` のもの)。
-2. ダウンロードしたファイルを実行します。今のユーザーに HexEditor をインストールし、起動します。途中で何も聞かれません。
+2. ダウンロードしたファイルを実行します。今のユーザーに TekuTeku Hex Editor をインストールし、起動します。途中で何も聞かれません。
 
 winget でもインストールできます。
 
@@ -43,7 +43,7 @@ winget でもインストールできます。
 winget install Hiroyura.HexEditor
 ```
 
-インストーラ版はスタートメニューに HexEditor を追加します。デスクトップにショートカットは作りません。削除するときは、Windows の **設定 > アプリ > インストールされているアプリ** を使います。
+インストーラ版はスタートメニューに TekuTeku Hex Editor を追加します。デスクトップにショートカットは作りません。削除するときは、Windows の **設定 > アプリ > インストールされているアプリ** を使います。
 
 ### ポータブル版 {#install-portable}
 
@@ -65,9 +65,9 @@ winget install Hiroyura.HexEditor
 
 - <kbd>Ctrl</kbd>+<kbd>O</kbd> を押すか、**ファイル > 開く** を選び、ファイルを選びます。
 - Explorer からファイルをウィンドウにドラッグ & ドロップします。
-- Explorer でファイルを右クリックし、**HexEditor で開く** を選びます。
+- Explorer でファイルを右クリックし、**TekuTeku Hex Editor で開く** を選びます。
 
-HexEditor は、どんなに大きなファイルもすぐに開きます。画面に出ている部分だけを読むので、数百 GB のファイルでも待ちません。
+TekuTeku Hex Editor は、どんなに大きなファイルもすぐに開きます。画面に出ている部分だけを読むので、数百 GB のファイルでも待ちません。
 
 ## Hex ビューの見方 {#read-the-hex-view}
 

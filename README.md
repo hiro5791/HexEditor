@@ -1,8 +1,10 @@
-# HexEditor
+# TekuTeku Hex Editor
 
 Windows 向けのバイナリエディタ (Hex Editor) です。数百 GB のファイルや物理ディスクでも、開く・表示・編集・検索・保存ができます。
 
 A hex editor for Windows. It opens, shows, edits, searches and saves files and disks of any size, even hundreds of GB.
+
+リポジトリ・実行ファイル・ダウンロードするファイルの名前は HexEditor です。 / The repository, the executable files and the download files are named HexEditor.
 
 [日本語](#日本語) | [English](#english)
 
@@ -32,7 +34,7 @@ ARM の PC では `x64` の代わりに `arm64` を選んでください。32 bi
 Get-FileHash .\HexEditor-<版>-x64-Setup.exe -Algorithm SHA256
 ```
 
-警告なしにインストールしたい場合は Microsoft Store 版を使ってください。ただし Store 版では、管理者権限が必要な機能 (物理ディスク、内蔵ディスクのボリューム、昇格したプロセスのメモリ) は、アプリ全体を **管理者として実行** で起動したときだけ使えます (スタートメニューで HexEditor を右クリック > その他 > 管理者として実行)。インストーラ版とポータブル版は、必要なときだけ UAC で確認します。自分のプロセスのメモリと USB ストレージのボリュームは、どの版でも管理者権限なしで使えます。
+警告なしにインストールしたい場合は Microsoft Store 版を使ってください。ただし Store 版では、管理者権限が必要な機能 (物理ディスク、内蔵ディスクのボリューム、昇格したプロセスのメモリ) は、アプリ全体を **管理者として実行** で起動したときだけ使えます (スタートメニューで TekuTeku Hex Editor を右クリック > その他 > 管理者として実行)。インストーラ版とポータブル版は、必要なときだけ UAC で確認します。自分のプロセスのメモリと USB ストレージのボリュームは、どの版でも管理者権限なしで使えます。
 
 ### データの保存先
 
@@ -77,7 +79,7 @@ Before you run a file, you can check it against `SHA256SUMS.txt` in the release:
 Get-FileHash .\HexEditor-<version>-x64-Setup.exe -Algorithm SHA256
 ```
 
-If you prefer to install without the warning, use the Microsoft Store version. In the Store version, features that need administrator rights (physical disks, internal disk volumes, memory of elevated processes) work only when you start the whole app with **Run as administrator** (Start menu > right-click HexEditor > More > Run as administrator). The installer and portable versions ask for permission (UAC) only when needed. Memory of your own processes and USB storage volumes work in every version without administrator rights.
+If you prefer to install without the warning, use the Microsoft Store version. In the Store version, features that need administrator rights (physical disks, internal disk volumes, memory of elevated processes) work only when you start the whole app with **Run as administrator** (Start menu > right-click TekuTeku Hex Editor > More > Run as administrator). The installer and portable versions ask for permission (UAC) only when needed. Memory of your own processes and USB storage volumes work in every version without administrator rights.
 
 ### Where data is kept
 
@@ -87,7 +89,7 @@ If you prefer to install without the warning, use the Microsoft Store version. I
 | Portable | `Data\` next to `HexEditor.exe` (change it with `DataDirectory=` in `portable.marker`) |
 | Microsoft Store | The app's package folder (removed when you uninstall) |
 
-HexEditor sends no telemetry. Logs and crash reports stay on your PC and never contain the contents of your files.
+TekuTeku Hex Editor sends no telemetry. Logs and crash reports stay on your PC and never contain the contents of your files.
 
 ### Build
 

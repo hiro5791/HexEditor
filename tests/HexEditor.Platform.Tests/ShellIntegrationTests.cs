@@ -18,7 +18,7 @@ public sealed class ShellIntegrationTests
 
     private readonly FakeRegistry _registry = new();
     private int _notified;
-    private ShellLabels _labels = new("HexEditor で開く", "HexEditor プロジェクト", "HexEditor ワークスペース", "バイナリ ファイル");
+    private ShellLabels _labels = new("TekuTeku Hex Editor で開く", "TekuTeku Hex Editor プロジェクト", "TekuTeku Hex Editor ワークスペース", "バイナリ ファイル");
 
     private ShellIntegration Shell(Distribution distribution, string exe) =>
         new(_registry, distribution, exe, new OtherInstallations(LocalAppData), () => _labels, () => ShellRegistration.DefaultOpenWithExtensions, () => _notified++);
@@ -30,7 +30,7 @@ public sealed class ShellIntegrationTests
         using var temp = new TempFolder();
         new InstallHooks(_registry, temp.Path, InstallerExe, () => _notified++, labels: _labels, notifyEnvironmentChanged: () => { }).AfterInstall("1.0.0");
         Assert.True(_registry.KeyExists(ShellRegistration.ContextMenuKey));
-        Assert.Equal("HexEditor で開く", _registry.GetValue(@"Software\Classes\*\shell\HexEditor", null));
+        Assert.Equal("TekuTeku Hex Editor で開く", _registry.GetValue(@"Software\Classes\*\shell\HexEditor", null));
         Assert.Equal($"\"{InstallerExe}\",0", _registry.GetValue(ShellRegistration.ContextMenuKey, "Icon"));
         Assert.Equal($"\"{InstallerExe}\" \"%1\"", _registry.GetValue(ShellRegistration.ContextMenuKey + @"\command", null));
         Assert.All(_registry.Keys.Where(k => k != UserPath.EnvironmentKey), k => Assert.StartsWith(@"Software\", k));
@@ -112,7 +112,7 @@ public sealed class ShellIntegrationTests
         Assert.False(shell.RefreshLabels());
         _labels = ShellLabels.English;
         Assert.True(shell.RefreshLabels());
-        Assert.Equal("Open with HexEditor", _registry.GetValue(ShellRegistration.ContextMenuKey, null));
+        Assert.Equal("Open with TekuTeku Hex Editor", _registry.GetValue(ShellRegistration.ContextMenuKey, null));
     }
 
     // ---- UI-56 ファイルの関連付け ----
@@ -125,7 +125,7 @@ public sealed class ShellIntegrationTests
         Assert.Equal("HexEditor.Project", _registry.GetValue(@"Software\Classes\.hexproj", null));
         Assert.Equal("HexEditor.Workspace", _registry.GetValue(@"Software\Classes\.hexworkspace", null));
         Assert.Equal($"\"{PortableExe}\" \"%1\"", _registry.GetValue(@"Software\Classes\HexEditor.Project\shell\open\command", null));
-        Assert.Equal("HexEditor プロジェクト", _registry.GetValue(@"Software\Classes\HexEditor.Project", null));
+        Assert.Equal("TekuTeku Hex Editor プロジェクト", _registry.GetValue(@"Software\Classes\HexEditor.Project", null));
     }
 
     [Fact]

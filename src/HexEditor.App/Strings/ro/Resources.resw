@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>Copiere</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>Lipire</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>Lipire cu suprascriere</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor: {0} octeți. Poate fi lipit doar în HexEditor.]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor: {0} octeți. Poate fi lipit doar în TekuTeku Hex Editor.]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>{0} octeți de după sfârșitul acestui document cu lungime fixă nu au fost lipiți.</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>Forma text a selecției depășește limita clipboardului, așa că au fost copiate doar datele binare.</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>Recuperare modificări nesalvate</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>Data trecută, HexEditor nu s-a închis normal. Puteți recupera modificările nesalvate de mai jos.</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>Data trecută, TekuTeku Hex Editor nu s-a închis normal. Puteți recupera modificările nesalvate de mai jos.</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>Recuperare</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>Renunțare</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>Mai târziu</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>Încă nu a fost salvat într-un fișier</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>Fișierul original s-a modificat între timp, așa că este posibil ca conținutul recuperat să nu fie corect. A fost deschis doar în citire.</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>Nu s-a putut recupera: {0} Datele de recuperare au fost păstrate.</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Nu se pot salva datele de recuperare ({0}). Dacă HexEditor se închide neașteptat, modificările nesalvate se vor pierde.</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Nu se pot salva datele de recuperare ({0}). Dacă TekuTeku Hex Editor se închide neașteptat, modificările nesalvate se vor pierde.</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>Salvarea a fost întreruptă. Puteți readuce fișierul la starea de dinainte de salvare.</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>Restaurare</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>Data trecută, HexEditor s-a închis neașteptat.</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>Data trecută, TekuTeku Hex Editor s-a închis neașteptat.</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>Deschidere informații despre blocare</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>Raportare problemă</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>HexEditor s-a închis neașteptat. Lipiți mai jos conținutul fișierului cu informații despre blocare. Acesta nu include conținutul fișierelor dvs.</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>TekuTeku Hex Editor s-a închis neașteptat. Lipiți mai jos conținutul fișierului cu informații despre blocare. Acesta nu include conținutul fișierelor dvs.</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>Browserul nu a putut fi deschis, așa că linkul a fost copiat în clipboard.</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>Încă {0}</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>Notificări</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>Istoric notificări</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>(Administrator)</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>(Mod sigur)</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>Fișierul de setări nu a putut fi citit, așa că HexEditor a pornit cu setările implicite. Fișierul deteriorat a fost păstrat.</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>Fișierul de setări nu a putut fi citit, așa că TekuTeku Hex Editor a pornit cu setările implicite. Fișierul deteriorat a fost păstrat.</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>Deschidere folder</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>Fișierul de setări a fost scris de o versiune mai nouă de HexEditor, așa că modificările setărilor nu vor fi salvate.</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>Fișierul de setări a fost scris de o versiune mai nouă de TekuTeku Hex Editor, așa că modificările setărilor nu vor fi salvate.</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>Fișierul de setări editat conține o eroare ({0}). Se folosesc în continuare setările anterioare.</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>Vizualizare</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>Temă</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>Ajutor</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>Documentație</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>Raportare problemă...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>Despre HexEditor</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>Despre TekuTeku Hex Editor</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>F</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>N</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>D</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>Rulează ca administrator</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>Deschidere folder de date</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>HexEditor nu trimite telemetrie. Nu trimite niciodată nicăieri date de utilizare, rapoarte de blocare, setări sau informații despre fișiere. În această versiune, nicio caracteristică nu utilizează rețeaua (linkurile de ajutor se deschid în browser).</value></data>
-  <data name="About_License" xml:space="preserve"><value>HexEditor este software open-source cu licență MIT.</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>TekuTeku Hex Editor nu trimite telemetrie. Nu trimite niciodată nicăieri date de utilizare, rapoarte de blocare, setări sau informații despre fișiere. În această versiune, nicio caracteristică nu utilizează rețeaua (linkurile de ajutor se deschid în browser).</value></data>
+  <data name="About_License" xml:space="preserve"><value>TekuTeku Hex Editor este software open-source cu licență MIT.</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>Copiere informații</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>Licențe terțe</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>Fișierul de licență nu a fost găsit.</value></data>
@@ -315,8 +315,8 @@ Lungime: {2} ({3} octeți)</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Setările nu vor fi salvate, deoarece nu se poate scrie în folderul de date.</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>Exportare setări</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>S-au șters {0} elemente de recuperare mai vechi de 30 de zile.</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>HexEditor nu a putut porni.
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>TekuTeku Hex Editor nu a putut porni.
 
 {0}
 
@@ -351,7 +351,7 @@ Detaliile au fost scrise în:
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>Scriere fără protecție</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>Acest document este doar în citire, așa că nu poate fi suprascris. Utilizați „Salvare ca”.</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>Salvarea a eșuat, așa că fișierul a fost readus la starea de dinainte de salvare.</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>Salvarea a eșuat și numai o parte a fișierului a fost rescrisă. Îl puteți restaura la următoarea pornire a HexEditor.</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>Salvarea a eșuat și numai o parte a fișierului a fost rescrisă. Îl puteți restaura la următoarea pornire a TekuTeku Hex Editor.</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0} ({1} octeți)</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>{0} octeți</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>Textul nu este o secvență de octeți hex, așa că a fost lipit ca text.</value></data>
@@ -359,11 +359,11 @@ Detaliile au fost scrise în:
   <data name="PasteTruncate_Title" xml:space="preserve"><value>Lipiți până la sfârșit?</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>Lungimea acestui document nu se poate modifica. {0} octeți din datele lipite depășesc sfârșitul și nu vor fi lipiți.</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>Lipire până la sfârșit</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>O altă aplicație poate scrie în continuare în acest fișier. Dacă este modificat în afara HexEditor, este posibil ca modificările nesalvate să nu fie salvate corect.</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>O altă aplicație poate scrie în continuare în acest fișier. Dacă este modificat în afara TekuTeku Hex Editor, este posibil ca modificările nesalvate să nu fie salvate corect.</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>Există atât de multe editări încât limita de memorie ({0}) este depășită. Salvarea reduce utilizarea memoriei.</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>Păstrare date copiate din {0}</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>Păstrați datele copiate?</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>Pentru ca datele copiate ({0}) să rămână disponibile după închidere, HexEditor le va scrie într-o stocare temporară.</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>Pentru ca datele copiate ({0}) să rămână disponibile după închidere, TekuTeku Hex Editor le va scrie într-o stocare temporară.</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>Scriere și închidere</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>Golire clipboard și închidere</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>Datele copiate nu au putut fi păstrate, așa că clipboardul a fost golit.</value></data>
@@ -502,13 +502,13 @@ Detaliile au fost scrise în:
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>Introducere</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>Închidere</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>Limba de afișare</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Noua limbă de afișare se va utiliza la următoarea pornire a HexEditor.</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Noua limbă de afișare se va utiliza la următoarea pornire a TekuTeku Hex Editor.</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>Temă</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>Utilizare setare sistem</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>Luminos</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>Întunecat</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>Comenzi rapide de la tastatură</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>HexEditor utilizează internetul doar pentru căutarea actualizărilor, descărcarea de șabloane, plug-in-uri și componente la cererea dvs. și pentru deschiderea paginilor de ajutor și de raportare în browser. Le puteți dezactiva în Setări &gt; Confidențialitate.</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>TekuTeku Hex Editor utilizează internetul doar pentru căutarea actualizărilor, descărcarea de șabloane, plug-in-uri și componente la cererea dvs. și pentru deschiderea paginilor de ajutor și de raportare în browser. Le puteți dezactiva în Setări &gt; Confidențialitate.</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>Restaurare sesiune anterioară</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>Fișiere recente</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>Afișare toate...</value></data>
@@ -517,7 +517,7 @@ Detaliile au fost scrise în:
   <data name="Session_Missing" xml:space="preserve"><value>Fișierul nu a fost găsit: {0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>Închidere</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>Localizare...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>Fișierul s-a modificat de la ultima închidere a HexEditor.</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>Fișierul s-a modificat de la ultima închidere a TekuTeku Hex Editor.</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>Fișierul a fost modificat de altă aplicație, așa că a fost reîncărcat.</value></data>
   <data name="External_Changed" xml:space="preserve"><value>{0} a fost modificat de altă aplicație.</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>{0} a fost modificat de altă aplicație. Modificările nesalvate și modificările celeilalte aplicații sunt acum amestecate.</value></data>
@@ -760,7 +760,7 @@ Detaliile au fost scrise în:
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>Căutare în setări</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>Căutare în setări</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>Este necesară repornirea</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Unele modificări intră în vigoare după repornirea HexEditor.</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Unele modificări intră în vigoare după repornirea TekuTeku Hex Editor.</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>Repornire acum</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>Mai multe opțiuni</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>Resetare categorie la valorile implicite</value></data>
@@ -802,7 +802,7 @@ Detaliile au fost scrise în:
   <data name="Settings_ImportTitle" xml:space="preserve"><value>Importare setări</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>Importare</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>Fișierul este prea mare.</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Fișierul a fost creat de o versiune mai nouă de HexEditor și nu poate fi importat: {0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Fișierul a fost creat de o versiune mai nouă de TekuTeku Hex Editor și nu poate fi importat: {0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>Fișierul nu poate fi importat: {0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>Valori nevalide omise: {0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>Importat.</value></data>
@@ -932,7 +932,7 @@ Detaliile au fost scrise în:
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>Normal</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>Depanare</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>Salvare imagine de memorie la blocare</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Salvează o imagine de memorie mică pentru depanare atunci când HexEditor se blochează.</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Salvează o imagine de memorie mică pentru depanare atunci când TekuTeku Hex Editor se blochează.</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>Deschidere doar în citire</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>doar citire vizualizare protejare view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>Deschidere disc...</value></data>
@@ -979,7 +979,7 @@ Detaliile au fost scrise în:
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>H</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>Hash</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>La pornire</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Dacă filele sesiunii anterioare se redeschid la pornirea HexEditor.</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Dacă filele sesiunii anterioare se redeschid la pornirea TekuTeku Hex Editor.</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>Restaurare sesiune anterioară</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>Oferire restaurare pe pagina de start</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>Pornire fără fișiere</value></data>
@@ -1317,7 +1317,7 @@ Detaliile au fost scrise în:
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>Descărcare versiune {0}</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>Modul offline este activat</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>Deschideți această pagină?</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>Modul offline este activat. HexEditor va deschide această adresă în browser:</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>Modul offline este activat. TekuTeku Hex Editor va deschide această adresă în browser:</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>Adresă</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>Deschidere în browser</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>Copiere adresă</value></data>
@@ -1331,21 +1331,21 @@ Detaliile au fost scrise în:
   <data name="Language_Item" xml:space="preserve"><value>{0} ({1}, revizuit {2}%)</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>Limba de afișare se schimbă după repornire.</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>Repornire acum</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>HexEditor nu a putut reporni. Reporniți-l manual.</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>TekuTeku Hex Editor nu a putut reporni. Reporniți-l manual.</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>Fixate</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>Recente</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>Fereastră nouă</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>Deschidere disc</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>Fișier nou</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>Deschidere cu HexEditor</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>Proiect HexEditor</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Spațiu de lucru HexEditor</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>Deschidere cu TekuTeku Hex Editor</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>Proiect TekuTeku Hex Editor</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Spațiu de lucru TekuTeku Hex Editor</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>Fișier binar</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Meniul de clic dreapta din Explorer indică o locație veche a HexEditor.</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Meniul de clic dreapta din Explorer indică o locație veche a TekuTeku Hex Editor.</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>Actualizare</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>Anulare înregistrare</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>Integrarea cu Explorer nu a putut fi modificată: {0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>Importare setări din {0} a HexEditor</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>Importare setări din {0} a TekuTeku Hex Editor</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>Setările au fost importate.</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>Unele setări nu au putut fi importate: {0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>versiunea cu program de instalare</value></data>
@@ -1387,17 +1387,17 @@ Detaliile au fost scrise în:
   <data name="SetSection_Network" xml:space="preserve"><value>Caracteristici care utilizează rețeaua</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>retea rețea internet conexiune offline confidentialitate confidențialitate network connection privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>Înregistrare</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>„Deschidere cu HexEditor” este înregistrat.</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>„Deschidere cu HexEditor” nu este înregistrat.</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>„Deschidere cu TekuTeku Hex Editor” este înregistrat.</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>„Deschidere cu TekuTeku Hex Editor” nu este înregistrat.</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>Gestionat de setările Windows.</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>Indisponibil în această versiune.</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>Starea înregistrării nu a putut fi citită.</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Este înregistrată și o altă ediție a HexEditor. Meniul poate afișa două elemente.</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Este înregistrată și o altă ediție a TekuTeku Hex Editor. Meniul poate afișa două elemente.</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>Anulare înregistrare de pe acest PC</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>dezinstalare eliminare registry registru portabil uninstall remove portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Elimină ce a înregistrat această copie a HexEditor pe acest PC: meniul de clic dreapta, asocierile de fișiere, lista de salt, înregistrarea pentru notificări și fișierele temporare.</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Elimină ce a înregistrat această copie a TekuTeku Hex Editor pe acest PC: meniul de clic dreapta, asocierile de fișiere, lista de salt, înregistrarea pentru notificări și fișierele temporare.</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>Anulare înregistrare de pe acest PC</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Înregistrarea HexEditor a fost anulată de pe acest PC. Ștergeți folderul HexEditor pentru a finaliza dezinstalarea.</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Înregistrarea TekuTeku Hex Editor a fost anulată de pe acest PC. Ștergeți folderul HexEditor pentru a finaliza dezinstalarea.</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>Unele elemente nu au putut fi eliminate: {0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>Căutări și descărcări de actualizări</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>Descărcare șabloane și plug-in-uri</value></data>
@@ -2156,7 +2156,7 @@ Detaliile au fost scrise în:
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>Ultima fereastră activă</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>O fereastră nouă</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Pornirea fără fișier deschide o fereastră nouă</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Când HexEditor rulează deja, pornirea sa din nou fără fișier deschide o fereastră nouă, în loc să aducă doar fereastra existentă în prim-plan.</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Când TekuTeku Hex Editor rulează deja, pornirea sa din nou fără fișier deschide o fereastră nouă, în loc să aducă doar fereastra existentă în prim-plan.</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>Nu există altă fereastră.</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>Aceasta este singura filă din fereastră.</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>Fila nu mai poate fi mutată.</value></data>
@@ -2478,12 +2478,12 @@ Detaliile au fost scrise în:
   <data name="Recovery_TempDetails" xml:space="preserve"><value>O salvare care nu s-a terminat a lăsat în urmă un fișier temporar. Fișierul propriu-zis nu a fost modificat.</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>Ștergere</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>Nu s-a putut șterge: {0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Această copie HexEditor este gestionată de Windows. Pentru a o elimina, dezinstalați-o din Setări &gt; Aplicații.</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Această copie HexEditor nu înregistrează nimic pe acest PC.</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>Înregistrările HexEditor de pe acest PC au fost eliminate.</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Această copie TekuTeku Hex Editor este gestionată de Windows. Pentru a o elimina, dezinstalați-o din Setări &gt; Aplicații.</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Această copie TekuTeku Hex Editor nu înregistrează nimic pe acest PC.</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>Înregistrările TekuTeku Hex Editor de pe acest PC au fost eliminate.</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>; </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Meniul clic dreapta „Deschidere cu HexEditor”</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Meniul clic dreapta „Deschidere cu TekuTeku Hex Editor”</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>Asocieri de fișiere</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths (caseta Rulare)</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>Linie de comandă (PATH)</value></data>
@@ -2497,7 +2497,7 @@ Detaliile au fost scrise în:
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>Înregistrat.</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>Neînregistrat.</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>Înregistrat, dar indică o locație veche: {0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>Înregistrat de altă copie HexEditor: {0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>Înregistrat de altă copie TekuTeku Hex Editor: {0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>Altă extensie (de exemplu .hex)</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>Adăugare</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>Modificările intră în vigoare la următoarea înregistrare a asocierilor de fișiere.</value></data>
@@ -2512,23 +2512,23 @@ Detaliile au fost scrise în:
   <data name="Update_ReturnToStable" xml:space="preserve"><value>Revenire acum la cea mai recentă versiune stabilă</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>Utilizați o versiune preliminară pe canalul stabil. Nu va fi actualizată până la lansarea unei versiuni stabile mai noi decât aceasta.</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>Reveniți la versiunea stabilă?</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>HexEditor va trece la cea mai recentă versiune stabilă, care este mai veche decât versiunea pe care o utilizați. Setările funcțiilor mai noi pot fi ignorate.</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>TekuTeku Hex Editor va trece la cea mai recentă versiune stabilă, care este mai veche decât versiunea pe care o utilizați. Setările funcțiilor mai noi pot fi ignorate.</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>Importare setări din altă ediție</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>importare migrare program de instalare magazin portabil ediție editie import migrate installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>Pe acest PC s-au găsit setările altei ediții HexEditor. Folderul celeilalte ediții nu este modificat.</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>Pe acest PC nu s-au găsit setările altei ediții HexEditor.</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>Pe acest PC s-au găsit setările altei ediții TekuTeku Hex Editor. Folderul celeilalte ediții nu este modificat.</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>Pe acest PC nu s-au găsit setările altei ediții TekuTeku Hex Editor.</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>Importare setări</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>Alegeți ce să importați din {0} HexEditor.</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>Alegeți ce să importați din {0} TekuTeku Hex Editor.</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>Importare</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>Dezinstalare</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>dezinstalare eliminare exportare backup copie de rezervă rezerva uninstall remove export backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>Dezinstalarea HexEditor șterge și setările acestuia. Exportați setările dacă aveți nevoie de ele.</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>Dezinstalarea TekuTeku Hex Editor șterge și setările acestuia. Exportați setările dacă aveți nevoie de ele.</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>Ștergere date la dezinstalare</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Șterge setările, jurnalele și datele de recuperare la dezinstalarea HexEditor. Datele păstrate sunt utilizate la următoarea instalare a HexEditor.</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>Fișierul de setări nu a putut fi citit ({0}). HexEditor a pornit cu setările implicite, iar modificările setărilor nu se salvează în această sesiune.</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Șterge setările, jurnalele și datele de recuperare la dezinstalarea TekuTeku Hex Editor. Datele păstrate sunt utilizate la următoarea instalare a TekuTeku Hex Editor.</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>Fișierul de setări nu a putut fi citit ({0}). TekuTeku Hex Editor a pornit cu setările implicite, iar modificările setărilor nu se salvează în această sesiune.</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>Fișierul de setări editat conține o eroare (linia {0}). Se folosesc în continuare setările anterioare.</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>Setările nu au putut fi salvate: {0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>Fișierul de comenzi rapide de la tastatură a fost scris de o versiune mai nouă de HexEditor, așa că modificările comenzilor rapide nu se salvează.</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>Fișierul de comenzi rapide de la tastatură a fost scris de o versiune mai nouă de TekuTeku Hex Editor, așa că modificările comenzilor rapide nu se salvează.</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>Fișierul nu este un JSON valid.</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>Lipsește „command”.</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>„key” nevalid: {0}</value></data>
@@ -2536,7 +2536,7 @@ Detaliile au fost scrise în:
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>Presetarea {0} nu există.</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>Presetarea {0} conține o eroare (linia {1}).</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>Fișierul nu este un JSON valid (linia {0}).</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Acesta nu este un fișier de setări HexEditor.</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Acesta nu este un fișier de setări TekuTeku Hex Editor.</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>Lipsește $schemaVersion.</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>{0} nu a fost restaurată, deoarece este atribuită comenzii „{1}”.</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>Nume în engleză</value></data>
@@ -2797,14 +2797,14 @@ Detaliile au fost scrise în:
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Potrivire lipire cu suprascriere la selecție</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Când există o selecție, Ctrl+B nu scrie mai mult decât lungimea selectată.</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>Dimensiune maximă clipboard (MiB)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Selecțiile mai mari pot fi lipite doar în HexEditor (de la 1 la 2048 MiB).</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Selecțiile mai mari pot fi lipite doar în TekuTeku Hex Editor (de la 1 la 2048 MiB).</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>Separator în hex copiat</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>Textul dintre octeți când copiați din coloana Hex, de exemplu un spațiu sau o virgulă.</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>Litere mari în hex copiat</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>Copiază DE AD în loc de de ad.</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Octeți pe linie în hex copiat</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Inserează un sfârșit de linie după acest număr de octeți. 0 nu adaugă sfârșituri de linie.</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Selecția ({0}) este prea mare pentru a fi transmisă altor aplicații. O puteți lipi în HexEditor.</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Selecția ({0}) este prea mare pentru a fi transmisă altor aplicații. O puteți lipi în TekuTeku Hex Editor.</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>Număr maxim de intervale într-o selecție multiplă</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>Adăugarea de intervale peste acest număr este refuzată. Între 1.000 și 10.000.000.</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>Număr maxim de rânduri pentru editările în dreptunghi care modifică lungimea</value></data>
@@ -3646,10 +3646,10 @@ Detaliile au fost scrise în:
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>Caractere de control</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>Bitul superior setat</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Marcaje HexEditor</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Marcaje TekuTeku Hex Editor</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV (UTF-8)</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>Etichete wxHexEditor</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>Proiect HexEditor</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>Proiect TekuTeku Hex Editor</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>Legendă</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>Numărare în tot documentul</value></data>
@@ -3997,7 +3997,7 @@ Detaliile au fost scrise în:
   <data name="Export_LineLength" xml:space="preserve"><value>Caractere pe linie (0: fără sfârșituri de linie)</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>Sigur pentru URL</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>Umplutură (=)</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>Spațiu de lucru HexEditor</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>Spațiu de lucru TekuTeku Hex Editor</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>Spațiul de lucru {0} a fost salvat.</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>Spațiul de lucru nu a putut fi salvat: {0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>Spațiul de lucru {0} nu a putut fi deschis: {1}</value></data>
@@ -4619,7 +4619,7 @@ Detaliile au fost scrise în:
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>Interval de reîmprospătare a hărții memoriei (secunde)</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>Valoarea implicită pentru „Deschidere doar în citire” în dialogul Deschidere proces.</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>Deschidere implicită a proceselor doar în citire</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Procesul ajutător se închide după acest timp de la închiderea ultimului disc sau proces deschis prin el. 0 îl păstrează până la ieșirea din HexEditor. Când este necesar din nou, Windows solicită din nou drepturi de administrator.</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Procesul ajutător se închide după acest timp de la închiderea ultimului disc sau proces deschis prin el. 0 îl păstrează până la ieșirea din TekuTeku Hex Editor. Când este necesar din nou, Windows solicită din nou drepturi de administrator.</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>Închidere proces ajutător de administrator după (minute)</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>O solicitare către procesul ajutător de administrator care durează mai mult eșuează; citirile devin ilizibile.</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>Limită de timp pentru solicitările către procesul ajutător (secunde)</value></data>
@@ -5333,8 +5333,8 @@ Detaliile au fost scrise în:
   <data name="Helper_Tampered" xml:space="preserve"><value>Este posibil ca procesul ajutător de administrator să fi fost modificat neautorizat, așa că nu a fost pornit.</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>Descărcați ediția cu program de instalare sau ediția portabilă</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>În timpul rulării ca administrator, fișierele nu pot fi glisate din Explorer.</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Pentru a rula HexEditor ca administrator: 1. Închideți HexEditor. 2. Faceți clic dreapta pe HexEditor.exe în Explorer. 3. Alegeți „Rulare ca administrator”.</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Pentru a rula HexEditor ca administrator: 1. Închideți HexEditor. 2. Faceți clic dreapta pe HexEditor în meniul Start. 3. Alegeți „Mai multe” &gt; „Rulare ca administrator”.</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Pentru a rula TekuTeku Hex Editor ca administrator: 1. Închideți TekuTeku Hex Editor. 2. Faceți clic dreapta pe HexEditor.exe în Explorer. 3. Alegeți „Rulare ca administrator”.</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Pentru a rula TekuTeku Hex Editor ca administrator: 1. Închideți TekuTeku Hex Editor. 2. Faceți clic dreapta pe TekuTeku Hex Editor în meniul Start. 3. Alegeți „Mai multe” &gt; „Rulare ca administrator”.</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>Procesul nu a putut fi deschis, deoarece nu s-au acordat drepturi de administrator.</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>Scriere imediată</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>Procesul ajutător de administrator rulează</value></data>
@@ -5913,7 +5913,7 @@ Salvați oricum?</value></data>
   <data name="Script_TimeLimit" xml:space="preserve"><value>Scriptul „{0}” rulează de mai mult de {1} secunde.</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>Continuare (încă {0} s)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>Rulați scriptul „{0}”?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>HexEditor rulează ca administrator. Acest script rulează cu drepturi de administrator și poate face lucruri care afectează întregul PC.</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor rulează ca administrator. Acest script rulează cu drepturi de administrator și poate face lucruri care afectează întregul PC.</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>Nume: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>Autor: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>Acest cod poate face orice pe PC-ul dvs. cu drepturile dvs. (inclusiv citirea și scrierea fișierelor și comunicarea în rețea). Rulați doar cod de la autori în care aveți încredere.</value></data>
@@ -6044,9 +6044,9 @@ Descărcat de la: {2}</value></data>
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>Aveți întotdeauna încredere în pluginurile de la {0}</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>Activare</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>Nu activa</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>HexEditor rulează ca administrator. Acest plugin rulează cu drepturi de administrator și poate afecta întregul PC.</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor rulează ca administrator. Acest plugin rulează cu drepturi de administrator și poate afecta întregul PC.</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>Încărcați pluginurile ca administrator?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>HexEditor rulează ca administrator. Aceste pluginuri rulează cu drepturi de administrator și pot afecta întregul PC:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>TekuTeku Hex Editor rulează ca administrator. Aceste pluginuri rulează cu drepturi de administrator și pot afecta întregul PC:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>– încă fără încredere</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>Încărcare</value></data>
@@ -6056,7 +6056,7 @@ Descărcat de la: {2}</value></data>
   <data name="Plugin_RetryButton" xml:space="preserve"><value>Reîncercare la repornire</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>Pluginul „{0}” nu se va încărca după repornire.</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>Dezactivați pluginul?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>HexEditor s-a închis neașteptat data trecută, posibil din cauza pluginului „{0}”. Îl dezactivați?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>TekuTeku Hex Editor s-a închis neașteptat data trecută, posibil din cauza pluginului „{0}”. Îl dezactivați?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>Păstrare activat</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>Această comandă a pluginului nu poate rula acum.</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>Comanda „{0}” a pluginului „{1}” a eșuat. Consultați panoul de ieșire.</value></data>
@@ -6592,7 +6592,7 @@ Tip: {4}</value></data>
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>Componenta de script C#</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn componentă cache versiune eliminare</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>Versiunea instalată: {0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Este instalată altă versiune ({0}). Adăugați componenta pentru această versiune de HexEditor.</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Este instalată altă versiune ({0}). Adăugați componenta pentru această versiune de TekuTeku Hex Editor.</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>Nu este instalată. Scripturile C# au nevoie de această componentă.</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>Adăugare...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>Eliminare</value></data>
@@ -7294,7 +7294,7 @@ Tip: {4}</value></data>
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>Șabloane online</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>Automatizare externă</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>Permite automatizarea externă (JSON-RPC printr-o conductă numită)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Alte programe ale contului dvs. (PowerShell, Python, instrumente de testare) pot controla HexEditor. La prima conectare a fiecărui program vi se cere permisiunea. Dezactivat implicit.</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Alte programe ale contului dvs. (PowerShell, Python, instrumente de testare) pot controla TekuTeku Hex Editor. La prima conectare a fiecărui program vi se cere permisiunea. Dezactivat implicit.</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>Automatizare externă: activată</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>({0} conectate)</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>Controlat de un program extern: {0}</value></data>
@@ -7302,7 +7302,7 @@ Tip: {4}</value></data>
   <data name="RpcTrust_Title" xml:space="preserve"><value>Permiteți conexiunea de la {0}?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>Program: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>Semnat de: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>Acest program dorește să controleze HexEditor prin automatizarea externă. Poate citi și edita documentele deschise, deschide și salva fișiere și folosi celelalte funcții de automatizare. Permiteți doar programe în care aveți încredere.</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>Acest program dorește să controleze TekuTeku Hex Editor prin automatizarea externă. Poate citi și edita documentele deschise, deschide și salva fișiere și folosi celelalte funcții de automatizare. Permiteți doar programe în care aveți încredere.</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>Programul nu are o semnătură digitală validă.</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>Permite de data aceasta</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>Nu permite</value></data>
@@ -7314,7 +7314,7 @@ Tip: {4}</value></data>
   <data name="RpcClients_Module" xml:space="preserve"><value>Modul PowerShell: {0} (Import-Module). Lista metodelor: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>Niciun program nu a primit o permisiune permanentă.</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>Permis la {0}</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Necesită HexEditor {0} sau o versiune ulterioară</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Necesită TekuTeku Hex Editor {0} sau o versiune ulterioară</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>Creează patch...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>patch ips ups bps hexpatch diff diferență</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>Aplică patch...</value></data>
@@ -7372,7 +7372,7 @@ Tip: {4}</value></data>
   <data name="HistorySave_FullHash" xml:space="preserve"><value>Include SHA-256 al întregului fișier original (lent pentru fișiere mari)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>Dimensiune estimată: {0} ({1} noduri)</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>Salvează</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>Istoric HexEditor</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>Istoric TekuTeku Hex Editor</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>Nu există suficient spațiu liber pentru salvarea istoricului: sunt necesari {0}, dar sunt liberi doar {1}.</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>Se salvează istoricul</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>Istoricul a fost salvat în {0}.</value></data>
@@ -7466,12 +7466,12 @@ Afișat: {2}</value></data>
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Patch HexEditor (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Patch TekuTeku Hex Editor (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>Cu aplicare automată (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>IPS nu poate reprezenta modificări la deplasamente de 16 MiB (0x1000000) sau mai mari.</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>IPS32 nu poate reprezenta modificări la deplasamente de 4 GiB sau mai mari.</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>Această versiune nu include programul de aplicare a patch-urilor.</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Folosiți IPS32, UPS, BPS sau formatul de patch HexEditor.</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Folosiți IPS32, UPS, BPS sau formatul de patch TekuTeku Hex Editor.</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>Creați patch-ul în fila originală a acestei vizualizări legate.</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>Creare patch</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>Compară</value></data>
@@ -7495,7 +7495,7 @@ Afișat: {2}</value></data>
   <data name="PatchCreate_Computing" xml:space="preserve"><value>Se calculează diferențele...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>Nu există diferențe.</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>Înregistrări: {0}, dimensiune estimată: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Acest format nu poate reprezenta eficient inserările și ștergerile. Folosiți BPS sau formatul de patch HexEditor.</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Acest format nu poate reprezenta eficient inserările și ștergerile. Folosiți BPS sau formatul de patch TekuTeku Hex Editor.</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>Diferențele nu au putut fi calculate: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>Creează</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>Se creează patch-ul {0}</value></data>
@@ -10285,5 +10285,5 @@ Conexiunea nu se stabilește decât dacă alegeți să înlocuiți cheia.</value
   <data name="Cmd_help_support" xml:space="preserve"><value>Susțineți dezvoltarea</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>donație sponsor donate</value></data>
   <data name="Support_Title" xml:space="preserve"><value>Susțineți dezvoltarea</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>HexEditor este gratuit. Dacă vă este util, puteți susține dezvoltarea sa prin unul dintre aceste servicii. Pagina se deschide în browser. HexEditor nu gestionează date de plată.</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>TekuTeku Hex Editor este gratuit. Dacă vă este util, puteți susține dezvoltarea sa prin unul dintre aceste servicii. Pagina se deschide în browser. TekuTeku Hex Editor nu gestionează date de plată.</value></data>
 </root>

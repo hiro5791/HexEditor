@@ -64,7 +64,7 @@
   ],
   "strings": {
     "en": {
-      "siteTitle": "HexEditor manual",
+      "siteTitle": "TekuTeku Hex Editor manual",
       "skipToContent": "Skip to content",
       "contents": "Contents",
       "onThisPage": "On this page",
@@ -76,7 +76,7 @@
       "generatedPage": "This page is generated from the HexEditor SDK and is not edited by hand. It is available in English and Japanese."
     },
     "ja": {
-      "siteTitle": "HexEditor マニュアル",
+      "siteTitle": "TekuTeku Hex Editor マニュアル",
       "skipToContent": "本文へ移動",
       "contents": "目次",
       "onThisPage": "このページの内容",

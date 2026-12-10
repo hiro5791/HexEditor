@@ -127,7 +127,7 @@ public sealed partial class MainWindow
             XamlRoot = Root.XamlRoot,
             RequestedTheme = Root.ActualTheme,
             FlowDirection = Root.FlowDirection,
-            Title = "HexEditor",
+            Title = "TekuTeku Hex Editor",
             Content = new ScrollViewer { Content = body },
             PrimaryButtonText = Loc.Get("About_CopyInfo"),
             SecondaryButtonText = Loc.Get("About_ThirdParty"),

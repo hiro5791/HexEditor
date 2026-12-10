@@ -1,6 +1,6 @@
 # NTFS alternate data streams
 
-A file on an NTFS or ReFS volume can carry extra named streams besides its main data. Windows uses them for the "downloaded from the Internet" mark (`Zone.Identifier`), and some programs store properties or secrets in them. HexEditor lists, opens, edits, creates and deletes them.
+A file on an NTFS or ReFS volume can carry extra named streams besides its main data. Windows uses them for the "downloaded from the Internet" mark (`Zone.Identifier`), and some programs store properties or secrets in them. TekuTeku Hex Editor lists, opens, edits, creates and deletes them.
 
 ## See the streams of a file {#list}
 
@@ -14,9 +14,9 @@ If the file is on a volume without stream support, such as FAT32 or exFAT, the p
 Select a stream and select **Open**, or double-click it. The stream opens in a new tab named like `data.bin:Zone.Identifier`, and you edit it like any other document.
 
 - If the length does not change, only the changed bytes are written.
-- If the length changes, a stream cannot be replaced like a file, so HexEditor first saves the old content in the recovery folder, rewrites the stream and puts the old content back if that fails. The usual question about the size limit of the recovery journal applies.
+- If the length changes, a stream cannot be replaced like a file, so TekuTeku Hex Editor first saves the old content in the recovery folder, rewrites the stream and puts the old content back if that fails. The usual question about the size limit of the recovery journal applies.
 - Saving the main stream of a file keeps its alternate streams.
-- On ReFS, streams have a size limit set by Windows. If a save would go over it, HexEditor says so and does not save.
+- On ReFS, streams have a size limit set by Windows. If a save would go over it, TekuTeku Hex Editor says so and does not save.
 
 ## Create, rename, delete, export and import {#manage}
 

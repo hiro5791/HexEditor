@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>Kopyala</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>Yapıştır</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>Üzerine Yazarak Yapıştır</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor: {0} bayt. Yalnızca HexEditor içinde yapıştırılabilir.]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor: {0} bayt. Yalnızca TekuTeku Hex Editor içinde yapıştırılabilir.]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>Bu sabit uzunluklu belgenin sonunu aşan {0} bayt yapıştırılmadı.</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>Seçimin metin biçimi pano sınırından büyük olduğundan yalnızca ikili veriler kopyalandı.</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>Kaydedilmemiş değişiklikleri kurtar</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>HexEditor son seferde normal şekilde kapanmadı. Aşağıdaki kaydedilmemiş değişiklikleri kurtarabilirsiniz.</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>TekuTeku Hex Editor son seferde normal şekilde kapanmadı. Aşağıdaki kaydedilmemiş değişiklikleri kurtarabilirsiniz.</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>Kurtar</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>At</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>Daha sonra</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>Henüz bir dosyaya kaydedilmedi</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>Özgün dosya o zamandan beri değiştiği için kurtarılan içerik doğru olmayabilir. Dosya salt okunur olarak açıldı.</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>Kurtarılamadı: {0} Kurtarma verileri saklandı.</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Kurtarma verileri kaydedilemiyor ({0}). HexEditor beklenmedik şekilde kapanırsa kaydedilmemiş değişiklikler kaybolur.</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Kurtarma verileri kaydedilemiyor ({0}). TekuTeku Hex Editor beklenmedik şekilde kapanırsa kaydedilmemiş değişiklikler kaybolur.</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>Kaydetme işlemi yarıda kesildi. Dosyayı kaydetmeden önceki haline geri döndürebilirsiniz.</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>Geri yükle</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>HexEditor son seferde beklenmedik şekilde kapandı.</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>TekuTeku Hex Editor son seferde beklenmedik şekilde kapandı.</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>Kilitlenme bilgilerini aç</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>Sorun bildir</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>HexEditor beklenmedik şekilde kapandı. Lütfen kilitlenme bilgileri dosyasının içeriğini aşağıya yapıştırın. Bu dosya, dosyalarınızın içeriğini içermez.</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>TekuTeku Hex Editor beklenmedik şekilde kapandı. Lütfen kilitlenme bilgileri dosyasının içeriğini aşağıya yapıştırın. Bu dosya, dosyalarınızın içeriğini içermez.</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>Tarayıcı açılamadığından bağlantı panoya kopyalandı.</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>{0} tane daha</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>Bildirimler</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>Bildirim geçmişi</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>(Yönetici)</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>(Güvenli Mod)</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>Ayarlar dosyası okunamadığından HexEditor varsayılan ayarlarla başlatıldı. Bozuk dosya saklandı.</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>Ayarlar dosyası okunamadığından TekuTeku Hex Editor varsayılan ayarlarla başlatıldı. Bozuk dosya saklandı.</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>Klasörü aç</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>Ayarlar dosyası HexEditor'ın daha yeni bir sürümü tarafından yazıldığından ayarlarda yapılan değişiklikler kaydedilmeyecek.</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>Ayarlar dosyası TekuTeku Hex Editor'ın daha yeni bir sürümü tarafından yazıldığından ayarlarda yapılan değişiklikler kaydedilmeyecek.</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>Düzenlenen ayarlar dosyasında bir hata var ({0}). Önceki ayarlar kullanılmaya devam ediyor.</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>Görünüm</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>Tema</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>Yardım</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>Belgeler</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>Sorun Bildir...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>HexEditor Hakkında</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>TekuTeku Hex Editor Hakkında</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>D</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>Y</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>A</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>Yönetici olarak çalışıyor</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>Veri klasörünü aç</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>HexEditor telemetri göndermez. Kullanım verilerini, kilitlenme raporlarını, ayarları veya dosya bilgilerini hiçbir yere göndermez. Bu sürümde ağı kullanan hiçbir özellik yoktur (yardım bağlantıları tarayıcınızda açılır).</value></data>
-  <data name="About_License" xml:space="preserve"><value>HexEditor, MIT Lisansı altında açık kaynaklı bir yazılımdır.</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>TekuTeku Hex Editor telemetri göndermez. Kullanım verilerini, kilitlenme raporlarını, ayarları veya dosya bilgilerini hiçbir yere göndermez. Bu sürümde ağı kullanan hiçbir özellik yoktur (yardım bağlantıları tarayıcınızda açılır).</value></data>
+  <data name="About_License" xml:space="preserve"><value>TekuTeku Hex Editor, MIT Lisansı altında açık kaynaklı bir yazılımdır.</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>Bilgileri kopyala</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>Üçüncü taraf lisansları</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>Lisans dosyası bulunamadı.</value></data>
@@ -315,8 +315,8 @@ Uzunluk: {2} ({3} bayt)</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Veri klasörüne yazılamadığından ayarlar kaydedilmeyecek.</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>Ayarları dışarı aktar</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>30 günden eski {0} kurtarma öğesi silindi.</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>HexEditor başlatılamadı.
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>TekuTeku Hex Editor başlatılamadı.
 
 {0}
 
@@ -351,7 +351,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>Koruma olmadan yaz</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>Bu belge salt okunur olduğundan üzerine kaydedilemez. Farklı Kaydet'i kullanın.</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>Kaydetme başarısız olduğundan dosya kaydetmeden önceki haline döndürüldü.</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>Kaydetme başarısız oldu ve dosyanın yalnızca bir kısmı yeniden yazıldı. HexEditor bir sonraki başlatılışında dosyayı geri yükleyebilirsiniz.</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>Kaydetme başarısız oldu ve dosyanın yalnızca bir kısmı yeniden yazıldı. TekuTeku Hex Editor bir sonraki başlatılışında dosyayı geri yükleyebilirsiniz.</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0} ({1} bayt)</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>{0} bayt</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>Metin bir hex bayt dizisi olmadığından metin olarak yapıştırıldı.</value></data>
@@ -359,11 +359,11 @@ Ayrıntılar şuraya yazıldı:
   <data name="PasteTruncate_Title" xml:space="preserve"><value>Sona kadar yapıştırılsın mı?</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>Bu belgenin uzunluğu değiştirilemez. Yapıştırılan verilerin {0} baytı sonu aştığından yapıştırılmayacak.</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>Sona kadar yapıştır</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>Başka bir uygulama bu dosyaya hâlâ yazabiliyor. Dosya HexEditor dışında değiştirilirse kaydedilmemiş değişiklikleriniz doğru şekilde kaydedilmeyebilir.</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>Başka bir uygulama bu dosyaya hâlâ yazabiliyor. Dosya TekuTeku Hex Editor dışında değiştirilirse kaydedilmemiş değişiklikleriniz doğru şekilde kaydedilmeyebilir.</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>Düzenleme sayısı çok fazla olduğundan bellek sınırı ({0}) aşıldı. Kaydetmek bellek kullanımını azaltır.</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>{0} kaynağından kopyalanan veriler saklanıyor</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>Kopyalanan veriler saklansın mı?</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>Kopyalanan {0} verinin kapattıktan sonra da kullanılabilmesi için HexEditor bunu geçici depolama alanına yazacak.</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>Kopyalanan {0} verinin kapattıktan sonra da kullanılabilmesi için TekuTeku Hex Editor bunu geçici depolama alanına yazacak.</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>Yaz ve kapat</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>Panoyu temizle ve kapat</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>Kopyalanan veriler saklanamadığından pano temizlendi.</value></data>
@@ -502,13 +502,13 @@ Ayrıntılar şuraya yazıldı:
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>Başlarken</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>Kapat</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>Görüntüleme dili</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Yeni görüntüleme dili, HexEditor bir sonraki başlatılışında kullanılır.</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Yeni görüntüleme dili, TekuTeku Hex Editor bir sonraki başlatılışında kullanılır.</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>Tema</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>Sistem ayarını kullan</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>Açık</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>Koyu</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>Klavye kısayolları</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>HexEditor interneti yalnızca güncelleştirmeleri denetlemek, siz istediğinizde şablon, eklenti ve bileşen indirmek ve yardım ile bildirim sayfalarını tarayıcınızda açmak için kullanır. Bunları Ayarlar &gt; Gizlilik bölümünden kapatabilirsiniz.</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>TekuTeku Hex Editor interneti yalnızca güncelleştirmeleri denetlemek, siz istediğinizde şablon, eklenti ve bileşen indirmek ve yardım ile bildirim sayfalarını tarayıcınızda açmak için kullanır. Bunları Ayarlar &gt; Gizlilik bölümünden kapatabilirsiniz.</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>Önceki oturumu geri yükle</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>Son dosyalar</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>Tümünü göster...</value></data>
@@ -517,7 +517,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Session_Missing" xml:space="preserve"><value>Dosya bulunamadı: {0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>Kapat</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>Bul...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>Dosya, HexEditor son kapatıldığından beri değişti.</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>Dosya, TekuTeku Hex Editor son kapatıldığından beri değişti.</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>Dosya başka bir uygulama tarafından değiştirildiğinden yeniden yüklendi.</value></data>
   <data name="External_Changed" xml:space="preserve"><value>{0} başka bir uygulama tarafından değiştirildi.</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>{0} başka bir uygulama tarafından değiştirildi. Kaydedilmemiş değişiklikleriniz ile diğer uygulamanın değişiklikleri artık karışık durumda.</value></data>
@@ -760,7 +760,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>Ayarlarda ara</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>Ayarlarda ara</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>Yeniden başlatma gerekiyor</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Bazı değişiklikler HexEditor yeniden başlatıldıktan sonra geçerli olur.</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Bazı değişiklikler TekuTeku Hex Editor yeniden başlatıldıktan sonra geçerli olur.</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>Şimdi yeniden başlat</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>Diğer seçenekler</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>Bu kategoriyi varsayılana sıfırla</value></data>
@@ -802,7 +802,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Settings_ImportTitle" xml:space="preserve"><value>Ayarları içeri aktar</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>İçeri aktar</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>Dosya çok büyük.</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Dosya HexEditor'ın daha yeni bir sürümüyle oluşturulduğundan içeri aktarılamıyor: {0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Dosya TekuTeku Hex Editor'ın daha yeni bir sürümüyle oluşturulduğundan içeri aktarılamıyor: {0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>Dosya içeri aktarılamıyor: {0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>Geçersiz değerler atlandı: {0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>İçeri aktarıldı.</value></data>
@@ -932,7 +932,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>Normal</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>Hata ayıklama</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>Kilitlenmede bellek dökümü kaydet</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>HexEditor kilitlendiğinde sorun gidermek için küçük bir bellek dökümü kaydeder.</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>TekuTeku Hex Editor kilitlendiğinde sorun gidermek için küçük bir bellek dökümü kaydeder.</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>Salt okunur aç</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>yalnızca görüntüle koru view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>Disk aç...</value></data>
@@ -979,7 +979,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>K</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>Karma</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>Başlangıçta</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>HexEditor başladığında önceki oturumun sekmelerinin yeniden açılıp açılmayacağı.</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>TekuTeku Hex Editor başladığında önceki oturumun sekmelerinin yeniden açılıp açılmayacağı.</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>Önceki oturumu geri yükle</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>Başlangıç sayfasında geri yüklemeyi öner</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>Dosya olmadan başlat</value></data>
@@ -1317,7 +1317,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>{0} sürümü indiriliyor</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>Çevrimdışı mod açık</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>Bu sayfa açılsın mı?</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>Çevrimdışı mod açık. HexEditor bu adresi tarayıcınızda açacak:</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>Çevrimdışı mod açık. TekuTeku Hex Editor bu adresi tarayıcınızda açacak:</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>Adres</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>Tarayıcıda aç</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>Adresi kopyala</value></data>
@@ -1331,21 +1331,21 @@ Ayrıntılar şuraya yazıldı:
   <data name="Language_Item" xml:space="preserve"><value>{0} ({1}, %{2} gözden geçirildi)</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>Görüntüleme dili yeniden başlatmadan sonra değişir.</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>Şimdi yeniden başlat</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>HexEditor yeniden başlatılamadı. Lütfen kendiniz yeniden başlatın.</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>TekuTeku Hex Editor yeniden başlatılamadı. Lütfen kendiniz yeniden başlatın.</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>Sabitlenenler</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>Son kullanılanlar</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>Yeni pencere</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>Disk aç</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>Yeni dosya</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>HexEditor ile aç</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>HexEditor projesi</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>HexEditor çalışma alanı</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>TekuTeku Hex Editor ile aç</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>TekuTeku Hex Editor projesi</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>TekuTeku Hex Editor çalışma alanı</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>İkili dosya</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Gezgin'in sağ tıklama menüsü HexEditor'ın eski bir konumunu gösteriyor.</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Gezgin'in sağ tıklama menüsü TekuTeku Hex Editor'ın eski bir konumunu gösteriyor.</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>Güncelleştir</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>Kaydı kaldır</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>Gezgin tümleştirmesi değiştirilemedi: {0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>HexEditor ({0}) ayarlarını içeri aktar</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>TekuTeku Hex Editor ({0}) ayarlarını içeri aktar</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>Ayarlar içeri aktarıldı.</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>Bazı ayarlar içeri aktarılamadı: {0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>yükleyici sürümü</value></data>
@@ -1387,17 +1387,17 @@ Ayrıntılar şuraya yazıldı:
   <data name="SetSection_Network" xml:space="preserve"><value>Ağı kullanan özellikler</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>ağ internet bağlantı çevrimdışı gizlilik network internet connection offline privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>Kaydet</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>"HexEditor ile aç" kayıtlı.</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>"HexEditor ile aç" kayıtlı değil.</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>"TekuTeku Hex Editor ile aç" kayıtlı.</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>"TekuTeku Hex Editor ile aç" kayıtlı değil.</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>Windows ayarları tarafından yönetiliyor.</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>Bu derlemede kullanılamaz.</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>Kayıt durumu okunamadı.</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>HexEditor'ın başka bir sürümü de kayıtlı. Menüde iki öğe görünebilir.</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>TekuTeku Hex Editor'ın başka bir sürümü de kayıtlı. Menüde iki öğe görünebilir.</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>Bu bilgisayardan kaydı kaldır</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>kaldır sil kayıt defteri taşınabilir uninstall remove registry portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>HexEditor'ın bu kopyasının bu bilgisayara kaydettiklerini kaldırır: sağ tıklama menüsü, dosya ilişkilendirmeleri, atlama listesi, bildirim kaydı ve geçici dosyalar.</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>TekuTeku Hex Editor'ın bu kopyasının bu bilgisayara kaydettiklerini kaldırır: sağ tıklama menüsü, dosya ilişkilendirmeleri, atlama listesi, bildirim kaydı ve geçici dosyalar.</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>Bu bilgisayardan kaydı kaldır</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>HexEditor'ın bu bilgisayardaki kaydı kaldırıldı. Kaldırmayı tamamlamak için HexEditor klasörünü silin.</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>TekuTeku Hex Editor'ın bu bilgisayardaki kaydı kaldırıldı. Kaldırmayı tamamlamak için HexEditor klasörünü silin.</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>Bazı öğeler kaldırılamadı: {0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>Güncelleştirme denetimleri ve indirmeleri</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>Şablon ve eklenti indirme</value></data>
@@ -2156,7 +2156,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>Son etkin pencere</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>Yeni bir pencere</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Dosya olmadan başlatmak yeni pencere açar</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>HexEditor zaten çalışırken dosya olmadan yeniden başlatıldığında, yalnızca mevcut pencereyi öne getirmek yerine yeni bir pencere açar.</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>TekuTeku Hex Editor zaten çalışırken dosya olmadan yeniden başlatıldığında, yalnızca mevcut pencereyi öne getirmek yerine yeni bir pencere açar.</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>Başka pencere yok.</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>Bu, penceredeki tek sekme.</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>Sekme daha fazla taşınamaz.</value></data>
@@ -2478,12 +2478,12 @@ Ayrıntılar şuraya yazıldı:
   <data name="Recovery_TempDetails" xml:space="preserve"><value>Tamamlanmayan bir kaydetme işleminden geriye geçici bir dosya kaldı. Dosyanın kendisi değiştirilmedi.</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>Sil</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>Silinemedi: {0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>HexEditor'ın bu kopyası Windows tarafından yönetiliyor. Kaldırmak için Ayarlar &gt; Uygulamalar bölümünden kaldırın.</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>HexEditor'ın bu kopyası bu bilgisayara hiçbir şey kaydetmiyor.</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>HexEditor'ın bu bilgisayardaki kayıtları kaldırıldı.</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>TekuTeku Hex Editor'ın bu kopyası Windows tarafından yönetiliyor. Kaldırmak için Ayarlar &gt; Uygulamalar bölümünden kaldırın.</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>TekuTeku Hex Editor'ın bu kopyası bu bilgisayara hiçbir şey kaydetmiyor.</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>TekuTeku Hex Editor'ın bu bilgisayardaki kayıtları kaldırıldı.</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>; </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>"HexEditor ile aç" sağ tıklama menüsü</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>"TekuTeku Hex Editor ile aç" sağ tıklama menüsü</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>Dosya ilişkilendirmeleri</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths (Çalıştır iletişim kutusu)</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>Komut satırı (PATH)</value></data>
@@ -2497,7 +2497,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>Kayıtlı.</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>Kayıtlı değil.</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>Kayıtlı, ancak eski bir konumu gösteriyor: {0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>HexEditor'ın başka bir kopyası tarafından kaydedildi: {0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>TekuTeku Hex Editor'ın başka bir kopyası tarafından kaydedildi: {0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>Diğer uzantı (ör. .hex)</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>Ekle</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>Değişiklikler, dosya ilişkilendirmelerini bir sonraki kaydedişinizde geçerli olur.</value></data>
@@ -2512,23 +2512,23 @@ Ayrıntılar şuraya yazıldı:
   <data name="Update_ReturnToStable" xml:space="preserve"><value>Şimdi en son kararlı sürüme dön</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>Kararlı kanalda bir önizleme sürümü kullanıyorsunuz. Bundan daha yeni bir kararlı sürüm yayımlanana kadar güncelleştirilmeyecek.</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>Kararlı sürüme dönülsün mü?</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>HexEditor, kullandığınız sürümden daha eski olan en son kararlı sürüme geçecek. Daha yeni özelliklerin ayarları yoksayılabilir.</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>TekuTeku Hex Editor, kullandığınız sürümden daha eski olan en son kararlı sürüme geçecek. Daha yeni özelliklerin ayarları yoksayılabilir.</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>Başka bir sürümden ayarları içeri aktar</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>içeri aktar taşı yükleyici mağaza taşınabilir sürüm import migrate installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>Bu bilgisayarda HexEditor'ın başka bir sürümüne ait ayarlar bulundu. Diğer sürümün klasörü değiştirilmez.</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>Bu bilgisayarda HexEditor'ın başka bir sürümüne ait ayar bulunamadı.</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>Bu bilgisayarda TekuTeku Hex Editor'ın başka bir sürümüne ait ayarlar bulundu. Diğer sürümün klasörü değiştirilmez.</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>Bu bilgisayarda TekuTeku Hex Editor'ın başka bir sürümüne ait ayar bulunamadı.</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>Ayarları içeri aktar</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>HexEditor ({0}) içinden neyin içeri aktarılacağını seçin.</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>TekuTeku Hex Editor ({0}) içinden neyin içeri aktarılacağını seçin.</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>İçeri aktar</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>Kaldırma</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>kaldır sil dışarı aktar yedek uninstall remove export backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>HexEditor'ı kaldırmak ayarlarını da siler. Gerekirse ayarlarınızı dışarı aktarın.</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>TekuTeku Hex Editor'ı kaldırmak ayarlarını da siler. Gerekirse ayarlarınızı dışarı aktarın.</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>Kaldırırken verilerimi sil</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>HexEditor kaldırıldığında ayarları, günlükleri ve kurtarma verilerini siler. Saklanan veriler HexEditor'ı bir sonraki yükleyişinizde kullanılır.</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>Ayarlar dosyası okunamadı ({0}). HexEditor varsayılan ayarlarla başlatıldı ve bu oturumda ayarlarda yapılan değişiklikler kaydedilmez.</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>TekuTeku Hex Editor kaldırıldığında ayarları, günlükleri ve kurtarma verilerini siler. Saklanan veriler TekuTeku Hex Editor'ı bir sonraki yükleyişinizde kullanılır.</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>Ayarlar dosyası okunamadı ({0}). TekuTeku Hex Editor varsayılan ayarlarla başlatıldı ve bu oturumda ayarlarda yapılan değişiklikler kaydedilmez.</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>Düzenlenen ayarlar dosyasında bir hata var (satır {0}). Önceki ayarlar kullanılmaya devam ediyor.</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>Ayarlar kaydedilemedi: {0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>Klavye kısayolları dosyası HexEditor'ın daha yeni bir sürümü tarafından yazıldığından kısayollarda yapılan değişiklikler kaydedilmez.</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>Klavye kısayolları dosyası TekuTeku Hex Editor'ın daha yeni bir sürümü tarafından yazıldığından kısayollarda yapılan değişiklikler kaydedilmez.</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>Dosya geçerli bir JSON değil.</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>"command" eksik.</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>Geçersiz "key": {0}</value></data>
@@ -2536,7 +2536,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>{0} ön ayarı yok.</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>{0} ön ayarında bir hata var (satır {1}).</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>Dosya geçerli bir JSON değil (satır {0}).</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Bu bir HexEditor ayarlar dosyası değil.</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Bu bir TekuTeku Hex Editor ayarlar dosyası değil.</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>$schemaVersion eksik.</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>{0}, "{1}" komutuna atandığından geri yüklenmedi.</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>İngilizce ad</value></data>
@@ -2797,14 +2797,14 @@ Ayrıntılar şuraya yazıldı:
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Üzerine yazarak yapıştırmayı seçime sığdır</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Seçim varken Ctrl+B, seçili uzunluktan fazlasını yazmaz.</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>En büyük pano boyutu (MiB)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Daha büyük seçimler yalnızca HexEditor içinde yapıştırılabilir (1 ile 2048 MiB arası).</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Daha büyük seçimler yalnızca TekuTeku Hex Editor içinde yapıştırılabilir (1 ile 2048 MiB arası).</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>Kopyalanan hex içindeki ayırıcı</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>Hex sütunundan kopyaladığınızda baytlar arasına konan metin, örneğin bir boşluk veya virgül.</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>Kopyalanan hex'te büyük harf</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>de ad yerine DE AD kopyalar.</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Kopyalanan hex'te satır başına bayt</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Bu kadar bayttan sonra bir satır sonu ekler. 0 satır sonu eklemez.</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Seçim ({0}) diğer uygulamalara verilemeyecek kadar büyük. HexEditor içinde yapıştırabilirsiniz.</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Seçim ({0}) diğer uygulamalara verilemeyecek kadar büyük. TekuTeku Hex Editor içinde yapıştırabilirsiniz.</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>Çoklu seçimde en fazla aralık</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>Bu sayının ötesinde aralık eklenmesi reddedilir. 1.000 ile 10.000.000 arası.</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>Uzunluğu değiştiren dikdörtgen düzenlemelerinde en fazla satır</value></data>
@@ -3646,10 +3646,10 @@ Ayrıntılar şuraya yazıldı:
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>Denetim karakterleri</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>Yüksek bit ayarlı</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>HexEditor yer işaretleri</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>TekuTeku Hex Editor yer işaretleri</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV (UTF-8)</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>wxHexEditor etiketleri</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>HexEditor projesi</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>TekuTeku Hex Editor projesi</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>Gösterge</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>Tüm belgede say</value></data>
@@ -3997,7 +3997,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Export_LineLength" xml:space="preserve"><value>Satır başına karakter (0: satır sonu yok)</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>URL için güvenli</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>Dolgu (=)</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>HexEditor çalışma alanı</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>TekuTeku Hex Editor çalışma alanı</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>{0} çalışma alanı kaydedildi.</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>Çalışma alanı kaydedilemedi: {0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>{0} çalışma alanı açılamadı: {1}</value></data>
@@ -4619,7 +4619,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>Bellek haritası yenileme aralığı (saniye)</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>İşlem aç iletişim kutusundaki "Salt okunur aç" seçeneğinin varsayılanı.</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>İşlemleri varsayılan olarak salt okunur aç</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Yardımcı, onun üzerinden açılan son disk veya işlem kapatıldıktan bu kadar süre sonra sonlanır. 0, HexEditor kapanana kadar tutar. Yeniden gerektiğinde Windows yönetici haklarını yeniden ister.</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Yardımcı, onun üzerinden açılan son disk veya işlem kapatıldıktan bu kadar süre sonra sonlanır. 0, TekuTeku Hex Editor kapanana kadar tutar. Yeniden gerektiğinde Windows yönetici haklarını yeniden ister.</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>Yönetici yardımcısını şu süre sonra kapat (dakika)</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>Yönetici yardımcı işlemine yapılan ve daha uzun süren istek başarısız olur; okumalar okunamaz duruma gelir.</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>Yönetici yardımcısı istek süre sınırı (saniye)</value></data>
@@ -5333,8 +5333,8 @@ Ayrıntılar şuraya yazıldı:
   <data name="Helper_Tampered" xml:space="preserve"><value>Yönetici yardımcı işlemi değiştirilmiş olabileceğinden başlatılmadı.</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>Yükleyiciyi veya taşınabilir sürümü indirin</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>Yönetici olarak çalışırken dosyalar Dosya Gezgini'nden sürüklenemez.</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>HexEditor'ı yönetici olarak çalıştırmak için: 1. HexEditor'ı kapatın. 2. Dosya Gezgini'nde HexEditor.exe'ye sağ tıklayın. 3. "Yönetici olarak çalıştır"ı seçin.</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>HexEditor'ı yönetici olarak çalıştırmak için: 1. HexEditor'ı kapatın. 2. Başlat menüsünde HexEditor'a sağ tıklayın. 3. "Diğer" &gt; "Yönetici olarak çalıştır"ı seçin.</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>TekuTeku Hex Editor'ı yönetici olarak çalıştırmak için: 1. TekuTeku Hex Editor'ı kapatın. 2. Dosya Gezgini'nde HexEditor.exe'ye sağ tıklayın. 3. "Yönetici olarak çalıştır"ı seçin.</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>TekuTeku Hex Editor'ı yönetici olarak çalıştırmak için: 1. TekuTeku Hex Editor'ı kapatın. 2. Başlat menüsünde TekuTeku Hex Editor'a sağ tıklayın. 3. "Diğer" &gt; "Yönetici olarak çalıştır"ı seçin.</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>Yönetici hakları verilmediğinden işlem açılamadı.</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>Anında yazma</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>Yönetici yardımcı işlemi çalışıyor</value></data>
@@ -5913,7 +5913,7 @@ Yine de kaydedilsin mi?</value></data>
   <data name="Script_TimeLimit" xml:space="preserve"><value>"{0}" betiği {1} saniyeden uzun süredir çalışıyor.</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>Devam et ({0} saniye daha)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>"{0}" betiği çalıştırılsın mı?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>HexEditor yönetici olarak çalışıyor. Bu betik yönetici haklarıyla çalışır ve tüm bilgisayarı etkileyen işlemler yapabilir.</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor yönetici olarak çalışıyor. Bu betik yönetici haklarıyla çalışır ve tüm bilgisayarı etkileyen işlemler yapabilir.</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>Ad: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>Yazar: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>Bu kod, bilgisayarınızda sizin haklarınızla her şeyi yapabilir (dosya okuma/yazma ve ağ iletişimi dahil). Yalnızca güvendiğiniz yazarların kodunu çalıştırın.</value></data>
@@ -6044,9 +6044,9 @@ Kaydedileceği yer: {1}
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>{0} yayımcısının eklentilerine her zaman güven</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>Etkinleştir</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>Etkinleştirme</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>HexEditor yönetici olarak çalışıyor. Bu eklenti yönetici haklarıyla çalışır ve tüm bilgisayarı etkileyebilir.</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor yönetici olarak çalışıyor. Bu eklenti yönetici haklarıyla çalışır ve tüm bilgisayarı etkileyebilir.</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>Eklentiler yönetici olarak yüklensin mi?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>HexEditor yönetici olarak çalışıyor. Şu eklentiler yönetici haklarıyla çalışır ve tüm bilgisayarı etkileyebilir:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>TekuTeku Hex Editor yönetici olarak çalışıyor. Şu eklentiler yönetici haklarıyla çalışır ve tüm bilgisayarı etkileyebilir:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>— henüz güvenilmiyor</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>Yükle</value></data>
@@ -6056,7 +6056,7 @@ Kaydedileceği yer: {1}
   <data name="Plugin_RetryButton" xml:space="preserve"><value>Yeniden başlatmada tekrar dene</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>"{0}" eklentisi yeniden başlatmadan sonra yüklenmeyecek.</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>Eklenti devre dışı bırakılsın mı?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>HexEditor geçen sefer beklenmedik şekilde sona erdi; neden "{0}" eklentisi olabilir. Devre dışı bırakılsın mı?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>TekuTeku Hex Editor geçen sefer beklenmedik şekilde sona erdi; neden "{0}" eklentisi olabilir. Devre dışı bırakılsın mı?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>Etkin kalsın</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>Bu eklenti komutu şu anda çalıştırılamıyor.</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>"{1}" eklentisinin "{0}" komutu başarısız oldu. Çıktı paneline bakın.</value></data>
@@ -6592,7 +6592,7 @@ Tür: {4}</value></data>
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>C# betik bileşeni</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn bileşen önbellek sürüm kaldır</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>Yüklü sürüm: {0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Farklı bir sürüm yüklü ({0}). HexEditor'ın bu sürümü için bileşeni ekleyin.</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Farklı bir sürüm yüklü ({0}). TekuTeku Hex Editor'ın bu sürümü için bileşeni ekleyin.</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>Yüklü değil. C# betikleri bu bileşene ihtiyaç duyar.</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>Ekle...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>Kaldır</value></data>
@@ -7294,7 +7294,7 @@ Tür: {4}</value></data>
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>Çevrimiçi şablonlar</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>Dış otomasyon</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>Dış otomasyona izin ver (adlandırılmış kanal üzerinden JSON-RPC)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Hesabınızdaki diğer programlar (PowerShell, Python, test araçları) HexEditor'ı çalıştırabilir. Her programın ilk bağlantısı izin ister. Varsayılan olarak kapalıdır.</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Hesabınızdaki diğer programlar (PowerShell, Python, test araçları) TekuTeku Hex Editor'ı çalıştırabilir. Her programın ilk bağlantısı izin ister. Varsayılan olarak kapalıdır.</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>Dış otomasyon: açık</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>({0} bağlı)</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>Bir dış program tarafından çalıştırılıyor: {0}</value></data>
@@ -7302,7 +7302,7 @@ Tür: {4}</value></data>
   <data name="RpcTrust_Title" xml:space="preserve"><value>{0} programının bağlantısına izin verilsin mi?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>Program: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>İmzalayan: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>Bu program HexEditor'ı dış otomasyon yoluyla çalıştırmak istiyor. Açık belgeleri okuyabilir ve düzenleyebilir, dosyaları açıp kaydedebilir ve diğer otomasyon işlevlerini kullanabilir. Yalnızca güvendiğiniz programlara izin verin.</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>Bu program TekuTeku Hex Editor'ı dış otomasyon yoluyla çalıştırmak istiyor. Açık belgeleri okuyabilir ve düzenleyebilir, dosyaları açıp kaydedebilir ve diğer otomasyon işlevlerini kullanabilir. Yalnızca güvendiğiniz programlara izin verin.</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>Programın geçerli bir dijital imzası yok.</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>Bu seferlik izin ver</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>İzin verme</value></data>
@@ -7314,7 +7314,7 @@ Tür: {4}</value></data>
   <data name="RpcClients_Module" xml:space="preserve"><value>PowerShell modülü: {0} (Import-Module). Yöntem listesi: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>Kalıcı olarak izin verilen program yok.</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>{0} tarihinde izin verildi</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>HexEditor {0} veya üstü gerekir</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>TekuTeku Hex Editor {0} veya üstü gerekir</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>Yama oluştur...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>ips ups bps hexpatch diff yama</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>Yama uygula...</value></data>
@@ -7372,7 +7372,7 @@ Tür: {4}</value></data>
   <data name="HistorySave_FullHash" xml:space="preserve"><value>Özgün dosyanın tamamının SHA-256 değerini ekle (büyük dosyalarda yavaş)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>Tahmini boyut: {0} ({1} düğüm)</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>Kaydet</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>HexEditor geçmişi</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>TekuTeku Hex Editor geçmişi</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>Geçmişi kaydetmek için yeterli boş alan yok: {0} gerekiyor, yalnızca {1} boş.</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>Geçmiş kaydediliyor</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>Geçmiş {0} konumuna kaydedildi.</value></data>
@@ -7466,12 +7466,12 @@ Görüntülenen: {2}</value></data>
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>HexEditor yaması (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>TekuTeku Hex Editor yaması (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>Kendini uygulayan (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>IPS, 16 MiB (0x1000000) veya üzerindeki ofsetlerdeki değişiklikleri gösteremez.</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>IPS32, 4 GiB veya üzerindeki ofsetlerdeki değişiklikleri gösteremez.</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>Bu derleme yama uygulayıcı programı içermiyor.</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>IPS32, UPS, BPS veya HexEditor yama biçimini kullanın.</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>IPS32, UPS, BPS veya TekuTeku Hex Editor yama biçimini kullanın.</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>Yamayı bu bağlı görünümün özgün sekmesinde oluşturun.</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>Yama oluştur</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>Karşılaştır</value></data>
@@ -7495,7 +7495,7 @@ Görüntülenen: {2}</value></data>
   <data name="PatchCreate_Computing" xml:space="preserve"><value>Farklar hesaplanıyor...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>Fark yok.</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>Kayıtlar: {0}, tahmini boyut: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Bu biçim ekleme ve silme işlemlerini verimli biçimde gösteremez. BPS veya HexEditor yama biçimini kullanın.</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Bu biçim ekleme ve silme işlemlerini verimli biçimde gösteremez. BPS veya TekuTeku Hex Editor yama biçimini kullanın.</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>Farklar hesaplanamadı: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>Oluştur</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>{0} yaması oluşturuluyor</value></data>
@@ -10288,5 +10288,5 @@ Anahtarı değiştirmeyi seçmedikçe bağlantı kurulmaz.</value></data>
   <data name="Cmd_help_support" xml:space="preserve"><value>Geliştirmeyi destekle</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>bağış sponsor donate</value></data>
   <data name="Support_Title" xml:space="preserve"><value>Geliştirmeyi destekle</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>HexEditor ücretsizdir. İşinize yarıyorsa, bu hizmetlerden biri aracılığıyla geliştirilmesini destekleyebilirsiniz. Sayfa tarayıcıda açılır. HexEditor hiçbir ödeme bilgisini işlemez.</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>TekuTeku Hex Editor ücretsizdir. İşinize yarıyorsa, bu hizmetlerden biri aracılığıyla geliştirilmesini destekleyebilirsiniz. Sayfa tarayıcıda açılır. TekuTeku Hex Editor hiçbir ödeme bilgisini işlemez.</value></data>
 </root>

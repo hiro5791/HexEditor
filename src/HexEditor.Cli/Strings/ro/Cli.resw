@@ -14,7 +14,7 @@
            hexed &lt;file&gt; [options]          (la fel ca: hexed open &lt;file&gt;)
 
 Comenzi:
-  open      Deschide fișiere, discuri sau procese în fereastra HexEditor
+  open      Deschide fișiere, discuri sau procese în fereastra TekuTeku Hex Editor
   hash      Calculează și verifică hashuri și sume de control
   dump      Afișează un dump Hex
   compare   Compară două fișiere
@@ -46,7 +46,7 @@ simple valorile care conțin $ (de exemplu '$1F00').</value></data>
 
   <data name="Cli_Help_open" xml:space="preserve"><value>Utilizare: hexed open [paths...] [options]
 
-Deschide fișiere în fereastra HexEditor. Dacă HexEditor rulează deja, fișierele se deschid ca file
+Deschide fișiere în fereastra TekuTeku Hex Editor. Dacă TekuTeku Hex Editor rulează deja, fișierele se deschid ca file
 în acesta. Căile relative se rezolvă pornind de la folderul curent.
 
 Opțiuni:
@@ -182,7 +182,7 @@ Coduri de ieșire: 1 verificarea a eșuat, 8 patchul este deteriorat.</value></d
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>Utilizare: hexed convert &lt;input&gt; &lt;output&gt; [options]
 
-Convertește un fișier între formatele de import și export ale HexEditor.
+Convertește un fișier între formatele de import și export ale TekuTeku Hex Editor.
 
 Opțiuni:
       --from &lt;format&gt;       Formatul de intrare (implicit: detectat din conținut și extensie)
@@ -335,7 +335,7 @@ Coduri de ieșire: 0 găsit, 1 negăsit, 3 un fișier nu a putut fi citit.
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Pseudo-localizare necunoscută: {0}. Folosiți qps-ploc sau qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>HexEditor.exe nu a fost găsit lângă hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>Nu se poate porni {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor s-a închis cu codul {0} înainte de închiderea documentelor.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor s-a închis cu codul {0} înainte de închiderea documentelor.</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Toate înregistrările au fost eliminate.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Eliminat: {0}</value></data>

@@ -8,7 +8,7 @@
     xmlns:local="using:HexEditor.App"
     xmlns:notifications="using:HexEditor.Core.Notifications"
     xmlns:vm="using:HexEditor.App.ViewModels"
-    Title="HexEditor">
+    Title="TekuTeku Hex Editor">
     <Window.SystemBackdrop>
         <MicaBackdrop />
     </Window.SystemBackdrop>
@@ -588,7 +588,7 @@
                         VerticalAlignment="Center"
                         AutomationProperties.AutomationId="WindowTitle"
                         Style="{ThemeResource CaptionTextBlockStyle}"
-                        Text="HexEditor"
+                        Text="TekuTeku Hex Editor"
                         TextTrimming="CharacterEllipsis"
                         TextWrapping="NoWrap" />
                 </Grid>

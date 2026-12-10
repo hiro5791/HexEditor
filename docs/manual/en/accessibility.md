@@ -1,8 +1,8 @@
 # Accessibility
 
-You can do everything in HexEditor without a mouse. It also works with screen readers, high contrast, large text and screen zoom. This page explains how to use each of them.
+You can do everything in TekuTeku Hex Editor without a mouse. It also works with screen readers, high contrast, large text and screen zoom. This page explains how to use each of them.
 
-## Using HexEditor with the keyboard only {#keyboard-only}
+## Using TekuTeku Hex Editor with the keyboard only {#keyboard-only}
 
 Every command can have a key. Open menus with <kbd>Alt</kbd> or <kbd>F10</kbd> and choose items with their access keys (the underlined letters). If you only know a command's name, find it in the command palette with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>F1</kbd> ([Command palette](settings.md#command-palette)). You can change key assignments in [Keyboard shortcuts](settings.md#keyboard-shortcuts).
 
@@ -31,7 +31,7 @@ For the movement and selection keys of the hex view, see [The hex view](hex-view
 
 ## Screen readers {#screen-readers}
 
-HexEditor works with Narrator and NVDA. The hex view is read as a "hex editor", and its help text says "Tab switches between the Hex and text columns."
+TekuTeku Hex Editor works with Narrator and NVDA. The hex view is read as a "hex editor", and its help text says "Tab switches between the Hex and text columns."
 
 When you move the cursor, the position is announced.
 
@@ -57,7 +57,7 @@ The text of the hex view can be read by screen readers in the same format as the
 
 ### Contrast themes
 
-When you turn on a Windows contrast theme (**Settings > Accessibility > Contrast themes**), HexEditor switches to the Windows system colors automatically. No restart is needed.
+When you turn on a Windows contrast theme (**Settings > Accessibility > Contrast themes**), TekuTeku Hex Editor switches to the Windows system colors automatically. No restart is needed.
 
 - The hex view uses only system colors, without color schemes or byte themes.
 - Meaning is never given by color alone. Modified bytes get an underline, search matches an outline, bookmarks a triangle mark, the current row lines above and below, and differences a hatched background.
@@ -69,11 +69,11 @@ For light and dark, use **View > Theme**. **Use system setting** follows Windows
 
 If you make text bigger in Windows **Settings > Accessibility > Text size** (100 to 225%), the text of menus and panels grows. So does the hex view. If you turn off **Follow the Windows text size**, only the hex view stays as it was. Text is designed not to be cut off or overlap.
 
-If **Visual effects > Animation effects** is off in Windows, HexEditor stops its animations too.
+If **Visual effects > Animation effects** is off in Windows, TekuTeku Hex Editor stops its animations too.
 
 ## Zoom and high DPI {#zoom-and-dpi}
 
-HexEditor has two kinds of zoom.
+TekuTeku Hex Editor has two kinds of zoom.
 
 - **Hex zoom**: enlarges only the data text. Change it with <kbd>Ctrl</kbd>+<kbd>=</kbd>, <kbd>Ctrl</kbd>+<kbd>-</kbd>, <kbd>Ctrl</kbd>+<kbd>0</kbd> (back to 100%) or <kbd>Ctrl</kbd>+wheel.
 - **Screen zoom**: enlarges everything, including menus, panels, dialogs and the status bar. Change it with **Zoom in entire screen** and similar items in **View > Zoom**.

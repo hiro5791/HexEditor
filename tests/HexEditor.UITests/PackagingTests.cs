@@ -245,7 +245,7 @@ public sealed class PackagingTests
                 break;
         }
 
-        Assert.Equal("Right-click menu \"Open with HexEditor\"", await app.UiaNameAsync("Settings_ExplorerContextMenuTitle"));
+        Assert.Equal("Right-click menu \"Open with TekuTeku Hex Editor\"", await app.UiaNameAsync("Settings_ExplorerContextMenuTitle"));
         Assert.Equal("File associations", await app.UiaNameAsync("Settings_ExplorerFileAssociationsTitle"));
 
         // 「既定のアプリを設定」は Windows の「既定のアプリ」を開く (UI-56 の仕様 3。テスト用のビルドは開かずに記録する)。
@@ -293,8 +293,8 @@ public sealed class PackagingTests
         // この PC にある他の配布形態の設定 (インストーラ版・MSIX 版) の有無はテストの環境によるため、区画があることだけを見る。
         Assert.Contains(await app.UiaNameAsync("Settings_ImportOtherStatus"), new[]
         {
-            "Settings of another edition of HexEditor were found on this PC. The other edition's folder is not changed.",
-            "No settings of another edition of HexEditor were found on this PC.",
+            "Settings of another edition of TekuTeku Hex Editor were found on this PC. The other edition's folder is not changed.",
+            "No settings of another edition of TekuTeku Hex Editor were found on this PC.",
         });
     });
 

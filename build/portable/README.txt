@@ -1,9 +1,9 @@
-HexEditor - portable version
+TekuTeku Hex Editor - portable version
 ============================
 
 (日本語は下にあります)
 
-HexEditor is a hex editor for files and disks of any size.
+TekuTeku Hex Editor is a hex editor for files and disks of any size.
 This portable version needs no installation and leaves nothing in the
 registry or your user folders unless you register it yourself.
 
@@ -21,10 +21,10 @@ portable.marker, for example:
 
 A relative path is resolved from the folder of HexEditor.exe. If the data
 folder cannot be written to (a CD-ROM or a write-protected USB drive),
-HexEditor still starts, but settings are kept only until you close it.
+TekuTeku Hex Editor still starts, but settings are kept only until you close it.
 Temporary files go to %TEMP%\HexEditor-<hash>\ and are deleted when you exit.
 
-Windows itself may still record some things that HexEditor cannot control
+Windows itself may still record some things that TekuTeku Hex Editor cannot control
 (the history of the Open dialog, jump lists, Prefetch).
 
 Command line
@@ -46,20 +46,20 @@ You can also open a file directly:
 Updating
 --------
 The portable version does not replace itself. When a new version is out,
-HexEditor shows "Version X is available" with "Open download page". To
+TekuTeku Hex Editor shows "Version X is available" with "Open download page". To
 update:
 
-1. Close HexEditor.
+1. Close TekuTeku Hex Editor.
 2. Extract the new zip to a new folder.
 3. Move the "Data" folder and portable.marker from the old HexEditor folder
    to the new one (replace the new portable.marker).
 4. Delete the old folder. If you registered the Explorer context menu,
-   HexEditor offers to update the registration when you start the new copy.
+   TekuTeku Hex Editor offers to update the registration when you start the new copy.
 
 Checking for updates uses the internet (GitHub). Turn it off in the settings
 (update.checkAutomatically) or with offline mode (network.offline).
 
-Removing HexEditor
+Removing TekuTeku Hex Editor
 ------------------
 If you registered the Explorer context menu or file associations from the
 settings screen, remove them first with "HexEditor.exe --unregister":
@@ -72,7 +72,7 @@ Then delete the HexEditor folder. That is all.
 
 Windows SmartScreen warning
 ---------------------------
-HexEditor is not code-signed, so the first time you run HexEditor.exe
+TekuTeku Hex Editor is not code-signed, so the first time you run HexEditor.exe
 Windows may show "Windows protected your PC" (SmartScreen).
 To continue, click "More info" and then "Run anyway".
 
@@ -93,10 +93,10 @@ volumes work in every version without administrator rights.
 Licenses: see LICENSE and THIRD-PARTY-NOTICES.txt.
 
 
-HexEditor ポータブル版
+TekuTeku Hex Editor ポータブル版
 ======================
 
-HexEditor は、どんな大きさのファイルやディスクも扱えるバイナリエディタです。
+TekuTeku Hex Editor は、どんな大きさのファイルやディスクも扱えるバイナリエディタです。
 ポータブル版はインストール不要で、自分で登録しない限り、レジストリや
 ユーザーフォルダに何も残しません。
 
@@ -117,7 +117,7 @@ HexEditor は、どんな大きさのファイルやディスクも扱えるバ�
 終了時に消します。
 
 ファイルを開くダイアログの履歴、ジャンプリスト、Prefetch など、Windows 自身が
-記録するものは HexEditor からは制御できません。
+記録するものは TekuTeku Hex Editor からは制御できません。
 
 コマンドライン
 --------------
@@ -139,12 +139,12 @@ HexEditor は、どんな大きさのファイルやディスクも扱えるバ�
 ポータブル版は自分では入れ替わりません。新しい版が出ると「版 X があります」と
 「ダウンロードページを開く」を表示します。更新するには次のようにします。
 
-1. HexEditor を終了します。
+1. TekuTeku Hex Editor を終了します。
 2. 新しい zip を新しいフォルダに展開します。
 3. 古い HexEditor フォルダの「Data」フォルダと portable.marker を、新しい
    フォルダに移します (新しい portable.marker は置き換えます)。
 4. 古いフォルダを削除します。右クリックメニューを登録していた場合は、新しい
-   フォルダの HexEditor を起動すると、登録の更新を案内します。
+   フォルダの TekuTeku Hex Editor を起動すると、登録の更新を案内します。
 
 更新の確認はインターネット (GitHub) に接続します。設定
 (update.checkAutomatically) またはオフラインモード (network.offline) で止められます。
@@ -162,7 +162,7 @@ HexEditor は、どんな大きさのファイルやディスクも扱えるバ�
 
 Windows SmartScreen の警告
 --------------------------
-HexEditor はコード署名をしていないため、初めて HexEditor.exe を実行するときに
+TekuTeku Hex Editor はコード署名をしていないため、初めて HexEditor.exe を実行するときに
 「Windows によって PC が保護されました」(SmartScreen) と表示されることが
 あります。続けるには「詳細情報」を押し、「実行」を押します。
 

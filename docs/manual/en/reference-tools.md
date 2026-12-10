@@ -13,7 +13,7 @@ Select **Tools > Base and type converter**. Type a value in any field, and the o
 - **UTF-8**, **UTF-16 LE / BE**, **UTF-32 LE / BE** and **Text in the code page** show the bytes as text. Bytes that are not valid in the encoding show a replacement character and a warning. Choose the code page in **Code page**. Shift_JIS and the EBCDIC pages are available.
 - **Base64** shows the bytes in Base64.
 
-When you type text in a text field, HexEditor converts it with that encoding and shows the bytes. If a character cannot be converted, the field gets a red border and nothing changes.
+When you type text in a text field, TekuTeku Hex Editor converts it with that encoding and shows the bytes. If a character cannot be converted, the field gets a red border and nothing changes.
 
 **Byte order** switches how the number fields read the bytes. The bytes do not change.
 
@@ -24,7 +24,7 @@ The buttons **Read from cursor**, **Write at cursor** and **Send to search bar**
 Select **Tools > Floating-point visualizer**, or right-click a float or double row in the data inspector and select **Open in floating-point visualizer**.
 
 1. Choose the **Format**: half, bfloat16, float, double or x87 extended.
-2. Enter a **Decimal value** such as `0.1`, `inf` or `nan`, or **Bytes (hex)**. HexEditor rounds a decimal value to the nearest value the format can hold and shows the rounding error.
+2. Enter a **Decimal value** such as `0.1`, `inf` or `nan`, or **Bytes (hex)**. TekuTeku Hex Editor rounds a decimal value to the nearest value the format can hold and shows the rounding error.
 3. The bit layout shows the **Sign**, **Exponent** and **Mantissa** parts with labels above them, so you can tell them apart without colors. Click a bit to flip it.
 
 Below the bits you see the exponent as bits, as a stored number and as a real exponent. You also see the class (normal, subnormal, zero, infinity, NaN with its payload), the shortest decimal form that gives the same bits, the exact decimal value, the value in hexadecimal floating-point form such as `0x1.921fb6p+1`, the next larger and smaller values, and the ULP. When you change the format, the same value is shown in the new format with the rounding error.

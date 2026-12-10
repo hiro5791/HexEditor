@@ -25,13 +25,13 @@ The work runs in the background and appears in the processing center with progre
 
 ## Verify a checksum file {#verify}
 
-1. Select **Tools > File tools > Verify checksum file...**, or run **File tools: Verify checksum file**, and choose the checksum file. If you choose an ordinary file that has a checksum file next to it, such as `file.bin.sha256`, HexEditor offers to verify it with that file.
+1. Select **Tools > File tools > Verify checksum file...**, or run **File tools: Verify checksum file**, and choose the checksum file. If you choose an ordinary file that has a checksum file next to it, such as `file.bin.sha256`, TekuTeku Hex Editor offers to verify it with that file.
 2. The results appear in a list as each file is checked. Each row shows the **State**, **Path**, **Expected** value, **Computed** value and **Size**. Above the list is a summary such as "Match 120, Mismatch 1, Missing 2".
 
 The state is shown with an icon and a word as well as a color: **Match**, **Mismatch**, **Missing** and **Read error**. The comparison ignores letter case in the hash value. To open a file from the list, press <kbd>Enter</kbd> on the row, or right-click it and select **Open**.
 
-HexEditor detects the format and algorithm from the file extension, the file name, the length of the hash values and the shape of the lines. GNU files from `sha256sum`, including lines with `*`, BSD files, `.md5`, `.sha1`, `.sha256`, `.sha512` and `.sfv` files all work. If the algorithm cannot be detected, you choose it. Lines in the wrong format are skipped, and a message gives their line numbers.
+TekuTeku Hex Editor detects the format and algorithm from the file extension, the file name, the length of the hash values and the shape of the lines. GNU files from `sha256sum`, including lines with `*`, BSD files, `.md5`, `.sha1`, `.sha256`, `.sha512` and `.sfv` files all work. If the algorithm cannot be detected, you choose it. Lines in the wrong format are skipped, and a message gives their line numbers.
 
-When you open a checksum file in HexEditor, a bar says "This is a checksum file." with a **Verify** button.
+When you open a checksum file in TekuTeku Hex Editor, a bar says "This is a checksum file." with a **Verify** button.
 
 You can sort the list by clicking a column heading, filter it by state, and export it as CSV or JSON.

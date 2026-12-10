@@ -51,7 +51,7 @@ When you stop, the **Save the macro** dialog appears.
 3. If you want, enter a **Shortcut** (for example <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F9</kbd>). It is optional.
 4. Select **Save**.
 
-Even if you select **Don't save**, the recording stays available as the "Last macro" until you quit HexEditor.
+Even if you select **Don't save**, the recording stays available as the "Last macro" until you quit TekuTeku Hex Editor.
 
 If you stop without doing anything, "Nothing was recorded." appears and the save dialog does not.
 

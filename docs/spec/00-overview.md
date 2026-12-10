@@ -1,6 +1,8 @@
 # 機能仕様書: 概要と共通仕様
 
-この仕様書は HexEditor の全機能の振る舞いを定める。実装・テスト・レビューはこの仕様書を基準に行う。
+この仕様書は TekuTeku Hex Editor の全機能の振る舞いを定める。実装・テスト・レビューはこの仕様書を基準に行う。
+
+**製品名**: 利用者に見える名前 (タイトルバー、バージョン情報、メニュー、右クリックメニュー、スタートメニューのショートカット、「アプリ」設定、ストア、マニュアル) は「TekuTeku Hex Editor」(Microsoft Store の名前と同じ。10 の PKG-02)。プレビュー版のタイトルは「TekuTeku Hex Editor Preview」。固有名詞なので、どの言語でもラテン文字のまま書く。リポジトリ、プロジェクト・名前空間、実行ファイル (`HexEditor.exe`、`hexed.exe`)、ダウンロードするファイル、データフォルダ (`%LocalAppData%\HexEditorData` など)、インストール先 (`%LocalAppData%\HexEditor`)、レジストリのキー、ProgID (`HexEditor.Binary` など)、パイプ・ミューテックスの名前などの識別子は `HexEditor` のまま変えない。仕様書・テスト仕様書の本文で「HexEditor」と書いているところは、この製品を指す。
 
 - 機能の優先順位 (いつ作るか) は [../roadmap.md](../roadmap.md) で管理する。この仕様書は「何を作るか」を定める。
 - 調査の根拠は [../research/feature-survey.md](../research/feature-survey.md)。

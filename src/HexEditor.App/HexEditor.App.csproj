@@ -6,6 +6,8 @@
     <RootNamespace>HexEditor.App</RootNamespace>
     <!-- 実行ファイルは HexEditor.exe (PKG-05 の仕様 1、PKG-07)。名前空間は HexEditor.App のまま。 -->
     <AssemblyName>HexEditor</AssemblyName>
+    <!-- ファイルの説明 (タスク マネージャーや「プログラムから開く」に出る名前) は製品名 (00-overview の冒頭の「製品名」)。 -->
+    <AssemblyTitle>TekuTeku Hex Editor</AssemblyTitle>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <Platforms>x64;ARM64</Platforms>
     <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-$([System.Runtime.InteropServices.RuntimeInformation]::ProcessArchitecture.ToString().ToLowerInvariant())</RuntimeIdentifier>

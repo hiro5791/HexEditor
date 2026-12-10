@@ -13,7 +13,7 @@
           hexed &lt;file&gt; [seçenekler]          (şununla aynı: hexed open &lt;file&gt;)
 
 Komutlar:
-  open      Dosyaları, diskleri veya işlemleri HexEditor penceresinde açar
+  open      Dosyaları, diskleri veya işlemleri TekuTeku Hex Editor penceresinde açar
   hash      Karma ve sağlama toplamlarını hesaplar ve doğrular
   dump      Hex dökümü yazdırır
   compare   İki dosyayı karşılaştırır
@@ -44,7 +44,7 @@ uzunluğudur (örneğin end-16:16). PowerShell'de $ içeren değerleri tek tırn
 (örneğin '$1F00').</value></data>
   <data name="Cli_Help_open" xml:space="preserve"><value>Kullanım: hexed open [paths...] [seçenekler]
 
-Dosyaları HexEditor penceresinde açar. HexEditor zaten çalışıyorsa dosyalar orada sekme olarak açılır.
+Dosyaları TekuTeku Hex Editor penceresinde açar. TekuTeku Hex Editor zaten çalışıyorsa dosyalar orada sekme olarak açılır.
 Göreli yollar geçerli klasörden çözümlenir.
 
 Seçenekler:
@@ -173,7 +173,7 @@ Seçenekler:
 Çıkış kodları: 1 doğrulama başarısız, 8 yama bozuk.</value></data>
   <data name="Cli_Help_convert" xml:space="preserve"><value>Kullanım: hexed convert &lt;input&gt; &lt;output&gt; [seçenekler]
 
-Bir dosyayı HexEditor'ın içe/dışa aktarma biçimleri arasında dönüştürür.
+Bir dosyayı TekuTeku Hex Editor'ın içe/dışa aktarma biçimleri arasında dönüştürür.
 
 Seçenekler:
       --from &lt;format&gt;       Giriş biçimi (varsayılan: içerikten ve uzantıdan algılanır)
@@ -314,7 +314,7 @@ PowerShell'de $ içeren değerleri tek tırnak içine alın (örneğin '$1F00').
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Bilinmeyen sahte yerel ayar: {0}. qps-ploc veya qps-plocm kullanın.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>HexEditor.exe, hexed.exe'nin yanında bulunamadı.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>{0} başlatılamıyor: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor, belgeler kapanmadan önce {0} koduyla çıktı.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor, belgeler kapanmadan önce {0} koduyla çıktı.</value></data>
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Tüm kayıtlar kaldırıldı.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Kaldırıldı: {0}</value></data>
   <data name="Cli_Unregister_Failed" xml:space="preserve"><value>Kaldırılamadı: {0} ({1})</value></data>

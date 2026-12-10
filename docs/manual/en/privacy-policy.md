@@ -1,16 +1,16 @@
 # Privacy policy
 
-This page explains what information HexEditor (TekuTeku Hex Editor in the Microsoft Store) collects and sends. This policy applies to the Microsoft Store, installer and portable editions.
+This page explains what information TekuTeku Hex Editor (TekuTeku Hex Editor in the Microsoft Store) collects and sends. This policy applies to the Microsoft Store, installer and portable editions.
 
 ## Information we collect {#information-we-collect}
 
-HexEditor does not collect any personal information. It does not send usage data, crash information, settings or information about the files you open to the developer or to anyone else. There is no setting for sending them either.
+TekuTeku Hex Editor does not collect any personal information. It does not send usage data, crash information, settings or information about the files you open to the developer or to anyone else. There is no setting for sending them either.
 
-Logs and crash information are saved only on your computer. Logs never contain the contents of your files. See [Where HexEditor keeps its data](troubleshooting.md#data-folder).
+Logs and crash information are saved only on your computer. Logs never contain the contents of your files. See [Where TekuTeku Hex Editor keeps its data](troubleshooting.md#data-folder).
 
-## When HexEditor uses the internet {#internet}
+## When TekuTeku Hex Editor uses the internet {#internet}
 
-HexEditor connects to the internet only in these cases. None of them send the names, paths or contents of your files.
+TekuTeku Hex Editor connects to the internet only in these cases. None of them send the names, paths or contents of your files.
 
 | Feature | Destination |
 | --- | --- |
@@ -25,9 +25,9 @@ Remote data sources and script network access connect only to destinations you s
 
 ## Reports and donations {#reports-donations}
 
-When you report a problem, HexEditor opens the GitHub issue page in your browser with the version and edition filled in. Nothing is sent until you submit it yourself.
+When you report a problem, TekuTeku Hex Editor opens the GitHub issue page in your browser with the version and edition filled in. Nothing is sent until you submit it yourself.
 
-Donation pages (GitHub Sponsors and Ko-fi) open in your browser. HexEditor does not handle any payment details. Those services have their own privacy policies.
+Donation pages (GitHub Sponsors and Ko-fi) open in your browser. TekuTeku Hex Editor does not handle any payment details. Those services have their own privacy policies.
 
 ## Contact {#contact}
 

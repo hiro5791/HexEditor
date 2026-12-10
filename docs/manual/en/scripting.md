@@ -1,6 +1,6 @@
 # Scripts
 
-This page shows how to automate HexEditor with JavaScript and C# scripts. With a script you can repeat the same edit, process many files, or run your own analysis with one click.
+This page shows how to automate TekuTeku Hex Editor with JavaScript and C# scripts. With a script you can repeat the same edit, process many files, or run your own analysis with one click.
 
 If you only want to record your actions and play them back, [Macros](macros.md) are enough and you do not need to write a script.
 
@@ -48,7 +48,7 @@ If a script declares parameters, an input dialog appears before it runs. The val
 
 Select **Stop** in the process center or in the bar at the top of the document. **Tools > Scripts > Stop all scripts** stops every running script. If a JavaScript script has not ended 3 seconds after you stop it, it is cut off.
 
-A C# script cannot be cut off. If it is in a loop that does not check for the stop request, it may not stop. In that case, restart HexEditor. Unsaved edits are written to the recovery data first.
+A C# script cannot be cut off. If it is in a loop that does not check for the stop request, it may not stop. In that case, restart TekuTeku Hex Editor. Unsaved edits are written to the recovery data first.
 
 ### Limits {#limits}
 
@@ -217,7 +217,7 @@ A JavaScript script can read and write the open documents without any permission
 
 If a script calls a feature that needs a permission it did not declare with `@permission`, a prompt with **Allow** and **Don't allow** appears at that moment.
 
-When HexEditor runs as administrator, you are asked every time a script runs, even if you chose "Always allow". Administrator rights affect the whole PC.
+When TekuTeku Hex Editor runs as administrator, you are asked every time a script runs, even if you chose "Always allow". Administrator rights affect the whole PC.
 
 If your organization has turned scripts off in the settings file, the script menus are disabled.
 
@@ -250,7 +250,7 @@ Tips:
 
 ## Scripts that run on events {#event-scripts}
 
-You can run scripts automatically when HexEditor starts, when a file is opened, before or after a save, and so on.
+You can run scripts automatically when TekuTeku Hex Editor starts, when a file is opened, before or after a save, and so on.
 
 Register them under **Automatic run (hooks)** in **Settings > Automation**. You can also right-click a script in the script list and select **Run automatically**. Only scripts you add here run. A script cannot register itself.
 
@@ -271,7 +271,7 @@ Register them under **Automatic run (hooks)** in **Settings > Automation**. You 
 
 ## Adding the C# script component {#csharp-component}
 
-C# scripts use a compiler called Roslyn. Roslyn is large, so it is not part of HexEditor. You add it as an extra component the first time you use C# scripts.
+C# scripts use a compiler called Roslyn. Roslyn is large, so it is not part of TekuTeku Hex Editor. You add it as an extra component the first time you use C# scripts.
 
 1. Select **Tools > Scripts > Add C# script component**. When you run a `.csx` script for the first time, a dialog also offers to add it.
 2. A confirmation shows the size (about 20 MB), where it is saved and where it is downloaded from. Check it and add the component.
@@ -282,7 +282,7 @@ The component version is paired with the app version. When you update the app, t
 On a PC that is offline or cannot download, you can add it by hand:
 
 1. On another PC, download the component zip from the releases page.
-2. Extract the contents of the zip into `components\csharp\<version>\` in the HexEditor data folder.
+2. Extract the contents of the zip into `components\csharp\<version>\` in the TekuTeku Hex Editor data folder.
 
 If you have turned off network use (**Settings > Privacy**), nothing is downloaded. Use the manual way.
 
@@ -290,7 +290,7 @@ If you have turned off network use (**Settings > Privacy**), nothing is download
 
 To check and manage the component you added, use **C# script component** under **Settings > Automation**.
 
-- When it is installed, "Installed version" is shown. If the installed version is different from this version of HexEditor, you are told so. Add the component for this version.
+- When it is installed, "Installed version" is shown. If the installed version is different from this version of TekuTeku Hex Editor, you are told so. Add the component for this version.
 - When it is not installed, it says "Not installed. C# scripts need this component."
 - **Add...** adds the component. It does the same as **Tools > Scripts > Add C# script component**.
 - **Remove** removes the component. C# scripts cannot run until you add it again.
@@ -327,10 +327,10 @@ Breakpoints are remembered for each script.
 
 C# scripts cannot be stepped through in the app. In the script editor, <kbd>F9</kbd>, <kbd>F10</kbd>, <kbd>F11</kbd> and <kbd>Shift</kbd>+<kbd>F11</kbd> do nothing for a C# script. <kbd>F5</kbd> runs the script and <kbd>Shift</kbd>+<kbd>F5</kbd> stops it.
 
-To debug a C# script, attach an external debugger to HexEditor:
+To debug a C# script, attach an external debugger to TekuTeku Hex Editor:
 
 1. Open the script in the script editor.
-2. On the toolbar, select **Debug**. HexEditor compiles the script with debug information and shows the process ID.
+2. On the toolbar, select **Debug**. TekuTeku Hex Editor compiles the script with debug information and shows the process ID.
 3. In Visual Studio or Visual Studio Code (with the C# extension), attach to the process with that ID.
 4. Set breakpoints in the `.csx` file. To stop at a fixed place, call `System.Diagnostics.Debugger.Break()` in the script.
 5. When the debugger is attached, the script starts. To start without a debugger, select **Run without attaching**.

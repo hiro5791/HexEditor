@@ -14,7 +14,7 @@
            hexed &lt;file&gt; [options]          (ugyanaz, mint: hexed open &lt;file&gt;)
 
 Parancsok:
-  open      Fájlok, lemezek vagy folyamatok megnyitása a HexEditor ablakában
+  open      Fájlok, lemezek vagy folyamatok megnyitása a TekuTeku Hex Editor ablakában
   hash      Kivonatok és ellenőrző összegek számítása és ellenőrzése
   dump      Hex kiírás
   compare   Két fájl összehasonlítása
@@ -46,7 +46,7 @@ tartalmazó értékeket tegye szimpla idézőjelek közé (például '$1F00').</
 
   <data name="Cli_Help_open" xml:space="preserve"><value>Használat: hexed open [paths...] [options]
 
-Megnyitja a fájlokat a HexEditor ablakában. Ha a HexEditor már fut, a fájlok lapokként nyílnak meg
+Megnyitja a fájlokat a TekuTeku Hex Editor ablakában. Ha a TekuTeku Hex Editor már fut, a fájlok lapokként nyílnak meg
 benne. A relatív útvonalak az aktuális mappához viszonyítva értendők.
 
 Kapcsolók:
@@ -184,7 +184,7 @@ Kilépési kódok: 1 az ellenőrzés sikertelen, 8 a javítás sérült.</value>
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>Használat: hexed convert &lt;input&gt; &lt;output&gt; [options]
 
-Átalakít egy fájlt a HexEditor importálási és exportálási formátumai között.
+Átalakít egy fájlt a TekuTeku Hex Editor importálási és exportálási formátumai között.
 
 Kapcsolók:
       --from &lt;format&gt;       Bemeneti formátum (alapértelmezett: a tartalomból és a kiterjesztésből ismeri fel)
@@ -337,7 +337,7 @@ PowerShellben a $ jelet tartalmazó értékeket tegye szimpla idézőjelek köz�
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Ismeretlen pszeudo-területi beállítás: {0}. Használja a qps-ploc vagy qps-plocm értéket.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>A HexEditor.exe nem található a hexed.exe mellett.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>A(z) {0} nem indítható: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>A HexEditor a dokumentumok bezárása előtt kilépett a(z) {0} kóddal.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>A TekuTeku Hex Editor a dokumentumok bezárása előtt kilépett a(z) {0} kóddal.</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Minden regisztráció eltávolítva.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Eltávolítva: {0}</value></data>

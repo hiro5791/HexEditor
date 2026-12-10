@@ -20,7 +20,7 @@ Keep these points in mind.
 
 - Adding a bookmark does not mark the document as modified. The file contents do not change.
 - Bookmarks follow your edits. If you insert bytes before a bookmark, it moves back. If you insert bytes inside its range, it gets longer. If the whole range is deleted, its length becomes 0 and the panel shows "Range deleted". The bookmark itself stays. Undo brings the position back.
-- Bookmarks are stored outside the file. They are still there when you close and reopen the file. If the file changed outside HexEditor, you are told that positions may not match, and you can choose **Restore bookmarks** or **Discard**.
+- Bookmarks are stored outside the file. They are still there when you close and reopen the file. If the file changed outside TekuTeku Hex Editor, you are told that positions may not match, and you can choose **Restore bookmarks** or **Discard**.
 - One document can have up to 1,000,000 bookmarks.
 
 ### Editing a bookmark {#edit-bookmarks}
@@ -122,7 +122,7 @@ These formats are available.
 
 | Format | Contents |
 | --- | --- |
-| HexEditor bookmarks (`.hexbm.json`) | Everything (groups, numbers, types, position expressions, comments) |
+| TekuTeku Hex Editor bookmarks (`.hexbm.json`) | Everything (groups, numbers, types, position expressions, comments) |
 | CSV | Start offset, length, name, color, group, comment, number (1 to 9, empty if none). You can edit it in Excel |
 | wxHexEditor tags (XML) | Range, tag text, colors. Information that does not fit is dropped |
 

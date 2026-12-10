@@ -11,7 +11,7 @@ Find files in raw data by their headers, even when no file system lists them, an
 5. Leave **Write the carved files to a folder** ticked and choose the output folder. In a case, the default is `exports/carved`. Untick it to only make the list.
 6. Select **Start**.
 
-The output folder cannot be on a disk that is under investigation (a disk in the evidence list, or the disk you are carving). HexEditor also checks the free space and the file size limit of the output file system, and refuses to start if they are not enough.
+The output folder cannot be on a disk that is under investigation (a disk in the evidence list, or the disk you are carving). TekuTeku Hex Editor also checks the free space and the file size limit of the output file system, and refuses to start if they are not enough.
 
 Carving is a long task shown in the processing center with progress, speed, time left and the count of each file type. You can keep working. Files are written while the scan goes on. If you cancel, the results found so far and the manifest are kept.
 
@@ -19,7 +19,7 @@ Files are named `type/offset.ext`, with the start offset as 16 hexadecimal digit
 
 If the output disk becomes full, the scan pauses and you can free space, choose another folder, or stop.
 
-HexEditor does not rebuild fragmented files. Only files stored in one piece are found.
+TekuTeku Hex Editor does not rebuild fragmented files. Only files stored in one piece are found.
 
 ## The results {#results}
 

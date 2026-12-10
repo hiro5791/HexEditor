@@ -41,7 +41,7 @@ The table shows the result in hexadecimal, decimal, octal, binary (in groups of 
 
 ## History {#history}
 
-The calculator keeps the last 1,000 expressions with their results, and keeps them after you restart HexEditor. Select an entry to put its expression back in the box.
+The calculator keeps the last 1,000 expressions with their results, and keeps them after you restart TekuTeku Hex Editor. Select an entry to put its expression back in the box.
 
 ## Programmer mode {#programmer}
 

@@ -134,12 +134,12 @@ Invoke-TestCase 'TC-PKG-07-01' 'install as a normal user' {
 }
 
 Invoke-TestCase 'TC-PKG-07-02' 'Start menu shortcut only' {
-    $start = Get-ChildItem (Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs') -Recurse -Filter 'HexEditor*.lnk'
+    $start = Get-ChildItem (Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs') -Recurse -Filter 'TekuTeku Hex Editor*.lnk'
     Assert-True ($start.Count -ge 1) 'no Start menu shortcut'
     $shell = New-Object -ComObject WScript.Shell
     Assert-True ($shell.CreateShortcut($start[0].FullName).TargetPath -ieq $exe) 'the shortcut does not point to current\HexEditor.exe'
     foreach ($desktop in [Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('CommonDesktopDirectory')) {
-        Assert-True (-not (Get-ChildItem $desktop -Filter 'HexEditor*.lnk' -ErrorAction SilentlyContinue)) "desktop shortcut in $desktop"
+        Assert-True (-not (Get-ChildItem $desktop -Filter 'TekuTeku Hex Editor*.lnk' -ErrorAction SilentlyContinue)) "desktop shortcut in $desktop"
     }
 }
 
@@ -209,14 +209,14 @@ Invoke-TestCase 'TC-PKG-11-02' 'Velopack hook arguments' {
 Invoke-TestCase 'TC-UI-54-01' 'context menu "Open with HexEditor" without UAC' {
     Assert-True (Test-Path -LiteralPath $contextMenuKey) "$contextMenuKey does not exist"
     $menu = Get-ItemProperty -LiteralPath $contextMenuKey
-    Assert-True ($menu.'(default)' -like '*HexEditor*') "menu name '$($menu.'(default)')'"
+    Assert-True ($menu.'(default)' -like '*Hex Editor*') "menu name '$($menu.'(default)')'"
     Assert-True ($menu.Icon -like "*$exe*") "icon '$($menu.Icon)'"
     $command = (Get-ItemProperty -LiteralPath "$contextMenuKey\command").'(default)'
     Assert-True ($command -eq ('"' + $exe + '" "%1"')) "command '$command'"
     $file = Join-Path $env:RUNNER_TEMP 'menu-test.bin'
     [System.IO.File]::WriteAllBytes($file, [byte[]](0..255))
     $verbs = Get-ContextMenuVerbs $file
-    Assert-True (@($verbs | Where-Object { ($_.Name -replace '&', '') -like '*HexEditor*' }).Count -ge 1) ("verbs: " + (($verbs | ForEach-Object { $_.Name }) -join ', '))
+    Assert-True (@($verbs | Where-Object { ($_.Name -replace '&', '') -like '*Hex Editor*' }).Count -ge 1) ("verbs: " + (($verbs | ForEach-Object { $_.Name }) -join ', '))
     Add-TestNote 'TC-UI-54-01: the UAC part (no elevated process during the installation) needs a standard user account on the runner.'
 }
 
@@ -226,7 +226,7 @@ Invoke-TestCase 'TC-UI-54-04' 'three files from the context menu: one process' {
     New-Item -ItemType Directory -Force $folder | Out-Null
     $files = foreach ($n in 1..3) { $f = Join-Path $folder ('file{0:D2}.bin' -f $n); [System.IO.File]::WriteAllBytes($f, [byte[]](@($n) * 4096)); $f }
     foreach ($f in $files) {
-        $verb = Get-ContextMenuVerbs $f | Where-Object { ($_.Name -replace '&', '') -like '*HexEditor*' } | Select-Object -First 1
+        $verb = Get-ContextMenuVerbs $f | Where-Object { ($_.Name -replace '&', '') -like '*Hex Editor*' } | Select-Object -First 1
         Assert-True ($null -ne $verb) "no HexEditor verb for $f"
         $verb.DoIt()
     }
@@ -277,9 +277,9 @@ Invoke-TestCase 'TC-UI-55-02' 'signed installer: sparse package and the new cont
     Stop-HexEditor
     $window = Open-ExplorerSelection $file
     try {
-        $items = @(Get-NewContextMenuItems 'Open with HexEditor')
+        $items = @(Get-NewContextMenuItems 'Open with TekuTeku Hex Editor')
         if ($items.Count -eq 0) { Skip-IfNoContextMenu 'TC-UI-55-02' }
-        Assert-True ($items.Count -eq 1) "$($items.Count) items named 'Open with HexEditor'"
+        Assert-True ($items.Count -eq 1) "$($items.Count) items named 'Open with TekuTeku Hex Editor'"
         Assert-True ($items[0].ParentType -like '*Menu') "the item is under $($items[0].ParentType), not the top level of the menu"
         Invoke-UiaElement $items[0].Element
         $started = Wait-HexEditorFor 'seq.bin'
@@ -318,7 +318,7 @@ Invoke-TestCase 'TC-UI-56-02' 'the default app of .iso is kept' {
 
 Invoke-TestCase 'TC-PKG-07-03' 'Apps entry and uninstall' {
     $entry = Get-ItemProperty $uninstallKey
-    Assert-True ($entry.DisplayName -like 'HexEditor*') "DisplayName $($entry.DisplayName)"
+    Assert-True ($entry.DisplayName -like 'TekuTeku Hex Editor*') "DisplayName $($entry.DisplayName)"
     Assert-True ($entry.Publisher -eq 'Hiroyura') "Publisher $($entry.Publisher)"
     Assert-True ([bool]$entry.DisplayVersion) 'no DisplayVersion'
     Assert-True ([bool]$entry.DisplayIcon) 'no DisplayIcon'

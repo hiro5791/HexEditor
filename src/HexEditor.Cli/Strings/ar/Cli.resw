@@ -13,7 +13,7 @@
            hexed &lt;file&gt; [الخيارات]          (مثل: hexed open &lt;file&gt;)
 
 الأوامر:
-  open      يفتح ملفات أو أقراصًا أو عمليات في نافذة HexEditor
+  open      يفتح ملفات أو أقراصًا أو عمليات في نافذة TekuTeku Hex Editor
   hash      يحسب قيم التجزئة ومجاميع التحقق ويتحقق منها
   dump      يطبع تفريغ hex
   compare   يقارن بين ملفين
@@ -44,7 +44,7 @@
 مفردتين (مثل '$1F00').</value></data>
   <data name="Cli_Help_open" xml:space="preserve"><value>الاستخدام: hexed open [paths...] [الخيارات]
 
-يفتح ملفات في نافذة HexEditor. إذا كان HexEditor يعمل بالفعل تُفتح الملفات كعلامات تبويب
+يفتح ملفات في نافذة TekuTeku Hex Editor. إذا كان TekuTeku Hex Editor يعمل بالفعل تُفتح الملفات كعلامات تبويب
 فيه. تُحلّ المسارات النسبية من المجلد الحالي.
 
 الخيارات:
@@ -173,7 +173,7 @@
 رموز الخروج: 1 فشل التحقق، 8 التصحيح تالف.</value></data>
   <data name="Cli_Help_convert" xml:space="preserve"><value>الاستخدام: hexed convert &lt;input&gt; &lt;output&gt; [الخيارات]
 
-يحوّل ملفًا بين تنسيقات الاستيراد/التصدير في HexEditor.
+يحوّل ملفًا بين تنسيقات الاستيراد/التصدير في TekuTeku Hex Editor.
 
 الخيارات:
       --from &lt;format&gt;       تنسيق الإدخال (الافتراضي: يُكتشف من المحتوى والامتداد)
@@ -314,7 +314,7 @@
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>لغة محلية زائفة غير معروفة: {0}. استخدم qps-ploc أو qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>لم يتم العثور على HexEditor.exe بجوار hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>يتعذر بدء {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>خرج HexEditor برمز {0} قبل إغلاق المستندات.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>خرج TekuTeku Hex Editor برمز {0} قبل إغلاق المستندات.</value></data>
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>أُزيلت جميع التسجيلات.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>أُزيل: {0}</value></data>
   <data name="Cli_Unregister_Failed" xml:space="preserve"><value>تعذرت الإزالة: {0} ({1})</value></data>

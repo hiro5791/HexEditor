@@ -97,9 +97,9 @@ Copied bytes go to the clipboard both as binary and as text. If you copy in the 
 - **Paste Overwrite** overwrites whatever the mode.
 - In data that cannot change length (such as disks), paste always overwrites. Anything past the end is not written.
 - After pasting, the pasted range is selected (the **Select the pasted data** setting).
-- Copying and pasting inside HexEditor does not duplicate the data. It only refers to the original position, so even 100 GB is instant.
-- The most data HexEditor puts on the system clipboard is 64 MiB (change it with **Maximum clipboard size (MiB)**). If you copy more than that, you can paste only inside HexEditor. Other apps receive just text that states the size.
-- If the clipboard has only text, it is pasted as characters in the text column, and as a hex string in the hex column. If HexEditor cannot tell, the [Pasting hex strings and other formats](#paste-formats) dialog opens.
+- Copying and pasting inside TekuTeku Hex Editor does not duplicate the data. It only refers to the original position, so even 100 GB is instant.
+- The most data TekuTeku Hex Editor puts on the system clipboard is 64 MiB (change it with **Maximum clipboard size (MiB)**). If you copy more than that, you can paste only inside TekuTeku Hex Editor. Other apps receive just text that states the size.
+- If the clipboard has only text, it is pasted as characters in the text column, and as a hex string in the hex column. If TekuTeku Hex Editor cannot tell, the [Pasting hex strings and other formats](#paste-formats) dialog opens.
 
 ## Copy as hex, arrays and Base64 {#copy-as}
 
@@ -149,7 +149,7 @@ Dropping text on the window opens this dialog too.
 Besides the system clipboard, there are nine numbered clipboards. They are useful for keeping content you use repeatedly.
 
 - **Edit > User Clipboards > Copy To** puts the selection into one of 1 to 9. **Paste From** pastes from it. The system clipboard does not change.
-- The last 20 things you copied or cut inside HexEditor are kept as **clipboard history**. Bring one back with **Edit > User Clipboards > Paste from Clipboard History**.
+- The last 20 things you copied or cut inside TekuTeku Hex Editor are kept as **clipboard history**. Bring one back with **Edit > User Clipboards > Paste from Clipboard History**.
 - The panel at **View > Panels > Clipboard** shows the list. Each item shows its size, the first 16 bytes and where it came from. It has **Paste**, **Overwrite paste**, **Clear** and **Name** buttons.
 
 By default, user clipboards are cleared when you quit. To keep them, turn on **Keep user clipboards after exit** in the settings. You can change how many history items are kept with **Clipboard history items**.

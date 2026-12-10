@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>複製(C)</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>貼上(P)</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>覆寫貼上(O)</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor：{0} 個位元組。只能在 HexEditor 內貼上。]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor：{0} 個位元組。只能在 TekuTeku Hex Editor 內貼上。]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>超出此固定長度文件結尾的 {0} 個位元組並未貼上。</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>選取範圍的文字形式超過剪貼簿的上限，因此只複製了二進位資料。</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>復原未儲存的變更</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>HexEditor 上次未正常關閉。您可以復原下列未儲存的變更。</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>TekuTeku Hex Editor 上次未正常關閉。您可以復原下列未儲存的變更。</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>復原</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>捨棄</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>稍後</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>尚未儲存成檔案</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>原始檔案之後已經變更，因此復原的內容可能不正確。已以唯讀方式開啟。</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>無法復原：{0} 復原資料已保留。</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>無法儲存復原資料（{0}）。如果 HexEditor 意外關閉，未儲存的變更將會遺失。</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>無法儲存復原資料（{0}）。如果 TekuTeku Hex Editor 意外關閉，未儲存的變更將會遺失。</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>儲存作業已中斷。您可以將檔案還原成儲存前的狀態。</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>還原</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>HexEditor 上次意外關閉。</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>TekuTeku Hex Editor 上次意外關閉。</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>開啟當機資訊</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>回報問題</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>HexEditor 意外關閉。請將當機資訊檔案的內容貼到下方。其中不包含您檔案的內容。</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>TekuTeku Hex Editor 意外關閉。請將當機資訊檔案的內容貼到下方。其中不包含您檔案的內容。</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>無法開啟瀏覽器，因此已將連結複製到剪貼簿。</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>還有 {0} 則</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>通知</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>通知記錄</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>（系統管理員）</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>（安全模式）</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>無法讀取設定檔，因此 HexEditor 已使用預設設定啟動。損毀的檔案已保留。</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>無法讀取設定檔，因此 TekuTeku Hex Editor 已使用預設設定啟動。損毀的檔案已保留。</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>開啟資料夾</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>設定檔是由較新版本的 HexEditor 寫入，因此不會儲存設定的變更。</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>設定檔是由較新版本的 TekuTeku Hex Editor 寫入，因此不會儲存設定的變更。</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>編輯過的設定檔有錯誤（{0}）。仍繼續使用先前的設定。</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>檢視(V)</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>佈景主題(T)</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>說明(H)</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>文件(D)</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>回報問題(R)...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>關於 HexEditor(A)</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>關於 TekuTeku Hex Editor(A)</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>F</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>N</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>O</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>以系統管理員身分執行</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>開啟資料資料夾</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>HexEditor 不會傳送遙測資料。它絕不會將使用情況資料、當機報告、設定或檔案資訊傳送到任何地方。此版本中沒有使用網路的功能（說明連結會在瀏覽器中開啟）。</value></data>
-  <data name="About_License" xml:space="preserve"><value>HexEditor 是採用 MIT 授權的開放原始碼軟體。</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>TekuTeku Hex Editor 不會傳送遙測資料。它絕不會將使用情況資料、當機報告、設定或檔案資訊傳送到任何地方。此版本中沒有使用網路的功能（說明連結會在瀏覽器中開啟）。</value></data>
+  <data name="About_License" xml:space="preserve"><value>TekuTeku Hex Editor 是採用 MIT 授權的開放原始碼軟體。</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>複製資訊</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>第三方授權</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>找不到授權檔案。</value></data>
@@ -315,8 +315,8 @@
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>無法寫入資料資料夾，因此不會儲存設定。</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>匯出設定</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>已刪除 {0} 個超過 30 天的復原項目。</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>HexEditor 無法啟動。
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>TekuTeku Hex Editor 無法啟動。
 
 {0}
 
@@ -351,7 +351,7 @@
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>不受保護直接寫入</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>此文件為唯讀，因此無法覆寫儲存。請使用「另存新檔」。</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>儲存失敗，因此已將檔案還原成儲存前的狀態。</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>儲存失敗，檔案只有一部分被重新寫入。您可以在下次啟動 HexEditor 時將其還原。</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>儲存失敗，檔案只有一部分被重新寫入。您可以在下次啟動 TekuTeku Hex Editor 時將其還原。</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0}（{1} 個位元組）</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>{0} 個位元組</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>該文字不是十六進位位元組序列，因此已以文字貼上。</value></data>
@@ -359,11 +359,11 @@
   <data name="PasteTruncate_Title" xml:space="preserve"><value>要貼上到結尾為止嗎？</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>此文件的長度無法變更。貼上的資料中有 {0} 個位元組超出結尾，將不會貼上。</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>貼上到結尾為止</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>其他應用程式仍可寫入此檔案。如果在 HexEditor 之外變更了此檔案，未儲存的變更可能無法正確儲存。</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>其他應用程式仍可寫入此檔案。如果在 TekuTeku Hex Editor 之外變更了此檔案，未儲存的變更可能無法正確儲存。</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>編輯數量過多，已超過記憶體上限（{0}）。儲存可減少記憶體使用量。</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>正在保留從 {0} 複製的資料</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>要保留複製的資料嗎？</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>為了在關閉後仍可使用複製的 {0} 資料，HexEditor 會將其寫入暫存空間。</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>為了在關閉後仍可使用複製的 {0} 資料，TekuTeku Hex Editor 會將其寫入暫存空間。</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>寫入並關閉</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>清除剪貼簿並關閉</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>無法保留複製的資料，因此已清除剪貼簿。</value></data>
@@ -502,13 +502,13 @@
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>開始使用</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>關閉</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>顯示語言</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>新的顯示語言會在下次啟動 HexEditor 時套用。</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>新的顯示語言會在下次啟動 TekuTeku Hex Editor 時套用。</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>佈景主題</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>使用系統設定</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>淺色</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>深色</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>鍵盤快速鍵</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>HexEditor 只會在下列情況使用網際網路：檢查更新、在您要求時下載範本、外掛程式和元件，以及在瀏覽器中開啟說明和回報頁面。您可以在「設定 &gt; 隱私權」中關閉這些功能。</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>TekuTeku Hex Editor 只會在下列情況使用網際網路：檢查更新、在您要求時下載範本、外掛程式和元件，以及在瀏覽器中開啟說明和回報頁面。您可以在「設定 &gt; 隱私權」中關閉這些功能。</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>還原上一個工作階段</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>最近使用的檔案</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>全部顯示...</value></data>
@@ -517,7 +517,7 @@
   <data name="Session_Missing" xml:space="preserve"><value>找不到檔案：{0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>關閉</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>尋找位置...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>自 HexEditor 上次關閉後，此檔案已變更。</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>自 TekuTeku Hex Editor 上次關閉後，此檔案已變更。</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>檔案已被其他應用程式變更，因此已重新載入。</value></data>
   <data name="External_Changed" xml:space="preserve"><value>{0} 已被其他應用程式變更。</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>{0} 已被其他應用程式變更。您未儲存的變更與其他應用程式的變更現在已混在一起。</value></data>
@@ -760,7 +760,7 @@
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>搜尋設定</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>搜尋設定</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>需要重新啟動</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>部分變更會在重新啟動 HexEditor 後生效。</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>部分變更會在重新啟動 TekuTeku Hex Editor 後生效。</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>立即重新啟動</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>更多選項</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>將此類別重設為預設值</value></data>
@@ -802,7 +802,7 @@
   <data name="Settings_ImportTitle" xml:space="preserve"><value>匯入設定</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>匯入</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>檔案太大。</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>此檔案是由較新版本的 HexEditor 建立，因此無法匯入：{0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>此檔案是由較新版本的 TekuTeku Hex Editor 建立，因此無法匯入：{0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>無法匯入此檔案：{0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>已略過無效的值：{0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>已匯入。</value></data>
@@ -932,7 +932,7 @@
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>一般</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>偵錯</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>當機時儲存記憶體傾印</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>HexEditor 當機時，儲存小型記憶體傾印以供疑難排解。</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>TekuTeku Hex Editor 當機時，儲存小型記憶體傾印以供疑難排解。</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>以唯讀方式開啟</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>唯讀 開啟 檢視 保護 view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>開啟磁碟...</value></data>
@@ -979,7 +979,7 @@
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>H</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>雜湊</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>啟動時</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>HexEditor 啟動時是否重新開啟上一個工作階段的索引標籤。</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>TekuTeku Hex Editor 啟動時是否重新開啟上一個工作階段的索引標籤。</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>還原上一個工作階段</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>在開始頁面上提供還原選項</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>不開啟任何檔案</value></data>
@@ -1317,7 +1317,7 @@
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>正在下載版本 {0}</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>離線模式已開啟</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>要開啟此頁面嗎？</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>離線模式已開啟。HexEditor 將在瀏覽器中開啟此位址：</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>離線模式已開啟。TekuTeku Hex Editor 將在瀏覽器中開啟此位址：</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>位址</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>在瀏覽器中開啟</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>複製位址</value></data>
@@ -1331,21 +1331,21 @@
   <data name="Language_Item" xml:space="preserve"><value>{0}（{1}，已審閱 {2}%）</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>顯示語言會在重新啟動後變更。</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>立即重新啟動</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>HexEditor 無法重新啟動。請自行重新啟動。</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>TekuTeku Hex Editor 無法重新啟動。請自行重新啟動。</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>已釘選</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>最近使用</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>新增視窗</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>開啟磁碟</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>新增檔案</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>以 HexEditor 開啟</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>HexEditor 專案</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>HexEditor 工作區</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>以 TekuTeku Hex Editor 開啟</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>TekuTeku Hex Editor 專案</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>TekuTeku Hex Editor 工作區</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>二進位檔案</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>檔案總管的右鍵功能表指向 HexEditor 的舊位置。</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>檔案總管的右鍵功能表指向 TekuTeku Hex Editor 的舊位置。</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>更新</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>取消登錄</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>無法變更檔案總管整合：{0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>匯入 HexEditor {0}的設定</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>匯入 TekuTeku Hex Editor {0}的設定</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>已匯入設定。</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>無法匯入部分設定：{0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>安裝程式版本</value></data>
@@ -1387,17 +1387,17 @@
   <data name="SetSection_Network" xml:space="preserve"><value>使用網路的功能</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>網路 網際網路 連線 離線 隱私權 network internet connection offline privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>登錄</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>已登錄「以 HexEditor 開啟」。</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>未登錄「以 HexEditor 開啟」。</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>已登錄「以 TekuTeku Hex Editor 開啟」。</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>未登錄「以 TekuTeku Hex Editor 開啟」。</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>由 Windows 設定管理。</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>無法在此組建中使用。</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>無法讀取登錄狀態。</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>也登錄了另一個版本的 HexEditor。功能表可能會顯示兩個項目。</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>也登錄了另一個版本的 TekuTeku Hex Editor。功能表可能會顯示兩個項目。</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>從此電腦取消登錄</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>解除安裝 移除 登錄 可攜式 uninstall remove registry portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>移除此份 HexEditor 在此電腦上登錄的項目：右鍵功能表、檔案關聯、跳躍清單、通知登錄和暫存檔。</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>移除此份 TekuTeku Hex Editor 在此電腦上登錄的項目：右鍵功能表、檔案關聯、跳躍清單、通知登錄和暫存檔。</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>從此電腦取消登錄</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>已從此電腦取消登錄 HexEditor。刪除 HexEditor 資料夾即可完成解除安裝。</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>已從此電腦取消登錄 TekuTeku Hex Editor。刪除 HexEditor 資料夾即可完成解除安裝。</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>無法移除部分項目：{0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>檢查和下載更新</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>下載範本和外掛程式</value></data>
@@ -2156,7 +2156,7 @@
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>上次使用中的視窗</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>新視窗</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>不指定檔案啟動時開啟新視窗</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>HexEditor 已在執行時，如果不指定檔案再次啟動，會開啟新視窗，而不只是將現有視窗移到最上層。</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>TekuTeku Hex Editor 已在執行時，如果不指定檔案再次啟動，會開啟新視窗，而不只是將現有視窗移到最上層。</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>沒有其他視窗。</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>這是視窗中唯一的索引標籤。</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>索引標籤無法再移動。</value></data>
@@ -2478,12 +2478,12 @@
   <data name="Recovery_TempDetails" xml:space="preserve"><value>未完成的儲存作業留下了暫存檔。檔案本身並未變更。</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>刪除</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>無法刪除：{0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>此份 HexEditor 由 Windows 管理。若要移除，請從「設定 &gt; 應用程式」解除安裝。</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>此份 HexEditor 不會在此電腦上登錄任何項目。</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>已移除 HexEditor 在此電腦上的登錄。</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>此份 TekuTeku Hex Editor 由 Windows 管理。若要移除，請從「設定 &gt; 應用程式」解除安裝。</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>此份 TekuTeku Hex Editor 不會在此電腦上登錄任何項目。</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>已移除 TekuTeku Hex Editor 在此電腦上的登錄。</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>； </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}：{1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>右鍵功能表「以 HexEditor 開啟」</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>右鍵功能表「以 TekuTeku Hex Editor 開啟」</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>檔案關聯</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths（執行對話方塊）</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>命令列（PATH）</value></data>
@@ -2497,7 +2497,7 @@
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>已登錄。</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>未登錄。</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>已登錄，但指向舊位置：{0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>由另一份 HexEditor 登錄：{0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>由另一份 TekuTeku Hex Editor 登錄：{0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>其他副檔名（例如 .hex）</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>新增</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>變更會在下次登錄檔案關聯時生效。</value></data>
@@ -2512,23 +2512,23 @@
   <data name="Update_ReturnToStable" xml:space="preserve"><value>立即返回最新的穩定版</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>您正在穩定版通道上使用預覽版。在發行比此版本更新的穩定版之前，將不會更新。</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>要返回穩定版嗎？</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>HexEditor 將變更為最新的穩定版，該版本比您目前使用的版本舊。較新功能的設定可能會被忽略。</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>TekuTeku Hex Editor 將變更為最新的穩定版，該版本比您目前使用的版本舊。較新功能的設定可能會被忽略。</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>從其他版本匯入設定</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>匯入 移轉 安裝程式 市集 可攜式 版本 import migrate installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>在此電腦上找到另一個版本 HexEditor 的設定。不會變更另一個版本的資料夾。</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>在此電腦上找不到其他版本 HexEditor 的設定。</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>在此電腦上找到另一個版本 TekuTeku Hex Editor 的設定。不會變更另一個版本的資料夾。</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>在此電腦上找不到其他版本 TekuTeku Hex Editor 的設定。</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>匯入設定</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>請選擇要從 HexEditor {0}匯入的項目。</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>請選擇要從 TekuTeku Hex Editor {0}匯入的項目。</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>匯入</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>解除安裝</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>解除安裝 移除 匯出 備份 uninstall remove export backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>解除安裝 HexEditor 也會刪除其設定。如有需要，請先匯出設定。</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>解除安裝 TekuTeku Hex Editor 也會刪除其設定。如有需要，請先匯出設定。</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>解除安裝時刪除我的資料</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>解除安裝 HexEditor 時刪除設定、記錄和復原資料。保留的資料會在下次安裝 HexEditor 時使用。</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>無法讀取設定檔（{0}）。HexEditor 已使用預設設定啟動，此工作階段中對設定的變更不會儲存。</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>解除安裝 TekuTeku Hex Editor 時刪除設定、記錄和復原資料。保留的資料會在下次安裝 TekuTeku Hex Editor 時使用。</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>無法讀取設定檔（{0}）。TekuTeku Hex Editor 已使用預設設定啟動，此工作階段中對設定的變更不會儲存。</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>編輯過的設定檔有錯誤（第 {0} 行）。仍繼續使用先前的設定。</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>無法儲存設定：{0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>鍵盤快速鍵檔案是由較新版本的 HexEditor 寫入，因此不會儲存快速鍵的變更。</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>鍵盤快速鍵檔案是由較新版本的 TekuTeku Hex Editor 寫入，因此不會儲存快速鍵的變更。</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>此檔案不是有效的 JSON。</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>缺少 "command"。</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>無效的 "key"：{0}</value></data>
@@ -2536,7 +2536,7 @@
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>預設集 {0} 不存在。</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>預設集 {0} 有錯誤（第 {1} 行）。</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>此檔案不是有效的 JSON（第 {0} 行）。</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>這不是 HexEditor 設定檔。</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>這不是 TekuTeku Hex Editor 設定檔。</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>缺少 $schemaVersion。</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>{0} 已指派給「{1}」，因此未還原。</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>英文名稱</value></data>
@@ -2797,14 +2797,14 @@
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>覆寫貼上時符合選取範圍</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>有選取範圍時，Ctrl+B 寫入的長度不會超過選取的長度。</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>剪貼簿大小上限 (MiB)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>較大的選取範圍只能在 HexEditor 內貼上（1 到 2048 MiB）。</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>較大的選取範圍只能在 TekuTeku Hex Editor 內貼上（1 到 2048 MiB）。</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>複製的十六進位中的分隔符號</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>從 Hex 欄複製時，位元組之間的文字，例如空格或逗號。</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>複製的十六進位使用大寫</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>複製為 DE AD 而不是 de ad。</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>複製的十六進位每行位元組數</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>每隔此數目的位元組插入換行。設為 0 則不換行。</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>選取範圍（{0}）太大，無法提供給其他應用程式。您可以在 HexEditor 內貼上。</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>選取範圍（{0}）太大，無法提供給其他應用程式。您可以在 TekuTeku Hex Editor 內貼上。</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>多重選取的範圍數上限</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>超過此數目時，將拒絕新增範圍。1,000 到 10,000,000。</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>會變更長度的矩形編輯列數上限</value></data>
@@ -3646,10 +3646,10 @@
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>控制字元</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>最高位元為 1</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>HexEditor 書籤</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>TekuTeku Hex Editor 書籤</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV（UTF-8）</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>wxHexEditor 標籤</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>HexEditor 專案</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>TekuTeku Hex Editor 專案</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>圖例</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>計算整份文件中的數目</value></data>
@@ -3997,7 +3997,7 @@
   <data name="Export_LineLength" xml:space="preserve"><value>每行字元數（0：不換行）</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>URL 安全</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>填補（=）</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>HexEditor 工作區</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>TekuTeku Hex Editor 工作區</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>已儲存工作區 {0}。</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>無法儲存工作區：{0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>無法開啟工作區 {0}：{1}</value></data>
@@ -4619,7 +4619,7 @@
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>記憶體對應重新整理間隔（秒）</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>「開啟處理程序」對話方塊中「以唯讀方式開啟」的預設值。</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>預設以唯讀方式開啟處理程序</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>透過協助程式開啟的最後一個磁碟或處理程序關閉後，經過此時間協助程式就會結束。0 表示保留到 HexEditor 結束為止。再次需要時，Windows 會再次要求系統管理員權限。</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>透過協助程式開啟的最後一個磁碟或處理程序關閉後，經過此時間協助程式就會結束。0 表示保留到 TekuTeku Hex Editor 結束為止。再次需要時，Windows 會再次要求系統管理員權限。</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>關閉系統管理員協助程式的時間（分鐘）</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>對系統管理員協助程式的要求若超過此時間即失敗；讀取會變成無法讀取。</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>系統管理員協助程式要求的時間限制（秒）</value></data>
@@ -5333,8 +5333,8 @@
   <data name="Helper_Tampered" xml:space="preserve"><value>系統管理員協助程式可能已遭竄改，因此未啟動。</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>下載安裝程式版本或可攜式版本</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>以系統管理員身分執行時，無法從檔案總管拖曳檔案進來。</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>以系統管理員身分執行 HexEditor 的步驟：1. 關閉 HexEditor。2. 在檔案總管中以滑鼠右鍵按一下 HexEditor.exe。3. 選擇「以系統管理員身分執行」。</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>以系統管理員身分執行 HexEditor 的步驟：1. 關閉 HexEditor。2. 在 [開始] 功能表中以滑鼠右鍵按一下 HexEditor。3. 選擇「更多」&gt;「以系統管理員身分執行」。</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>以系統管理員身分執行 TekuTeku Hex Editor 的步驟：1. 關閉 TekuTeku Hex Editor。2. 在檔案總管中以滑鼠右鍵按一下 HexEditor.exe。3. 選擇「以系統管理員身分執行」。</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>以系統管理員身分執行 TekuTeku Hex Editor 的步驟：1. 關閉 TekuTeku Hex Editor。2. 在 [開始] 功能表中以滑鼠右鍵按一下 TekuTeku Hex Editor。3. 選擇「更多」&gt;「以系統管理員身分執行」。</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>未取得系統管理員權限，因此無法開啟處理程序。</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>立即寫入</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>系統管理員協助程式正在執行</value></data>
@@ -5913,7 +5913,7 @@
   <data name="Script_TimeLimit" xml:space="preserve"><value>指令碼「{0}」已執行超過 {1} 秒。</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>繼續 (再執行 {0} 秒)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>要執行指令碼「{0}」嗎?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>HexEditor 正以系統管理員身分執行。此指令碼將以系統管理員權限執行，可執行影響整台電腦的作業。</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor 正以系統管理員身分執行。此指令碼將以系統管理員權限執行，可執行影響整台電腦的作業。</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>名稱: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>作者: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>此程式碼可以用您的權限在電腦上執行任何作業 (包括讀寫檔案和網路通訊)。請只執行來自您信任的作者的程式碼。</value></data>
@@ -6044,9 +6044,9 @@
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>一律信任來自 {0} 的外掛程式</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>啟用</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>不啟用</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>HexEditor 正以系統管理員身分執行。此外掛程式將以系統管理員權限執行，可能影響整台電腦。</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor 正以系統管理員身分執行。此外掛程式將以系統管理員權限執行，可能影響整台電腦。</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>要以系統管理員身分載入外掛程式嗎?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>HexEditor 正以系統管理員身分執行。這些外掛程式將以系統管理員權限執行，可能影響整台電腦:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>TekuTeku Hex Editor 正以系統管理員身分執行。這些外掛程式將以系統管理員權限執行，可能影響整台電腦:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>— 尚未信任</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>載入</value></data>
@@ -6056,7 +6056,7 @@
   <data name="Plugin_RetryButton" xml:space="preserve"><value>重新啟動時重試</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>重新啟動後將不再載入外掛程式「{0}」。</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>停用該外掛程式?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>HexEditor 上次意外結束，可能是由外掛程式「{0}」引起的。要停用它嗎?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>TekuTeku Hex Editor 上次意外結束，可能是由外掛程式「{0}」引起的。要停用它嗎?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>保持啟用</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>此外掛程式命令現在無法執行。</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>外掛程式「{1}」的命令「{0}」失敗。請查看輸出面板。</value></data>
@@ -6592,7 +6592,7 @@
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>C# 指令碼元件</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn 元件 快取 版本 移除</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>已安裝的版本：{0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>已安裝其他版本 ({0})。請新增適用於此版本 HexEditor 的元件。</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>已安裝其他版本 ({0})。請新增適用於此版本 TekuTeku Hex Editor 的元件。</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>未安裝。C# 指令碼需要此元件。</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>新增...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>移除</value></data>
@@ -7294,7 +7294,7 @@
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>線上範本</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>外部自動化</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>允許外部自動化 (透過具名管道的 JSON-RPC)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>您帳戶下的其他程式 (PowerShell、Python、測試工具) 可以操作 HexEditor。每個程式第一次連線時都會徵求您的許可。預設為關閉。</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>您帳戶下的其他程式 (PowerShell、Python、測試工具) 可以操作 TekuTeku Hex Editor。每個程式第一次連線時都會徵求您的許可。預設為關閉。</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>外部自動化: 開啟</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>(已連線 {0} 個)</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>由外部程式操作: {0}</value></data>
@@ -7302,7 +7302,7 @@
   <data name="RpcTrust_Title" xml:space="preserve"><value>要允許來自 {0} 的連線嗎?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>程式: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>簽署者: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>此程式想要透過外部自動化操作 HexEditor。它可以讀取與編輯已開啟的文件、開啟與儲存檔案，並使用其他自動化功能。請只允許您信任的程式。</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>此程式想要透過外部自動化操作 TekuTeku Hex Editor。它可以讀取與編輯已開啟的文件、開啟與儲存檔案，並使用其他自動化功能。請只允許您信任的程式。</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>此程式沒有有效的數位簽章。</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>僅允許這一次</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>不允許</value></data>
@@ -7314,7 +7314,7 @@
   <data name="RpcClients_Module" xml:space="preserve"><value>PowerShell 模組: {0} (Import-Module)。方法清單: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>沒有永久允許的程式。</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>允許於 {0}</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>需要 HexEditor {0} 或更新版本</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>需要 TekuTeku Hex Editor {0} 或更新版本</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>建立修補檔...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>修補檔 差異 ips ups bps hexpatch diff</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>套用修補檔...</value></data>
@@ -7372,7 +7372,7 @@
   <data name="HistorySave_FullHash" xml:space="preserve"><value>包含整個原始檔案的 SHA-256 (大型檔案較慢)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>預估大小: {0} ({1} 個節點)</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>儲存</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>HexEditor 記錄</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>TekuTeku Hex Editor 記錄</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>可用空間不足，無法儲存記錄: 需要 {0}，但只有 {1} 可用。</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>正在儲存記錄</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>已將記錄儲存到 {0}。</value></data>
@@ -7466,12 +7466,12 @@
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>HexEditor 修補檔 (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>TekuTeku Hex Editor 修補檔 (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>自我套用 (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>IPS 無法表示位移為 16 MiB (0x1000000) 或更大的變更。</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>IPS32 無法表示位移為 4 GiB 或更大的變更。</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>此組建不包含修補檔套用程式。</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>請使用 IPS32、UPS、BPS 或 HexEditor 修補檔格式。</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>請使用 IPS32、UPS、BPS 或 TekuTeku Hex Editor 修補檔格式。</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>請在此連結檢視的原始索引標籤中建立修補檔。</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>建立修補檔</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>比較對象</value></data>
@@ -7495,7 +7495,7 @@
   <data name="PatchCreate_Computing" xml:space="preserve"><value>正在計算差異...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>沒有差異。</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>記錄數: {0}，預估大小: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>此格式無法有效率地表示插入與刪除。請使用 BPS 或 HexEditor 修補檔格式。</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>此格式無法有效率地表示插入與刪除。請使用 BPS 或 TekuTeku Hex Editor 修補檔格式。</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>無法計算差異: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>建立</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>正在建立修補檔 {0}</value></data>
@@ -10286,5 +10286,5 @@ SHA-256 指紋: {2}
   <data name="Cmd_help_support" xml:space="preserve"><value>支持開發</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>捐贈 贊助 donate sponsor</value></data>
   <data name="Support_Title" xml:space="preserve"><value>支持開發</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>HexEditor 是免費的。如果它對您有幫助，您可以透過下列其中一項服務支持它的開發。頁面會在瀏覽器中開啟。HexEditor 不會處理任何付款資訊。</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>TekuTeku Hex Editor 是免費的。如果它對您有幫助，您可以透過下列其中一項服務支持它的開發。頁面會在瀏覽器中開啟。TekuTeku Hex Editor 不會處理任何付款資訊。</value></data>
 </root>

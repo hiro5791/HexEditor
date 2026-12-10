@@ -14,7 +14,7 @@
         hexed &lt;file&gt; [tùy chọn]          (giống: hexed open &lt;file&gt;)
 
 Lệnh:
-  open      Mở tệp, đĩa hoặc tiến trình trong cửa sổ HexEditor
+  open      Mở tệp, đĩa hoặc tiến trình trong cửa sổ TekuTeku Hex Editor
   hash      Tính và xác minh hàm băm và tổng kiểm tra
   dump      In hex dump
   compare   So sánh hai tệp
@@ -45,7 +45,7 @@ thập lục phân. Phạm vi là start:length hoặc start..end (không gồm e
 
   <data name="Cli_Help_open" xml:space="preserve"><value>Cách dùng: hexed open [paths...] [tùy chọn]
 
-Mở tệp trong cửa sổ HexEditor. Nếu HexEditor đang chạy, các tệp sẽ mở thành tab trong đó.
+Mở tệp trong cửa sổ TekuTeku Hex Editor. Nếu TekuTeku Hex Editor đang chạy, các tệp sẽ mở thành tab trong đó.
 Đường dẫn tương đối được tính từ thư mục hiện tại.
 
 Tùy chọn:
@@ -181,7 +181,7 @@ Mã thoát: 1 xác minh thất bại, 8 bản vá bị hỏng.</value></data>
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>Cách dùng: hexed convert &lt;input&gt; &lt;output&gt; [tùy chọn]
 
-Chuyển đổi tệp giữa các định dạng nhập/xuất của HexEditor.
+Chuyển đổi tệp giữa các định dạng nhập/xuất của TekuTeku Hex Editor.
 
 Tùy chọn:
       --from &lt;format&gt;       Định dạng đầu vào (mặc định: phát hiện từ nội dung và phần mở rộng)
@@ -333,7 +333,7 @@ Trong PowerShell, đặt các giá trị có $ trong dấu nháy đơn (ví dụ
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Pseudo-locale không xác định: {0}. Dùng qps-ploc hoặc qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>Không tìm thấy HexEditor.exe cạnh hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>Không thể khởi động {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor đã thoát với mã {0} trước khi các tài liệu được đóng.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor đã thoát với mã {0} trước khi các tài liệu được đóng.</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Đã xóa tất cả các đăng ký.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Đã xóa: {0}</value></data>

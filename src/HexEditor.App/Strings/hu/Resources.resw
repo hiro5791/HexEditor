@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>Másolás</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>Beillesztés</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>Beillesztés felülírással</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor: {0} bájt. Csak a HexEditoron belül illeszthető be.]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor: {0} bájt. Csak a TekuTeku Hex Editoron belül illeszthető be.]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>A rögzített hosszúságú dokumentum végén túli {0} bájt nem lett beillesztve.</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>A kijelölés szöveges formája nagyobb a vágólap korlátjánál, ezért csak a bináris adatok lettek másolva.</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>Nem mentett módosítások helyreállítása</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>A HexEditor legutóbb nem megfelelően lett bezárva. Az alábbi nem mentett módosítások helyreállíthatók.</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>A TekuTeku Hex Editor legutóbb nem megfelelően lett bezárva. Az alábbi nem mentett módosítások helyreállíthatók.</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>Helyreállítás</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>Elvetés</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>Később</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>Még nincs fájlba mentve</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>Az eredeti fájl azóta megváltozott, ezért a helyreállított tartalom nem feltétlenül helyes. A fájl írásvédett módban nyílt meg.</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>Nem sikerült a helyreállítás: {0} A helyreállítási adatok megmaradtak.</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Nem menthetők a helyreállítási adatok ({0}). Ha a HexEditor váratlanul bezárul, a nem mentett módosítások elvesznek.</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Nem menthetők a helyreállítási adatok ({0}). Ha a TekuTeku Hex Editor váratlanul bezárul, a nem mentett módosítások elvesznek.</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>A mentés megszakadt. A fájl visszaállítható a mentés előtti állapotába.</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>Visszaállítás</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>A HexEditor legutóbb váratlanul bezárult.</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>A TekuTeku Hex Editor legutóbb váratlanul bezárult.</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>Összeomlási adatok megnyitása</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>Probléma bejelentése</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>A HexEditor váratlanul bezárult. Illessze be alább az összeomlási adatokat tartalmazó fájl tartalmát. Ez nem tartalmazza a fájljai tartalmát.</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>A TekuTeku Hex Editor váratlanul bezárult. Illessze be alább az összeomlási adatokat tartalmazó fájl tartalmát. Ez nem tartalmazza a fájljai tartalmát.</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>Nem sikerült megnyitni a böngészőt, ezért a hivatkozás a vágólapra került.</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>További {0}</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>Értesítések</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>Értesítési előzmények</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>(Rendszergazda)</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>(Csökkentett mód)</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>Nem sikerült beolvasni a beállításfájlt, ezért a HexEditor az alapértelmezett beállításokkal indult el. A sérült fájl megmaradt.</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>Nem sikerült beolvasni a beállításfájlt, ezért a TekuTeku Hex Editor az alapértelmezett beállításokkal indult el. A sérült fájl megmaradt.</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>Mappa megnyitása</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>A beállításfájlt a HexEditor egy újabb verziója írta, ezért a beállítások módosításai nem lesznek mentve.</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>A beállításfájlt a TekuTeku Hex Editor egy újabb verziója írta, ezért a beállítások módosításai nem lesznek mentve.</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>A szerkesztett beállításfájl hibát tartalmaz ({0}). Továbbra is az előző beállítások vannak érvényben.</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>Nézet</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>Téma</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>Súgó</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>Dokumentáció</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>Probléma bejelentése...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>A HexEditor névjegye</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>A TekuTeku Hex Editor névjegye</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>F</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>Ú</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>M</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>Rendszergazdaként fut</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>Adatmappa megnyitása</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>A HexEditor nem küld telemetriai adatokat. Soha, sehová nem küld használati adatokat, összeomlási jelentéseket, beállításokat vagy fájladatokat. Ebben a verzióban egyik funkció sem használja a hálózatot (a súgóhivatkozások a böngészőben nyílnak meg).</value></data>
-  <data name="About_License" xml:space="preserve"><value>A HexEditor MIT-licenc alatt álló nyílt forráskódú szoftver.</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>A TekuTeku Hex Editor nem küld telemetriai adatokat. Soha, sehová nem küld használati adatokat, összeomlási jelentéseket, beállításokat vagy fájladatokat. Ebben a verzióban egyik funkció sem használja a hálózatot (a súgóhivatkozások a böngészőben nyílnak meg).</value></data>
+  <data name="About_License" xml:space="preserve"><value>A TekuTeku Hex Editor MIT-licenc alatt álló nyílt forráskódú szoftver.</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>Adatok másolása</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>Külső felek licencei</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>A licencfájl nem található.</value></data>
@@ -315,8 +315,8 @@ Hossz: {2} ({3} bájt)</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>A beállítások nem lesznek mentve, mert az adatmappa nem írható.</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>Beállítások exportálása</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>{0} darab, 30 napnál régebbi helyreállítási elem törölve.</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>A HexEditor nem tudott elindulni.
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>A TekuTeku Hex Editor nem tudott elindulni.
 
 {0}
 
@@ -351,7 +351,7 @@ A részletek helye:
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>Írás védelem nélkül</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>Ez a dokumentum írásvédett, ezért nem írható felül. Használja a Mentés másként parancsot.</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>A mentés sikertelen volt, ezért a fájl vissza lett állítva a mentés előtti állapotába.</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>A mentés sikertelen volt, és a fájlnak csak egy része lett újraírva. A HexEditor következő indításakor visszaállíthatja.</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>A mentés sikertelen volt, és a fájlnak csak egy része lett újraírva. A TekuTeku Hex Editor következő indításakor visszaállíthatja.</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0} ({1} bájt)</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>{0} bájt</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>A szöveg nem hexadecimális bájtsorozat, ezért szövegként lett beillesztve.</value></data>
@@ -359,11 +359,11 @@ A részletek helye:
   <data name="PasteTruncate_Title" xml:space="preserve"><value>Beillesztés a végéig?</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>Ennek a dokumentumnak a hossza nem módosítható. A beillesztendő adatokból {0} bájt túlnyúlik a végén, ezért nem lesz beillesztve.</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>Beillesztés a végéig</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>Egy másik alkalmazás továbbra is írhat ebbe a fájlba. Ha a HexEditoron kívül módosul, előfordulhat, hogy a nem mentett módosítások nem menthetők megfelelően.</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>Egy másik alkalmazás továbbra is írhat ebbe a fájlba. Ha a TekuTeku Hex Editoron kívül módosul, előfordulhat, hogy a nem mentett módosítások nem menthetők megfelelően.</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>Annyi a szerkesztés, hogy túllépte a memóriakorlátot ({0}). A mentés csökkenti a memóriahasználatot.</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>Másolt adatok megtartása innen: {0}</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>Megtartja a másolt adatokat?</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>Hogy a másolt adatok ({0}) a bezárás után is elérhetők maradjanak, a HexEditor ideiglenes tárolóba írja őket.</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>Hogy a másolt adatok ({0}) a bezárás után is elérhetők maradjanak, a TekuTeku Hex Editor ideiglenes tárolóba írja őket.</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>Írás és bezárás</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>Vágólap törlése és bezárás</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>A másolt adatokat nem sikerült megtartani, ezért a vágólap törölve lett.</value></data>
@@ -502,13 +502,13 @@ A részletek helye:
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>Első lépések</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>Bezárás</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>Megjelenítési nyelv</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Az új megjelenítési nyelv a HexEditor következő indításakor lép érvénybe.</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Az új megjelenítési nyelv a TekuTeku Hex Editor következő indításakor lép érvénybe.</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>Téma</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>Rendszerbeállítás használata</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>Világos</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>Sötét</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>Billentyűparancsok</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>A HexEditor csak frissítések keresésére, sablonok, beépülő modulok és összetevők kérésre történő letöltésére, valamint a súgó- és bejelentőoldalak böngészőben való megnyitására használja az internetet. Ezeket a Beállítások &gt; Adatvédelem helyen kapcsolhatja ki.</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>A TekuTeku Hex Editor csak frissítések keresésére, sablonok, beépülő modulok és összetevők kérésre történő letöltésére, valamint a súgó- és bejelentőoldalak böngészőben való megnyitására használja az internetet. Ezeket a Beállítások &gt; Adatvédelem helyen kapcsolhatja ki.</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>Előző munkamenet visszaállítása</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>Legutóbbi fájlok</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>Összes megjelenítése...</value></data>
@@ -517,7 +517,7 @@ A részletek helye:
   <data name="Session_Missing" xml:space="preserve"><value>A fájl nem található: {0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>Bezárás</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>Megkeresés...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>A fájl megváltozott a HexEditor legutóbbi bezárása óta.</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>A fájl megváltozott a TekuTeku Hex Editor legutóbbi bezárása óta.</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>A fájlt egy másik alkalmazás módosította, ezért újra lett töltve.</value></data>
   <data name="External_Changed" xml:space="preserve"><value>A(z) {0} fájlt egy másik alkalmazás módosította.</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>A(z) {0} fájlt egy másik alkalmazás módosította. A nem mentett módosításai és a másik alkalmazás módosításai most keverednek.</value></data>
@@ -760,7 +760,7 @@ A részletek helye:
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>Keresés a beállításokban</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>Keresés a beállításokban</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>Újraindítás szükséges</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Egyes módosítások a HexEditor újraindítása után lépnek érvénybe.</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Egyes módosítások a TekuTeku Hex Editor újraindítása után lépnek érvénybe.</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>Újraindítás most</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>További lehetőségek</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>A kategória visszaállítása alapértelmezettre</value></data>
@@ -802,7 +802,7 @@ A részletek helye:
   <data name="Settings_ImportTitle" xml:space="preserve"><value>Beállítások importálása</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>Importálás</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>A fájl túl nagy.</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>A fájlt a HexEditor egy újabb verziója készítette, ezért nem importálható: {0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>A fájlt a TekuTeku Hex Editor egy újabb verziója készítette, ezért nem importálható: {0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>A fájl nem importálható: {0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>Kihagyott érvénytelen értékek: {0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>Importálva.</value></data>
@@ -932,7 +932,7 @@ A részletek helye:
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>Normál</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>Hibakeresés</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>Memóriakép mentése összeomláskor</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Kis méretű memóriaképet ment a hibaelhárításhoz, ha a HexEditor összeomlik.</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Kis méretű memóriaképet ment a hibaelhárításhoz, ha a TekuTeku Hex Editor összeomlik.</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>Megnyitás írásvédetten</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>írásvédett irasvedett csak olvasható olvashato védelem vedelem view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>Lemez megnyitása...</value></data>
@@ -979,7 +979,7 @@ A részletek helye:
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>K</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>Kivonat</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>Indításkor</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Megnyíljanak-e újra az előző munkamenet lapjai a HexEditor indításakor.</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Megnyíljanak-e újra az előző munkamenet lapjai a TekuTeku Hex Editor indításakor.</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>Előző munkamenet visszaállítása</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>Visszaállítás felajánlása a kezdőlapon</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>Indítás fájlok nélkül</value></data>
@@ -1317,7 +1317,7 @@ A részletek helye:
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>A(z) {0} verzió letöltése</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>Az offline mód be van kapcsolva</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>Megnyitja ezt az oldalt?</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>Az offline mód be van kapcsolva. A HexEditor a böngészőben nyitja meg ezt a címet:</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>Az offline mód be van kapcsolva. A TekuTeku Hex Editor a böngészőben nyitja meg ezt a címet:</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>Cím</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>Megnyitás böngészőben</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>Cím másolása</value></data>
@@ -1331,21 +1331,21 @@ A részletek helye:
   <data name="Language_Item" xml:space="preserve"><value>{0} ({1}, {2}% ellenőrizve)</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>A megjelenítési nyelv újraindítás után változik meg.</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>Újraindítás most</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>A HexEditor nem tudott újraindulni. Indítsa újra saját kezűleg.</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>A TekuTeku Hex Editor nem tudott újraindulni. Indítsa újra saját kezűleg.</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>Rögzítve</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>Legutóbbiak</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>Új ablak</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>Lemez megnyitása</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>Új fájl</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>Megnyitás a HexEditor programmal</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>HexEditor-projekt</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>HexEditor-munkaterület</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>Megnyitás a TekuTeku Hex Editor programmal</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>TekuTeku Hex Editor-projekt</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>TekuTeku Hex Editor-munkaterület</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>Bináris fájl</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>A Fájlkezelő helyi menüje a HexEditor egy régi helyére mutat.</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>A Fájlkezelő helyi menüje a TekuTeku Hex Editor egy régi helyére mutat.</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>Frissítés</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>Regisztráció törlése</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>Nem sikerült módosítani a Fájlkezelő-integrációt: {0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>Beállítások importálása a HexEditor ezen kiadásából: {0}</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>Beállítások importálása a TekuTeku Hex Editor ezen kiadásából: {0}</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>A beállítások importálva.</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>Egyes beállításokat nem sikerült importálni: {0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>telepítős verzió</value></data>
@@ -1387,17 +1387,17 @@ A részletek helye:
   <data name="SetSection_Network" xml:space="preserve"><value>Hálózatot használó funkciók</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>hálózat halozat internet kapcsolat offline adatvédelem adatvedelem network internet connection offline privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>Regisztrálás</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>A „Megnyitás a HexEditor programmal” regisztrálva van.</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>A „Megnyitás a HexEditor programmal” nincs regisztrálva.</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>A „Megnyitás a TekuTeku Hex Editor programmal” regisztrálva van.</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>A „Megnyitás a TekuTeku Hex Editor programmal” nincs regisztrálva.</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>A Windows beállításai kezelik.</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>Ebben a buildben nem érhető el.</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>A regisztráció állapota nem olvasható.</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>A HexEditor egy másik kiadása is regisztrálva van. A menüben két elem jelenhet meg.</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>A TekuTeku Hex Editor egy másik kiadása is regisztrálva van. A menüben két elem jelenhet meg.</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>Regisztráció törlése erről a számítógépről</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>eltávolítás eltavolitas törlés torles beállításjegyzék hordozható hordozhato uninstall remove registry portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Eltávolítja, amit a HexEditor ezen példánya regisztrált a számítógépen: a helyi menüt, a fájltársításokat, az ugrólistát, az értesítési regisztrációt és az ideiglenes fájlokat.</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Eltávolítja, amit a TekuTeku Hex Editor ezen példánya regisztrált a számítógépen: a helyi menüt, a fájltársításokat, az ugrólistát, az értesítési regisztrációt és az ideiglenes fájlokat.</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>Regisztráció törlése erről a számítógépről</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>A HexEditor regisztrációja törölve erről a számítógépről. Az eltávolítás befejezéséhez törölje a HexEditor mappáját.</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>A TekuTeku Hex Editor regisztrációja törölve erről a számítógépről. Az eltávolítás befejezéséhez törölje a HexEditor mappáját.</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>Egyes elemeket nem sikerült eltávolítani: {0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>Frissítéskeresés és letöltések</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>Sablonok és beépülő modulok letöltése</value></data>
@@ -2156,7 +2156,7 @@ A részletek helye:
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>A legutóbb aktív ablak</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>Új ablak</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Fájl nélküli indításkor új ablak nyílik</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Ha a HexEditor már fut, a fájl nélküli újraindítás új ablakot nyit, ahelyett hogy csak előtérbe hozná a meglévő ablakot.</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Ha a TekuTeku Hex Editor már fut, a fájl nélküli újraindítás új ablakot nyit, ahelyett hogy csak előtérbe hozná a meglévő ablakot.</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>Nincs másik ablak.</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>Ez az egyetlen lap az ablakban.</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>A lap nem mozgatható tovább.</value></data>
@@ -2478,12 +2478,12 @@ A részletek helye:
   <data name="Recovery_TempDetails" xml:space="preserve"><value>Egy be nem fejezett mentés ideiglenes fájlt hagyott hátra. Magát a fájlt nem módosította.</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>Törlés</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>Nem sikerült törölni: {0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>A HexEditor ezen példányát a Windows kezeli. Eltávolításához használja a Gépház &gt; Alkalmazások lehetőséget.</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>A HexEditor ezen példánya semmit sem regisztrál ezen a számítógépen.</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>A HexEditor regisztrációi el lettek távolítva erről a számítógépről.</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>A TekuTeku Hex Editor ezen példányát a Windows kezeli. Eltávolításához használja a Gépház &gt; Alkalmazások lehetőséget.</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>A TekuTeku Hex Editor ezen példánya semmit sem regisztrál ezen a számítógépen.</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>A TekuTeku Hex Editor regisztrációi el lettek távolítva erről a számítógépről.</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>; </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Helyi menü: "Megnyitás a HexEditor programmal"</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Helyi menü: "Megnyitás a TekuTeku Hex Editor programmal"</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>Fájltársítások</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths (Futtatás párbeszédpanel)</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>Parancssor (PATH)</value></data>
@@ -2497,7 +2497,7 @@ A részletek helye:
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>Regisztrálva.</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>Nincs regisztrálva.</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>Regisztrálva, de egy régi helyre mutat: {0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>A HexEditor egy másik példánya regisztrálta: {0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>A TekuTeku Hex Editor egy másik példánya regisztrálta: {0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>Más kiterjesztés (például .hex)</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>Hozzáadás</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>A módosítások a fájltársítások következő regisztrálásakor lépnek életbe.</value></data>
@@ -2512,23 +2512,23 @@ A részletek helye:
   <data name="Update_ReturnToStable" xml:space="preserve"><value>Visszatérés most a legújabb stabil verzióra</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>Előzetes verziót használ a stabil csatornán. Nem lesz frissítve, amíg meg nem jelenik ennél újabb stabil verzió.</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>Visszatér a stabil verzióra?</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>A HexEditor a legújabb stabil verzióra vált, amely régebbi a jelenleg használtnál. Az újabb funkciók beállításai figyelmen kívül maradhatnak.</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>A TekuTeku Hex Editor a legújabb stabil verzióra vált, amely régebbi a jelenleg használtnál. Az újabb funkciók beállításai figyelmen kívül maradhatnak.</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>Beállítások importálása másik kiadásból</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>importálás importalas átvitel atvitel telepítő telepito áruház aruhaz hordozható hordozhato kiadás kiadas import migrate installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>A HexEditor egy másik kiadásának beállításai találhatók ezen a számítógépen. A másik kiadás mappája nem módosul.</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>Ezen a számítógépen nem találhatók a HexEditor másik kiadásának beállításai.</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>A TekuTeku Hex Editor egy másik kiadásának beállításai találhatók ezen a számítógépen. A másik kiadás mappája nem módosul.</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>Ezen a számítógépen nem találhatók a TekuTeku Hex Editor másik kiadásának beállításai.</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>Beállítások importálása</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>Válassza ki, mit szeretne importálni a HexEditor következő kiadásából: {0}.</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>Válassza ki, mit szeretne importálni a TekuTeku Hex Editor következő kiadásából: {0}.</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>Importálás</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>Eltávolítás</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>eltávolítás eltavolitas törlés torles exportálás exportalas biztonsági mentés uninstall remove export backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>A HexEditor eltávolítása a beállításait is törli. Ha szüksége van rájuk, exportálja a beállításokat.</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>A TekuTeku Hex Editor eltávolítása a beállításait is törli. Ha szüksége van rájuk, exportálja a beállításokat.</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>Adataim törlése eltávolításkor</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>A HexEditor eltávolításakor a beállítások, naplók és helyreállítási adatok törlődnek. A megtartott adatokat a HexEditor következő telepítése használja.</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>Nem sikerült beolvasni a beállításfájlt ({0}). A HexEditor az alapértelmezett beállításokkal indult el, és a beállítások módosításai ebben a munkamenetben nem lesznek mentve.</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>A TekuTeku Hex Editor eltávolításakor a beállítások, naplók és helyreállítási adatok törlődnek. A megtartott adatokat a TekuTeku Hex Editor következő telepítése használja.</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>Nem sikerült beolvasni a beállításfájlt ({0}). A TekuTeku Hex Editor az alapértelmezett beállításokkal indult el, és a beállítások módosításai ebben a munkamenetben nem lesznek mentve.</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>A szerkesztett beállításfájl hibát tartalmaz ({0}. sor). Továbbra is az előző beállítások vannak érvényben.</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>Nem sikerült menteni a beállításokat: {0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>A billentyűparancsok fájlját a HexEditor egy újabb verziója írta, ezért a billentyűparancsok módosításai nem lesznek mentve.</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>A billentyűparancsok fájlját a TekuTeku Hex Editor egy újabb verziója írta, ezért a billentyűparancsok módosításai nem lesznek mentve.</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>A fájl nem érvényes JSON.</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>Hiányzik a "command".</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>Érvénytelen "key": {0}</value></data>
@@ -2536,7 +2536,7 @@ A részletek helye:
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>A(z) {0} készlet nem létezik.</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>A(z) {0} készlet hibát tartalmaz ({1}. sor).</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>A fájl nem érvényes JSON ({0}. sor).</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Ez nem HexEditor-beállításfájl.</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Ez nem TekuTeku Hex Editor-beállításfájl.</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>Hiányzik a $schemaVersion.</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>A(z) {0} nem lett visszaállítva, mert a(z) „{1}” parancshoz van rendelve.</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>Angol név</value></data>
@@ -2797,14 +2797,14 @@ A részletek helye:
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Felülíró beillesztés igazítása a kijelöléshez</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Kijelölés esetén a Ctrl+B legfeljebb a kijelölt hosszúságot írja.</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>Vágólap maximális mérete (MiB)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>A nagyobb kijelölések csak a HexEditor alkalmazáson belül illeszthetők be (1–2048 MiB).</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>A nagyobb kijelölések csak a TekuTeku Hex Editor alkalmazáson belül illeszthetők be (1–2048 MiB).</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>Elválasztó a másolt Hex szövegben</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>A bájtok közé kerülő szöveg a Hex oszlopból való másoláskor, például szóköz vagy vessző.</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>Nagybetűk a másolt Hex szövegben</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>de ad helyett DE AD formában másol.</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Bájt/sor a másolt Hex szövegben</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Ennyi bájt után sortörést szúr be. 0 esetén nincs sortörés.</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>A kijelölés ({0}) túl nagy ahhoz, hogy más alkalmazásoknak átadható legyen. A HexEditor alkalmazáson belül beillesztheti.</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>A kijelölés ({0}) túl nagy ahhoz, hogy más alkalmazásoknak átadható legyen. A TekuTeku Hex Editor alkalmazáson belül beillesztheti.</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>Tartományok maximális száma többszörös kijelölésben</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>Ennél több tartomány nem adható hozzá. 1000 és 10 000 000 között.</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>Sorok maximális száma a hosszt módosító téglalapműveleteknél</value></data>
@@ -3646,10 +3646,10 @@ A részletek helye:
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>Vezérlőkarakterek</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>Felső bit beállítva</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>HexEditor-könyvjelzők</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>TekuTeku Hex Editor-könyvjelzők</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV (UTF-8)</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>wxHexEditor-címkék</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>HexEditor-projekt</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>TekuTeku Hex Editor-projekt</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>Jelmagyarázat</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>Számlálás a teljes dokumentumban</value></data>
@@ -3997,7 +3997,7 @@ A részletek helye:
   <data name="Export_LineLength" xml:space="preserve"><value>Karakter soronként (0: nincs sortörés)</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>URL-biztos</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>Kitöltés (=)</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>HexEditor-munkaterület</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>TekuTeku Hex Editor-munkaterület</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>A munkaterület mentve: {0}.</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>Nem sikerült menteni a munkaterületet: {0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>Nem sikerült megnyitni a munkaterületet ({0}): {1}</value></data>
@@ -4619,7 +4619,7 @@ A részletek helye:
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>Memóriatérkép frissítési gyakorisága (másodperc)</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>Az „Írásvédett megnyitás” alapértéke a Folyamat megnyitása párbeszédpanelen.</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>Folyamatok megnyitása alapértelmezés szerint írásvédetten</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>A segédfolyamat ennyi idő múlva leáll, miután az utolsó általa megnyitott lemezt vagy folyamatot bezárták. 0 esetén a HexEditor bezárásáig fut. Ha ismét szükség van rá, a Windows újra rendszergazdai jogosultságot kér.</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>A segédfolyamat ennyi idő múlva leáll, miután az utolsó általa megnyitott lemezt vagy folyamatot bezárták. 0 esetén a TekuTeku Hex Editor bezárásáig fut. Ha ismét szükség van rá, a Windows újra rendszergazdai jogosultságot kér.</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>Rendszergazdai segédfolyamat leállítása ennyi idő után (perc)</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>A rendszergazdai segédfolyamathoz intézett, ennél tovább tartó kérés sikertelen lesz; az olvasott adatok olvashatatlannak minősülnek.</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>Rendszergazdai segédfolyamat kéréseinek időkorlátja (másodperc)</value></data>
@@ -5333,8 +5333,8 @@ A részletek helye:
   <data name="Helper_Tampered" xml:space="preserve"><value>A rendszergazdai segédfolyamatot valószínűleg módosították, ezért nem lett elindítva.</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>A telepítős vagy a hordozható verzió letöltése</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>Rendszergazdaként futtatva nem húzhatók be fájlok a Fájlkezelőből.</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>A HexEditor futtatása rendszergazdaként: 1. Zárja be a HexEditor alkalmazást. 2. A Fájlkezelőben kattintson a jobb gombbal a HexEditor.exe fájlra. 3. Válassza a „Futtatás rendszergazdaként” lehetőséget.</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>A HexEditor futtatása rendszergazdaként: 1. Zárja be a HexEditor alkalmazást. 2. A Start menüben kattintson a jobb gombbal a HexEditor elemre. 3. Válassza a „Továbbiak” &gt; „Futtatás rendszergazdaként” lehetőséget.</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>A TekuTeku Hex Editor futtatása rendszergazdaként: 1. Zárja be a TekuTeku Hex Editor alkalmazást. 2. A Fájlkezelőben kattintson a jobb gombbal a HexEditor.exe fájlra. 3. Válassza a „Futtatás rendszergazdaként” lehetőséget.</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>A TekuTeku Hex Editor futtatása rendszergazdaként: 1. Zárja be a TekuTeku Hex Editor alkalmazást. 2. A Start menüben kattintson a jobb gombbal a TekuTeku Hex Editor elemre. 3. Válassza a „Továbbiak” &gt; „Futtatás rendszergazdaként” lehetőséget.</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>A folyamat nem nyitható meg, mert nem kapott rendszergazdai jogosultságot.</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>Azonnali írás</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>A rendszergazdai segédfolyamat fut</value></data>
@@ -5913,7 +5913,7 @@ Menti mégis?</value></data>
   <data name="Script_TimeLimit" xml:space="preserve"><value>A(z) „{0}” szkript {1} másodpercnél tovább fut.</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>Folytatás (további {0} mp)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>Futtatja a(z) „{0}” szkriptet?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>A HexEditor rendszergazdaként fut. Ez a szkript rendszergazdai jogosultsággal fut, és az egész számítógépet érintő műveleteket végezhet.</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>A TekuTeku Hex Editor rendszergazdaként fut. Ez a szkript rendszergazdai jogosultsággal fut, és az egész számítógépet érintő műveleteket végezhet.</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>Név: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>Szerző: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>Ez a kód a jogosultságaival bármit megtehet a számítógépén (beleértve a fájlok olvasását és írását, valamint a hálózati kommunikációt). Csak olyan szerzők kódját futtassa, akikben megbízik.</value></data>
@@ -6044,9 +6044,9 @@ Letöltés innen: {2}</value></data>
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>Mindig megbízik a(z) {0} bővítményeiben</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>Engedélyezés</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>Ne engedélyezze</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>A HexEditor rendszergazdaként fut. Ez a bővítmény rendszergazdai jogosultsággal fut, és az egész számítógépet érintheti.</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>A TekuTeku Hex Editor rendszergazdaként fut. Ez a bővítmény rendszergazdai jogosultsággal fut, és az egész számítógépet érintheti.</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>Betölti a bővítményeket rendszergazdaként?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>A HexEditor rendszergazdaként fut. Ezek a bővítmények rendszergazdai jogosultsággal futnak, és az egész számítógépet érinthetik:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>A TekuTeku Hex Editor rendszergazdaként fut. Ezek a bővítmények rendszergazdai jogosultsággal futnak, és az egész számítógépet érinthetik:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>– még nem megbízható</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>Betöltés</value></data>
@@ -6056,7 +6056,7 @@ Letöltés innen: {2}</value></data>
   <data name="Plugin_RetryButton" xml:space="preserve"><value>Újrapróbálás újraindításkor</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>A(z) „{0}” bővítmény újraindítás után nem töltődik be.</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>Letiltja a bővítményt?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>A HexEditor legutóbb váratlanul leállt, valószínűleg a(z) „{0}” bővítmény miatt. Letiltja?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>A TekuTeku Hex Editor legutóbb váratlanul leállt, valószínűleg a(z) „{0}” bővítmény miatt. Letiltja?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>Maradjon engedélyezve</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>Ez a bővítményparancs jelenleg nem futtatható.</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>A(z) „{1}” bővítmény „{0}” parancsa meghiúsult. Lásd a kimenet panelt.</value></data>
@@ -6592,7 +6592,7 @@ Típus: {4}</value></data>
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>C# szkriptkomponens</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn komponens gyorsítótár verzió eltávolítás</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>Telepített verzió: {0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Egy másik verzió van telepítve ({0}). Adja hozzá a HexEditor ezen verziójához tartozó komponenst.</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Egy másik verzió van telepítve ({0}). Adja hozzá a TekuTeku Hex Editor ezen verziójához tartozó komponenst.</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>Nincs telepítve. A C# szkriptekhez szükség van erre a komponensre.</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>Hozzáadás...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>Eltávolítás</value></data>
@@ -7294,7 +7294,7 @@ Típus: {4}</value></data>
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>Online sablonok</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>Külső automatizálás</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>Külső automatizálás engedélyezése (JSON-RPC névvel ellátott csövön)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>A fiókjához tartozó más programok (PowerShell, Python, tesztelőeszközök) vezérelhetik a HexEditort. Az egyes programok első csatlakozásakor engedélyt kérünk. Alapértelmezés szerint ki van kapcsolva.</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>A fiókjához tartozó más programok (PowerShell, Python, tesztelőeszközök) vezérelhetik a TekuTeku Hex Editort. Az egyes programok első csatlakozásakor engedélyt kérünk. Alapértelmezés szerint ki van kapcsolva.</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>Külső automatizálás: be</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>({0} csatlakozva)</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>Külső program vezérli: {0}</value></data>
@@ -7302,7 +7302,7 @@ Típus: {4}</value></data>
   <data name="RpcTrust_Title" xml:space="preserve"><value>Engedélyezi a csatlakozást innen: {0}?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>Program: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>Aláíró: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>Ez a program a külső automatizáláson keresztül szeretné vezérelni a HexEditort. Olvashatja és szerkesztheti a megnyitott dokumentumokat, megnyithat és menthet fájlokat, és használhatja az automatizálás többi funkcióját. Csak megbízható programokat engedélyezzen.</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>Ez a program a külső automatizáláson keresztül szeretné vezérelni a TekuTeku Hex Editort. Olvashatja és szerkesztheti a megnyitott dokumentumokat, megnyithat és menthet fájlokat, és használhatja az automatizálás többi funkcióját. Csak megbízható programokat engedélyezzen.</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>A programnak nincs érvényes digitális aláírása.</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>Engedélyezés most</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>Tiltás</value></data>
@@ -7314,7 +7314,7 @@ Típus: {4}</value></data>
   <data name="RpcClients_Module" xml:space="preserve"><value>PowerShell-modul: {0} (Import-Module). Metódusok listája: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>Egy program sem kapott tartós engedélyt.</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>Engedélyezve: {0}</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>HexEditor {0} vagy újabb szükséges</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>TekuTeku Hex Editor {0} vagy újabb szükséges</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>Patch létrehozása...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>patch ips ups bps hexpatch diff különbség</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>Patch alkalmazása...</value></data>
@@ -7372,7 +7372,7 @@ Típus: {4}</value></data>
   <data name="HistorySave_FullHash" xml:space="preserve"><value>A teljes eredeti fájl SHA-256 értékének beszámítása (nagy fájloknál lassú)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>Becsült méret: {0} ({1} csomópont)</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>Mentés</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>HexEditor-előzmények</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>TekuTeku Hex Editor-előzmények</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>Nincs elég szabad hely az előzmények mentéséhez: {0} kell, de csak {1} szabad.</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>Előzmények mentése</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>Az előzmények mentve ide: {0}.</value></data>
@@ -7466,12 +7466,12 @@ Megjelenített: {2}</value></data>
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>HexEditor patch (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>TekuTeku Hex Editor patch (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>Önalkalmazó (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>Az IPS nem tud megjeleníteni 16 MiB (0x1000000) vagy nagyobb eltolású módosításokat.</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>Az IPS32 nem tud megjeleníteni 4 GiB vagy nagyobb eltolású módosításokat.</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>Ez a build nem tartalmazza a patch-alkalmazó programot.</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Használjon IPS32, UPS, BPS vagy HexEditor patch formátumot.</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Használjon IPS32, UPS, BPS vagy TekuTeku Hex Editor patch formátumot.</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>Hozza létre a patch-et a társított nézet eredeti lapján.</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>Patch létrehozása</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>Összehasonlítás</value></data>
@@ -7495,7 +7495,7 @@ Megjelenített: {2}</value></data>
   <data name="PatchCreate_Computing" xml:space="preserve"><value>Különbségek számítása...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>Nincs különbség.</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>Rekordok: {0}, becsült méret: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Ez a formátum nem tudja hatékonyan megjeleníteni a beszúrásokat és törléseket. Használjon BPS vagy HexEditor patch formátumot.</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Ez a formátum nem tudja hatékonyan megjeleníteni a beszúrásokat és törléseket. Használjon BPS vagy TekuTeku Hex Editor patch formátumot.</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>A különbségeket nem sikerült kiszámítani: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>Létrehozás</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>Patch létrehozása: {0}</value></data>
@@ -10285,5 +10285,5 @@ A kapcsolat nem jön létre, hacsak nem dönt a kulcs cseréje mellett.</value><
   <data name="Cmd_help_support" xml:space="preserve"><value>A fejlesztés támogatása</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>adomány szponzor donate sponsor</value></data>
   <data name="Support_Title" xml:space="preserve"><value>A fejlesztés támogatása</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>A HexEditor ingyenes. Ha hasznos az Ön számára, az alábbi szolgáltatások egyikén keresztül támogathatja a fejlesztését. Az oldal a böngészőben nyílik meg. A HexEditor nem kezel fizetési adatokat.</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>A TekuTeku Hex Editor ingyenes. Ha hasznos az Ön számára, az alábbi szolgáltatások egyikén keresztül támogathatja a fejlesztését. Az oldal a böngészőben nyílik meg. A TekuTeku Hex Editor nem kezel fizetési adatokat.</value></data>
 </root>

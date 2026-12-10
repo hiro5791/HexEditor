@@ -41,7 +41,7 @@ public sealed unsafe class ShellExtensionTests
     {
         ExplorerCommand command = Command();
         Assert.Equal(S_OK, command.GetTitle(null, out nint title));
-        Assert.Equal("Open with HexEditor", TakeString(title));
+        Assert.Equal("Open with TekuTeku Hex Editor", TakeString(title));
         Assert.Equal(S_OK, command.GetState(null, 0, out uint state));
         Assert.Equal(0u, state); // ECS_ENABLED
         Assert.Equal(E_INVALIDARG, command.Invoke(null, 0));
@@ -157,7 +157,7 @@ public sealed unsafe class ShellExtensionTests
 
         public string ExePath => Fail ? throw new InvalidOperationException("exe") : @"C:\Program Files\WindowsApps\HexEditor\HexEditor.exe";
 
-        public string Title() => Fail ? throw new InvalidOperationException("resources") : "Open with HexEditor";
+        public string Title() => Fail ? throw new InvalidOperationException("resources") : "Open with TekuTeku Hex Editor";
 
         public void Launch(IReadOnlyList<string> files)
         {

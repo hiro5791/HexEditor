@@ -23,11 +23,11 @@ The processing center shows which pass is running, the progress of the pass, and
 4. The confirmation shows the target (for a disk: its number, model, serial number, size and volumes), the range (start LBA, number of sectors and bytes), the method and the number of passes, and an estimate of the time. On a disk, the range is widened to whole sectors, and the confirmation says so.
 5. Select **Erase N bytes** to start, or **Cancel**. **Cancel** is the default button, so pressing <kbd>Enter</kbd> alone does not erase anything.
 
-**Read back and verify at the end** is on by default. After the last pass, HexEditor reads the range back and checks that it matches what was written. The result lists any ranges that do not match.
+**Read back and verify at the end** is on by default. After the last pass, TekuTeku Hex Editor reads the range back and checks that it matches what was written. The result lists any ranges that do not match.
 
 The data is written directly to the file or the device, not as an edit, so you cannot undo it with <kbd>Ctrl</kbd>+<kbd>Z</kbd>. After the wipe, open tabs of the same file or device are read again.
 
-If the document has unsaved edits, HexEditor asks you to **Save** or **Discard** them first.
+If the document has unsaved edits, TekuTeku Hex Editor asks you to **Save** or **Discard** them first.
 
 ## Erase a whole disk {#disk}
 
@@ -36,7 +36,7 @@ If the document has unsaved edits, HexEditor asks you to **Save** or **Discard**
 3. Choose a method and select **Erase**.
 4. Type the name of the disk, for example `Disk 2`, in the confirmation. **Erase Disk 2** stays unavailable until the name matches.
 
-Before writing, HexEditor locks every volume on the range. If a volume cannot be locked because a program has files open, HexEditor asks whether to dismount it. HexEditor never erases a disk that Windows is using (the system disk, the boot disk, or a disk with a page file).
+Before writing, TekuTeku Hex Editor locks every volume on the range. If a volume cannot be locked because a program has files open, TekuTeku Hex Editor asks whether to dismount it. TekuTeku Hex Editor never erases a disk that Windows is using (the system disk, the boot disk, or a disk with a page file).
 
 ## Wipe free space {#free-space}
 
@@ -44,14 +44,14 @@ Overwrite the unallocated space of a volume, where the contents of deleted files
 
 1. Select **Forensics > Wipe > Wipe free space**. You can also use **Forensics: Wipe free space** in the command palette.
 2. Choose how to wipe:
-   - **Through Windows (a mounted volume)**: choose the volume. HexEditor creates a temporary folder on the volume, fills the free space with files that contain the pattern, and deletes them at the end. On NTFS it also creates many small files to overwrite data left in free MFT records. The volume is not locked, so you can keep working, but the volume has no free space while this runs.
-   - **Direct writing (the file system in this tab)**: first show the file system of the tab (see [file systems](file-systems.md)). HexEditor finds the unallocated clusters from the allocation information and overwrites them directly. NTFS, FAT12, FAT16, FAT32 and exFAT are supported.
+   - **Through Windows (a mounted volume)**: choose the volume. TekuTeku Hex Editor creates a temporary folder on the volume, fills the free space with files that contain the pattern, and deletes them at the end. On NTFS it also creates many small files to overwrite data left in free MFT records. The volume is not locked, so you can keep working, but the volume has no free space while this runs.
+   - **Direct writing (the file system in this tab)**: first show the file system of the tab (see [file systems](file-systems.md)). TekuTeku Hex Editor finds the unallocated clusters from the allocation information and overwrites them directly. NTFS, FAT12, FAT16, FAT32 and exFAT are supported.
 3. Choose a method and select **Erase**.
 4. Check the volume, the amount of free space, the method and the estimate, and select **Wipe free space**.
 
-When you cancel the method through Windows, HexEditor always deletes the temporary files. If a temporary file cannot be deleted, the result shows its path so that you can delete it yourself.
+When you cancel the method through Windows, TekuTeku Hex Editor always deletes the temporary files. If a temporary file cannot be deleted, the result shows its path so that you can delete it yourself.
 
-Direct writing can damage files if the allocation information of the file system is wrong. HexEditor checks the file system first. If the volume is marked dirty (for example, after Windows was not shut down properly) or other inconsistencies are found, it does not write and asks you to repair the volume with chkdsk first. Save or discard the edits of the tab before you write directly.
+Direct writing can damage files if the allocation information of the file system is wrong. TekuTeku Hex Editor checks the file system first. If the volume is marked dirty (for example, after Windows was not shut down properly) or other inconsistencies are found, it does not write and asks you to repair the volume with chkdsk first. Save or discard the edits of the tab before you write directly.
 
 ## Wipe file slack {#slack}
 
@@ -66,6 +66,6 @@ The contents of the files do not change. Compressed, sparse and resident files (
 
 ## Limits {#limits}
 
-- On SSDs and flash media, wear leveling may keep the original data elsewhere even after it is overwritten. HexEditor does not run ATA Secure Erase, NVMe Format or Sanitize.
+- On SSDs and flash media, wear leveling may keep the original data elsewhere even after it is overwritten. TekuTeku Hex Editor does not run ATA Secure Erase, NVMe Format or Sanitize.
 - Wiping is not available in write-protect mode, and data sources in the evidence list cannot be wiped. The menu items are unavailable and show the reason.
 - Each wipe, refused wipe, and cancelled wipe is recorded in the audit log.

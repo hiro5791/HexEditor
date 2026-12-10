@@ -91,7 +91,7 @@ public sealed record RegistryValue(string Key, string? Name, string Value);
 public sealed record ShellLabels(string OpenWith, string ProjectType, string WorkspaceType, string BinaryType)
 {
     /// <summary>リソースを読めないとき (フックの中など) の英語。</summary>
-    public static ShellLabels English { get; } = new("Open with HexEditor", "HexEditor project", "HexEditor workspace", "Binary file");
+    public static ShellLabels English { get; } = new("Open with TekuTeku Hex Editor", "TekuTeku Hex Editor project", "TekuTeku Hex Editor workspace", "Binary file");
 }
 
 /// <summary>登録の内容を決める値: 登録する exe、表示の文字列、「プログラムから開く」の候補にする拡張子 (09 の UI-56 の仕様 2)。</summary>
@@ -133,7 +133,7 @@ public static class ShellRegistration
     /// <summary>App Paths: Win+R で <c>HexEditor</c> と入力すると起動する (PKG-07 の仕様 5)。</summary>
     public const string AppPathsKey = @"Software\Microsoft\Windows\CurrentVersion\App Paths\HexEditor.exe";
 
-    /// <summary>従来の右クリックメニュー「HexEditor で開く」(UI-54 の仕様 2・4: すべてのファイル。フォルダ・ドライブには出さない)。</summary>
+    /// <summary>従来の右クリックメニュー「TekuTeku Hex Editor で開く」(UI-54 の仕様 2・4: すべてのファイル。フォルダ・ドライブには出さない)。</summary>
     public const string ContextMenuKey = @"Software\Classes\*\shell\HexEditor";
 
     public const string ClassesKey = @"Software\Classes";

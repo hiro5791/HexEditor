@@ -1,6 +1,6 @@
 # Plugins
 
-This page shows how to add and manage plugins. A plugin is a small program that adds new features to HexEditor. How to build a plugin is described in the developer documentation, not in this manual.
+This page shows how to add and manage plugins. A plugin is a small program that adds new features to TekuTeku Hex Editor. How to build a plugin is described in the developer documentation, not in this manual.
 
 A plugin can do anything on your PC with your rights. Add only plugins from authors you trust.
 
@@ -17,7 +17,7 @@ If you have unsaved edits, you are asked about them before the restart, just as 
 
 If you choose a broken file, or a file that is not a plugin, nothing is added and the reason is shown. If you add a newer version of a plugin you already have, it is treated as an update.
 
-A plugin that does not fit your version of HexEditor (too new or too old) is not loaded, and the list shows the reason.
+A plugin that does not fit your version of TekuTeku Hex Editor (too new or too old) is not loaded, and the list shows the reason.
 
 ## Enabling, disabling and removing plugins {#manage}
 
@@ -38,14 +38,14 @@ You can:
 | **Open plugin folder** | Opens the folder that holds the plugins in File Explorer |
 | **Restart now** | Restarts to apply the changes |
 
-Turning a plugin on or off, removing it, and updating it take effect after you restart HexEditor. A plugin you changed shows "changes after a restart".
+Turning a plugin on or off, removing it, and updating it take effect after you restart TekuTeku Hex Editor. A plugin you changed shows "changes after a restart".
 
 You can use the list with the keyboard alone.
 
 ### When something goes wrong {#when-things-go-wrong}
 
 - If a plugin keeps causing errors, it is stopped for now and a notice appears at the top. You can choose **Disable the plugin** or **Try again at restart**. The error details stay in the **Output** panel, under **Plugin: name**.
-- If HexEditor ended unexpectedly and a plugin seems to be the cause, you are asked at the next start, "Disable the plugin?". Choose **Disable** or **Keep enabled**.
+- If TekuTeku Hex Editor ended unexpectedly and a plugin seems to be the cause, you are asked at the next start, "Disable the plugin?". Choose **Disable** or **Keep enabled**.
 - Things added by a plugin show "Added by plugin name" in their tooltip.
 
 ## Plugin permissions and trust {#plugin-permissions}
@@ -63,7 +63,7 @@ The buttons are **Enable** and **Don't enable**. If you choose **Don't enable**,
 
 ### Signatures and publishers {#signatures}
 
-The executable files of a plugin can carry the digital signature of their publisher. HexEditor checks the signature and shows the status.
+The executable files of a plugin can carry the digital signature of their publisher. TekuTeku Hex Editor checks the signature and shows the status.
 
 - **Signed by**: the name of the publisher is shown.
 - **Not signed**: the plugin can still be loaded, but the confirmation dialog warns you more strongly.
@@ -77,14 +77,14 @@ If you do not want unsigned plugins to load at all, turn on **Load only signed p
 
 ### When running as administrator {#administrator}
 
-When HexEditor runs as administrator, plugins also run with administrator rights. So at every start, the plugins to be loaded are shown in one list, and you choose **Load** or **Don't load**. If you choose **Don't load**, no plugin is loaded during that run.
+When TekuTeku Hex Editor runs as administrator, plugins also run with administrator rights. So at every start, the plugins to be loaded are shown in one list, and you choose **Load** or **Don't load**. If you choose **Don't load**, no plugin is loaded during that run.
 
 ### Safe mode {#safe-mode}
 
-If a plugin or an automatic script keeps HexEditor from working properly, you can start it in safe mode.
+If a plugin or an automatic script keeps TekuTeku Hex Editor from working properly, you can start it in safe mode.
 
-- Start HexEditor with `--safe-mode` from a shortcut or the command line. See [Opening files from the command line](command-line.md#open-from-the-command-line).
-- Or hold down the <kbd>Shift</kbd> key while you start HexEditor. Keep it down until the first window appears.
+- Start TekuTeku Hex Editor with `--safe-mode` from a shortcut or the command line. See [Opening files from the command line](command-line.md#open-from-the-command-line).
+- Or hold down the <kbd>Shift</kbd> key while you start TekuTeku Hex Editor. Keep it down until the first window appears.
 
 In safe mode, no plugins are loaded and no automatic scripts run. The window says "Started in safe mode. Plug-ins and automatically run scripts are not loaded." Scripts and macros that you run yourself still work.
 
@@ -111,4 +111,4 @@ Plugins can add things like the following. What a plugin adds appears in the sam
 
 On the **Plugins** screen, **Adds** shows what each plugin provides.
 
-How to build a plugin is described in the developer documentation (the SDK documentation). You can also read it on the [HexEditor plugin SDK](api-plugins.md) page. **Help > Scripting API reference** opens the page for the script API.
+How to build a plugin is described in the developer documentation (the SDK documentation). You can also read it on the [TekuTeku Hex Editor plugin SDK](api-plugins.md) page. **Help > Scripting API reference** opens the page for the script API.

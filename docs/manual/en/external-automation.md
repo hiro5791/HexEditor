@@ -1,6 +1,6 @@
 # External automation
 
-Other programs on your PC, such as PowerShell, Python or a test tool, can operate the running HexEditor. They use the same functions as scripts, sent as JSON-RPC 2.0 messages over a named pipe.
+Other programs on your PC, such as PowerShell, Python or a test tool, can operate the running TekuTeku Hex Editor. They use the same functions as scripts, sent as JSON-RPC 2.0 messages over a named pipe.
 
 ## Turn it on {#turn-on}
 
@@ -15,19 +15,19 @@ Only programs that run under your account on this PC can connect. Connections fr
 
 ## Allow a program {#allow-a-program}
 
-The first time a program connects, HexEditor asks whether to allow it. The dialog shows the path of the program and, if it has one, its digital signature.
+The first time a program connects, TekuTeku Hex Editor asks whether to allow it. The dialog shows the path of the program and, if it has one, its digital signature.
 
 - **Allow this time**: the program can work until it disconnects. It is asked again next time.
 - **Always allow**: the program is remembered. It is asked again if the program file changes.
 - **Don't allow**: the connection is closed.
 
-An allowed program can read and edit the open documents, open and save files, and use the other automation functions. Opening disks or process memory still asks each time. If HexEditor runs as administrator, it asks for every connection.
+An allowed program can read and edit the open documents, open and save files, and use the other automation functions. Opening disks or process memory still asks each time. If TekuTeku Hex Editor runs as administrator, it asks for every connection.
 
 To remove a program you allowed, select **Revoke** next to it in **Settings > Automation > External automation**.
 
 ## Use the PowerShell module {#powershell}
 
-HexEditor includes the PowerShell module **HexEditor.Automation**. It works in Windows PowerShell 5.1 and PowerShell 7. The folder is shown in **Settings > Automation > External automation**.
+TekuTeku Hex Editor includes the PowerShell module **HexEditor.Automation**. It works in Windows PowerShell 5.1 and PowerShell 7. The folder is shown in **Settings > Automation > External automation**.
 
 ```powershell
 Import-Module 'C:\Program Files\HexEditor\Automation\HexEditor.Automation'

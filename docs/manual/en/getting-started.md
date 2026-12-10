@@ -1,16 +1,16 @@
 # Getting started
 
-This page shows how to install HexEditor, open a file, make a change and save it.
+This page shows how to install TekuTeku Hex Editor, open a file, make a change and save it.
 
 ## Requirements {#requirements}
 
 - Windows 10 version 1809 or later, or Windows 11.
 - An x64 or ARM64 PC.
-- You do not need to install .NET or the Windows App SDK. Every edition of HexEditor contains them.
+- You do not need to install .NET or the Windows App SDK. Every edition of TekuTeku Hex Editor contains them.
 
 ## Choose an edition {#choose-an-edition}
 
-HexEditor comes in three editions. They have the same features. They differ in how you install and update them, and where they keep your settings.
+TekuTeku Hex Editor comes in three editions. They have the same features. They differ in how you install and update them, and where they keep your settings.
 
 | | Microsoft Store | Installer | Portable |
 | --- | --- | --- | --- |
@@ -24,18 +24,18 @@ If you are not sure, choose the Microsoft Store edition.
 
 Some features need administrator rights, for example opening a physical disk. The installer and portable editions ask for permission only when you use such a feature. In the Microsoft Store edition, run the whole app as administrator to use them. See [Administrator rights](opening-files.md#administrator).
 
-## Install HexEditor {#install}
+## Install TekuTeku Hex Editor {#install}
 
 ### Microsoft Store {#install-store}
 
-1. Open Microsoft Store and search for **HexEditor**.
+1. Open Microsoft Store and search for **TekuTeku Hex Editor**.
 2. Select **Get** (or **Install**).
-3. Start HexEditor from the Start menu.
+3. Start TekuTeku Hex Editor from the Start menu.
 
 ### Installer {#install-installer}
 
 1. Download `HexEditor-<version>-x64-Setup.exe` (or `-arm64-` for an ARM64 PC) from the GitHub Releases page.
-2. Run the file. It installs HexEditor for your user account and starts it. It does not ask any questions.
+2. Run the file. It installs TekuTeku Hex Editor for your user account and starts it. It does not ask any questions.
 
 You can also install it with winget:
 
@@ -43,7 +43,7 @@ You can also install it with winget:
 winget install Hiroyura.HexEditor
 ```
 
-The installer adds HexEditor to the Start menu. It does not create a desktop shortcut. To remove HexEditor, use **Settings > Apps > Installed apps** in Windows.
+The installer adds TekuTeku Hex Editor to the Start menu. It does not create a desktop shortcut. To remove TekuTeku Hex Editor, use **Settings > Apps > Installed apps** in Windows.
 
 ### Portable {#install-portable}
 
@@ -55,7 +55,7 @@ The portable edition keeps all its data in the `Data` folder next to `HexEditor.
 
 ## First start {#first-start}
 
-When no file is open, HexEditor shows the start page. It has buttons to open a file, create a new file, open a disk and open a process. It also lists your recent files.
+When no file is open, TekuTeku Hex Editor shows the start page. It has buttons to open a file, create a new file, open a disk and open a process. It also lists your recent files.
 
 On the first start, the start page also shows **Get started**. Here you can choose the display language, the theme and the keyboard shortcut preset. You can keep the default values and change them later in the settings. Select **Close** to hide it.
 
@@ -65,9 +65,9 @@ Do one of the following:
 
 - Press <kbd>Ctrl</kbd>+<kbd>O</kbd>, or select **File > Open**, and choose the file.
 - Drag the file from Explorer and drop it on the window.
-- In Explorer, right-click the file and select **Open with HexEditor**.
+- In Explorer, right-click the file and select **Open with TekuTeku Hex Editor**.
 
-HexEditor opens files of any size at once. It reads only the part that is on the screen, so even a file of hundreds of gigabytes opens immediately.
+TekuTeku Hex Editor opens files of any size at once. It reads only the part that is on the screen, so even a file of hundreds of gigabytes opens immediately.
 
 ## Read the hex view {#read-the-hex-view}
 
@@ -88,7 +88,7 @@ To go to a position, press <kbd>Ctrl</kbd>+<kbd>G</kbd> and type the offset, for
 1. Move the cursor to the byte you want to change.
 2. Type the new value. In the hex column, type hexadecimal digits (`0`–`9`, `A`–`F`). In the text column, type characters.
 
-HexEditor starts in overwrite mode: typing replaces the existing bytes and the file size does not change. Press <kbd>Insert</kbd> to switch to insert mode, which adds new bytes instead.
+TekuTeku Hex Editor starts in overwrite mode: typing replaces the existing bytes and the file size does not change. Press <kbd>Insert</kbd> to switch to insert mode, which adds new bytes instead.
 
 Changed bytes are shown in a different color. Press <kbd>Ctrl</kbd>+<kbd>Z</kbd> to undo a change and <kbd>Ctrl</kbd>+<kbd>Y</kbd> to redo it. You can undo every change since you opened the file.
 
@@ -96,7 +96,7 @@ Changed bytes are shown in a different color. Press <kbd>Ctrl</kbd>+<kbd>Z</kbd>
 
 Press <kbd>Ctrl</kbd>+<kbd>S</kbd>, or select **File > Save**. To save to another file, select **File > Save As**.
 
-HexEditor does not change the original file until you save. When it saves, it first writes to a temporary file and then replaces the original, so the original is safe even if saving fails.
+TekuTeku Hex Editor does not change the original file until you save. When it saves, it first writes to a temporary file and then replaces the original, so the original is safe even if saving fails.
 
 ## Find any command {#find-any-command}
 

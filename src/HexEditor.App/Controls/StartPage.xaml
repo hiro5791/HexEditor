@@ -15,7 +15,7 @@
             Margin="24,48"
             HorizontalAlignment="Stretch"
             Spacing="24">
-            <TextBlock Style="{ThemeResource TitleTextBlockStyle}" Text="HexEditor" />
+            <TextBlock Style="{ThemeResource TitleTextBlockStyle}" Text="TekuTeku Hex Editor" />
 
             <!--  はじめに (UI-38 の仕様 2〜4)  -->
             <Border

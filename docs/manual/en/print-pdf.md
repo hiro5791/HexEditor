@@ -27,13 +27,13 @@ The defaults for the header are the file name on the left and the printed range 
 
 The symbols you can use in the header and footer are written in braces: `{name}` (file name), `{path}` (full path), `{page}`, `{pages}`, `{date}`, `{time}`, `{range}` (offsets of the printed range), `{size}` (document size) and `{modified}` (shows "(modified)" when there are unsaved changes).
 
-Unsaved changes are printed. HexEditor prints the content as it was when you selected **Print**, so you can keep editing while it prints. The job appears in the processing center with the page count, and you can stop it.
+Unsaved changes are printed. TekuTeku Hex Editor prints the content as it was when you selected **Print**, so you can keep editing while it prints. The job appears in the processing center with the page count, and you can stop it.
 
 ### Large files {#large}
 
-The page count is calculated from the file size, so the dialog opens at once even for a file of hundreds of gigabytes. HexEditor reads only the pages it prints or shows.
+The page count is calculated from the file size, so the dialog opens at once even for a file of hundreds of gigabytes. TekuTeku Hex Editor reads only the pages it prints or shows.
 
-- More than 1,000 pages: HexEditor asks you to confirm the number of pages. Select **Print** to go on or **Change range** to go back to the dialog.
+- More than 1,000 pages: TekuTeku Hex Editor asks you to confirm the number of pages. Select **Print** to go on or **Change range** to go back to the dialog.
 - More than 100,000 pages cannot be printed or saved as PDF. Narrow the range.
 
 If a part of the data cannot be read, for example because of a bad sector, those bytes are printed as `??` and a message tells you at the end.

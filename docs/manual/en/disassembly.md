@@ -11,7 +11,7 @@ The disassembly panel reads bytes as machine code and lists the instructions. It
 
 The panel opens on the right. You can move it to the bottom when you need more width.
 
-When the document is an executable, HexEditor reads its header and sets the architecture, mode, endianness and base address for you. The listing starts at the entry point. You can change any of these in the toolbar.
+When the document is an executable, TekuTeku Hex Editor reads its header and sets the architecture, mode, endianness and base address for you. The listing starts at the entry point. You can change any of these in the toolbar.
 
 ## The listing {#listing}
 
@@ -62,7 +62,7 @@ For executables, the left side of the panel has two lists. When the panel is nar
 - **Sections**: name, virtual address and size, file position and size, and flags (R, W, X). Select a section to disassemble from its start.
 - **Symbols**: exports, imports (shown as `KERNEL32!CreateFileW`), the symbol tables, PLT entries (`puts@plt`) and stubs. C++, Rust and D names are shown demangled. Type in **Filter by name** to narrow the list. Select a symbol to disassemble from it.
 
-If part of the header is broken, HexEditor uses what it can read and shows "Part of the header can't be interpreted" with the reason.
+If part of the header is broken, TekuTeku Hex Editor uses what it can read and shows "Part of the header can't be interpreted" with the reason.
 
 To go to a virtual address, run **Analysis: Go to virtual address**. Type an address (expressions work as in Go to). The dialog shows the matching offset and section, or says that the address isn't in any section. **Analysis: Go to entry point** goes to the entry point.
 
@@ -77,7 +77,7 @@ Select a call or jump line and press <kbd>Enter</kbd> or <kbd>F12</kbd>, double-
 
 ### Finding references {#references}
 
-Right-click a line and select **Find references** (or run **Disassembly: Find references**) to find instructions that call, jump to or refer to that address. HexEditor decodes all executable sections. For other files it decodes the selection, or the whole document. The results appear in the **Search results** panel with the address, instruction and kind (call, jump or data). The results are kept until you edit the document.
+Right-click a line and select **Find references** (or run **Disassembly: Find references**) to find instructions that call, jump to or refer to that address. TekuTeku Hex Editor decodes all executable sections. For other files it decodes the selection, or the whole document. The results appear in the **Search results** panel with the address, instruction and kind (call, jump or data). The results are kept until you edit the document.
 
 ## Display options {#display-options}
 
@@ -113,7 +113,7 @@ Select **Find instructions** in the panel, or run **Disassembly: Find instructio
 
 Press <kbd>Enter</kbd> for the next match, <kbd>Shift</kbd>+<kbd>Enter</kbd> for the previous one, and <kbd>Alt</kbd>+<kbd>Enter</kbd> or **Find all** to list every match in the **Search results** panel. <kbd>↑</kbd> and <kbd>↓</kbd> go through your earlier patterns, and <kbd>Esc</kbd> closes the box. A pattern with an error, such as `{0-x}`, shows the column and the reason.
 
-HexEditor searches all executable sections of an executable. For other files it searches the selection, or the whole document. When there are more than 100 MB to search, the status bar shows about how long it will take. You can cancel the search; the matches found so far stay.
+TekuTeku Hex Editor searches all executable sections of an executable. For other files it searches the selection, or the whole document. When there are more than 100 MB to search, the status bar shows about how long it will take. You can cancel the search; the matches found so far stay.
 
 ## Changing instructions {#assemble}
 
@@ -133,7 +133,7 @@ Compilers for C++, Rust and D change function names into a coded form. Demanglin
 1. Select **Analysis > Demangle...**, or run **Analysis: Demangle symbol names...**. To demangle text in the document, select it, right-click and choose **Demangle**.
 2. Type or paste names into the upper box, one per line. The results appear in the lower box as you type.
 
-HexEditor recognizes the Itanium C++ ABI (GCC and Clang), Microsoft Visual C++, Rust (legacy and v0) and D from the start of each name. Lines that are not mangled names are shown unchanged. Names that look mangled but can't be read are marked "(can't demangle)".
+TekuTeku Hex Editor recognizes the Itanium C++ ABI (GCC and Clang), Microsoft Visual C++, Rust (legacy and v0) and D from the start of each name. Lines that are not mangled names are shown unchanged. Names that look mangled but can't be read are marked "(can't demangle)".
 
 - **Short names** leaves out parameter and return types.
 - **Show Rust hashes** keeps the hash at the end of legacy Rust names.
