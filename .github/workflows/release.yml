@@ -83,6 +83,8 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "CHANGELOG.md has no section for $version." }
           # A published release cannot be built again; a draft is replaced (PKG-24 spec 4).
           $existing = gh release view $tag --json isDraft 2>$null | ConvertFrom-Json
+          # No release yet (the first release of the tag) is not an error: gh's exit code must not end the step.
+          $global:LASTEXITCODE = 0
           if ($existing -and -not $existing.isDraft) { throw "The release $tag is already published." }
           $pre = if ($version -match '-') { 'true' } else { 'false' }
           "version=$version" >> $env:GITHUB_OUTPUT
@@ -405,6 +407,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $r = gh release view '${{ github.ref_name }}' --json isDraft 2>$null | ConvertFrom-Json
+          $global:LASTEXITCODE = 0
           if ($r -and $r.isDraft) { gh release delete '${{ github.ref_name }}' --yes }
 
   report-failure:

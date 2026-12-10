@@ -107,6 +107,26 @@ public sealed partial class ReleaseWorkflowTests
     }
 
     [Fact]
+    public void LookingUpAReleaseThatDoesNotExistYetDoesNotFailTheStep()
+    {
+        // 初めてのリリースでは gh release view が失敗する (終了コード 1)。
+        // pwsh の手順は最後の終了コードで終わるので、直後に 0 に戻す。
+        string[] lines = Release.Split('\n');
+        int found = 0;
+        for (int i = 0; i < lines.Length; i++)
+        {
+            if (lines[i].Contains("gh release view", StringComparison.Ordinal) && lines[i].Contains("2>$null", StringComparison.Ordinal))
+            {
+                found++;
+                Assert.True(
+                    lines.Skip(i + 1).Take(3).Any(l => l.Contains("$global:LASTEXITCODE = 0", StringComparison.Ordinal)),
+                    $"release.yml {i + 1} 行目: gh release view の直後に $global:LASTEXITCODE = 0 がない。");
+            }
+        }
+        Assert.True(found >= 2);
+    }
+
+    [Fact]
     [Trait(TC, "TC-PKG-24-02")]
     public void PreviewTagsArePublishedAsPrereleases()
     {
