@@ -164,7 +164,24 @@ public sealed class JsDebugSession
         _run?.Stop();
         if (_state == DebugState.Paused)
         {
-            _commands.Add(new ResumeCommand(StepMode.None, Abort: true));
+            Post(new ResumeCommand(StepMode.None, Abort: true));
+        }
+    }
+
+    /// <summary>
+    /// 止まっているスクリプトのスレッドへ命令を渡す。スクリプトが終わった直後 (<see cref="Detach"/> の後) は受け付けず、false を返す。
+    /// 状態の確認と追加の間にスクリプトが終わることがあるため、例外で判定する (_run.Stop の直後の Stop など)。
+    /// </summary>
+    private bool Post(Command command)
+    {
+        try
+        {
+            _commands.Add(command);
+            return true;
+        }
+        catch (InvalidOperationException) when (_commands.IsAddingCompleted)
+        {
+            return false;
         }
     }
 
@@ -172,7 +189,7 @@ public sealed class JsDebugSession
     {
         if (_state == DebugState.Paused)
         {
-            _commands.Add(new ResumeCommand(mode, Abort: false));
+            Post(new ResumeCommand(mode, Abort: false));
         }
     }
 
@@ -207,7 +224,7 @@ public sealed class JsDebugSession
             return tcs.Task;
         }
 
-        _commands.Add(new WorkCommand(() =>
+        bool posted = Post(new WorkCommand(() =>
         {
             try
             {
@@ -218,6 +235,11 @@ public sealed class JsDebugSession
                 tcs.SetException(ex);
             }
         }));
+        if (!posted)
+        {
+            tcs.TrySetException(new InvalidOperationException(Msg.T("一時停止中ではありません。", "The script is not paused.")));
+        }
+
         return tcs.Task;
     }
 
