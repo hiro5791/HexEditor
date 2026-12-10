@@ -35,3 +35,39 @@ jobs:
         shell: pwsh
         run: |
           Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter '*.log' -ErrorAction SilentlyContinue | Where-Object FullName -match 'velopack|HexEditor' | ForEach-Object { "==== $($_.FullName)"; Get-Content $_.FullName -Tail 80 }
+  apppaths:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: HexEditor-Installer-x64
+          path: installer
+          run-id: 48553091015
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: App Paths variants
+        shell: powershell
+        run: |
+          whoami /groups | findstr /i "Mandatory"
+          New-Item -Force 'HKCU:\Software\Microsoft\Windows\CurrentVersion\App Paths\hexapptest.exe' -Value 'C:\Windows\System32\whoami.exe' | Out-Null
+          foreach ($n in 'hexapptest', 'hexapptest.exe') { try { $p = Start-Process $n -PassThru -ErrorAction Stop; "OK $n $($p.Id)" } catch { "FAIL $n $_" } }
+          $setup = (Get-ChildItem installer -Recurse -Filter '*-Setup.exe' | Select-Object -First 1).FullName
+          Start-Process $setup -ArgumentList '--silent' -Wait
+          Start-Sleep 3
+          Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\App Paths\HexEditor.exe' | Format-List *
+          foreach ($n in 'HexEditor', 'HexEditor.exe') { try { $p = Start-Process $n -PassThru -ErrorAction Stop; Start-Sleep 5; "OK $n $($p.Id) $($p.Path)"; Stop-Process $p -Force -ErrorAction SilentlyContinue } catch { "FAIL $n $_" } }
+          cmd /c start "" HexEditor; Start-Sleep 5; "cmd start: $(@(Get-Process HexEditor -ErrorAction SilentlyContinue).Count) processes"
+          Get-Process HexEditor -ErrorAction SilentlyContinue | Stop-Process -Force
+          New-Item -Force 'HKLM:\Software\Microsoft\Windows\CurrentVersion\App Paths\hexapptest2.exe' -Value 'C:\Windows\System32\whoami.exe' | Out-Null
+          try { $p = Start-Process 'hexapptest2' -PassThru -ErrorAction Stop; "OK HKLM hexapptest2" } catch { "FAIL HKLM hexapptest2 $_" }
+      - name: Process Monitor variants
+        shell: powershell
+        run: |
+          . ./build/tests/TestCase.ps1
+          . ./build/tests/ProcessMonitor.ps1
+          $exe = Get-ProcessMonitor (Join-Path $env:RUNNER_TEMP 'procmon')
+          $b = Join-Path $env:RUNNER_TEMP 'probe.pml'
+          Start-Process $exe -ArgumentList "/AcceptEula /Quiet /Minimized /BackingFile `"$b`""
+          for ($i = 0; $i -lt 40; $i++) { Start-Sleep 1; $len = if (Test-Path $b) { (Get-Item $b).Length } else { -1 }; & reg.exe query 'HKCU\Software' /s | Out-Null; "t=$i size=$len" }
+          Get-Process Procmon* | Format-Table Name, Id, StartTime
