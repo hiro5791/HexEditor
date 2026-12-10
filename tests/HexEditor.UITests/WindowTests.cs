@@ -432,6 +432,23 @@ public sealed partial class WindowTests
         Assert.Equal(before, (await app.StateAsync())["backdrop"]?.GetValue<string>());
     });
 
+    /// <summary>
+    /// タイトルバーを押した後のフォーカス (UI-02 の仕様 9)。テストのビルドは前面に出ないので、押した後と同じ状態
+    /// (フォーカスがいちばん外側の ScrollViewer にある) を命令で作り、Hex ビューに戻ることを確かめる。
+    /// </summary>
+    [Fact]
+    [Trait(UiTest.TC, "TC-UI-02-09")]
+    public Task Focus_returns_to_the_hex_view_after_the_title_bar_is_pressed() => UiTestContext.RunAsync(async ctx =>
+    {
+        AppSession app = await ctx.StartAsync(new AppOptions { Files = [ctx.TestData("TD-SEQ-1M")] });
+        JsonObject result = await app.SendAsync("captionFocus");
+        Assert.True(result["hexFocused"]!.GetValue<bool>(), result.ToJsonString());
+        Assert.True(result["moved"]!.GetValue<bool>(), result.ToJsonString());
+        Assert.Equal("ScrollViewer", result["during"]?.GetValue<string>());
+        Assert.True(result["restored"]!.GetValue<bool>(), result.ToJsonString());
+        Assert.True(result["afterIsCurrentView"]!.GetValue<bool>(), result.ToJsonString());
+    });
+
     [Fact]
     [Trait(UiTest.TC, "TC-UI-27-03")]
     public Task Accent_color_setting_is_used_by_accent_controls() => UiTestContext.RunAsync(async ctx =>

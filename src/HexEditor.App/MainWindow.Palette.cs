@@ -67,6 +67,7 @@ public sealed partial class MainWindow
 
         InitializePaletteButton();
         InitializeTitleBarRegions();
+        InitializeCaptionFocus();
     }
 
     // ---- タイトルバーの入口 (UI-02 の仕様 4) ----
