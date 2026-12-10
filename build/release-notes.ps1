@@ -15,7 +15,7 @@ param(
     [Parameter(Mandatory)][string]$Version,
     [string]$Changelog,
     [string]$Template,
-    [string]$StoreUrl = 'https://apps.microsoft.com/search?query=HexEditor',
+    [string]$StoreUrl = 'https://apps.microsoft.com/detail/9NF82B7DTVZC',
     [string]$TranslationTable,
     [string]$OutFile
 )
