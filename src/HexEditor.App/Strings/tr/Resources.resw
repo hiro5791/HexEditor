@@ -2900,7 +2900,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Cmd_edit_userClipboard_paste9" xml:space="preserve"><value>Kullanıcı panosu 9'dan yapıştır</value></data>
   <data name="CmdAlias_edit_userClipboard_paste9" xml:space="preserve"><value>yazmaç register</value></data>
   <data name="Menu_Edit_Selection.Text" xml:space="preserve"><value>Seçim</value></data>
-  <data name="Menu_Edit_Selection.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_Edit_Selection.AccessKey" xml:space="preserve"><value>J</value></data>
   <data name="Menu_Edit_UserClipboard.Text" xml:space="preserve"><value>Kullanıcı Panoları</value></data>
   <data name="Menu_Edit_UserClipboard.AccessKey" xml:space="preserve"><value>N</value></data>
   <data name="Menu_UserClipboard_Copy.Text" xml:space="preserve"><value>Kopyala</value></data>
@@ -2940,11 +2940,11 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_Selection_Save.Text" xml:space="preserve"><value>Seçimi Kaydet...</value></data>
   <data name="Menu_Selection_Save.AccessKey" xml:space="preserve"><value>K</value></data>
   <data name="Menu_Selection_Load.Text" xml:space="preserve"><value>Kaydedilmiş Seçimi Yükle...</value></data>
-  <data name="Menu_Selection_Load.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_Selection_Load.AccessKey" xml:space="preserve"><value>Ş</value></data>
   <data name="Menu_Selection_Export.Text" xml:space="preserve"><value>Seçimi Dışarı Aktar...</value></data>
   <data name="Menu_Selection_Export.AccessKey" xml:space="preserve"><value>C</value></data>
   <data name="Menu_Selection_Import.Text" xml:space="preserve"><value>Seçimi İçeri Aktar...</value></data>
-  <data name="Menu_Selection_Import.AccessKey" xml:space="preserve"><value>İ</value></data>
+  <data name="Menu_Selection_Import.AccessKey" xml:space="preserve"><value>Ç</value></data>
   <data name="Menu_View_HistoryPanel.Text" xml:space="preserve"><value>Geçmiş</value></data>
   <data name="Menu_View_HistoryPanel.AccessKey" xml:space="preserve"><value>G</value></data>
   <data name="Menu_View_ClipboardPanel.Text" xml:space="preserve"><value>Pano</value></data>
@@ -3141,7 +3141,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_View_ReverseGroups.Text" xml:space="preserve"><value>Gruplardaki baytları ters göster</value></data>
   <data name="Menu_View_ReverseGroups.AccessKey" xml:space="preserve"><value>U</value></data>
   <data name="Menu_View_AddTextColumn.Text" xml:space="preserve"><value>Metin sütunu ekle...</value></data>
-  <data name="Menu_View_AddTextColumn.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_View_AddTextColumn.AccessKey" xml:space="preserve"><value>Z</value></data>
   <data name="Menu_View_RemoveTextColumn.Text" xml:space="preserve"><value>Metin sütununu kaldır</value></data>
   <data name="Menu_View_RemoveTextColumn.AccessKey" xml:space="preserve"><value>L</value></data>
   <data name="Menu_View_MoveTextColumnLeft.Text" xml:space="preserve"><value>Metin sütununu sola taşı</value></data>
@@ -3153,7 +3153,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_View_LoadTable.Text" xml:space="preserve"><value>Karakter tablosu dosyası yükle...</value></data>
   <data name="Menu_View_LoadTable.AccessKey" xml:space="preserve"><value>R</value></data>
   <data name="Menu_View_ByteTheme.Text" xml:space="preserve"><value>Bayt teması</value></data>
-  <data name="Menu_View_ByteTheme.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_View_ByteTheme.AccessKey" xml:space="preserve"><value>Z</value></data>
   <data name="Menu_View_ByteThemeNone.Text" xml:space="preserve"><value>Yok</value></data>
   <data name="Menu_View_ByteThemeNone.AccessKey" xml:space="preserve"><value>Y</value></data>
   <data name="Menu_View_ByteThemeCategory.Text" xml:space="preserve"><value>Türe göre</value></data>
@@ -3668,7 +3668,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_File_ImportExport.Text" xml:space="preserve"><value>Yer İşaretlerini İçeri / Dışarı Aktar</value></data>
   <data name="Menu_File_ImportExport.AccessKey" xml:space="preserve"><value>R</value></data>
   <data name="Menu_File_ImportBookmarks.Text" xml:space="preserve"><value>Yer İşaretlerini İçeri Aktar…</value></data>
-  <data name="Menu_File_ImportBookmarks.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_File_ImportBookmarks.AccessKey" xml:space="preserve"><value>Y</value></data>
   <data name="Menu_File_ExportBookmarks.Text" xml:space="preserve"><value>Yer İşaretlerini Dışarı Aktar…</value></data>
   <data name="Menu_File_ExportBookmarks.AccessKey" xml:space="preserve"><value>D</value></data>
   <data name="Menu_Edit_SelectionToBookmarks.Text" xml:space="preserve"><value>Seçimden Yer İşaretleri</value></data>
@@ -3797,7 +3797,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_File_OpenAdvanced.Text" xml:space="preserve"><value>Seçeneklerle Aç...</value></data>
   <data name="Menu_File_OpenAdvanced.AccessKey" xml:space="preserve"><value>S</value></data>
   <data name="Menu_File_OpenSelection.Text" xml:space="preserve"><value>Seçimi Yeni Sekmede Aç</value></data>
-  <data name="Menu_File_OpenSelection.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_File_OpenSelection.AccessKey" xml:space="preserve"><value>Ğ</value></data>
   <data name="Menu_File_OpenSelectionLinked.Text" xml:space="preserve"><value>Bağlı görünüm</value></data>
   <data name="Menu_File_OpenSelectionLinked.AccessKey" xml:space="preserve"><value>B</value></data>
   <data name="Menu_File_OpenSelectionCopy.Text" xml:space="preserve"><value>Kopya olarak</value></data>
@@ -4583,7 +4583,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_Analysis_FileType.Text" xml:space="preserve"><value>Dosya Türünü Algıla</value></data>
   <data name="Menu_Analysis_FileType.AccessKey" xml:space="preserve"><value>D</value></data>
   <data name="Menu_View_Statistics.Text" xml:space="preserve"><value>İstatistikler</value></data>
-  <data name="Menu_View_Statistics.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_View_Statistics.AccessKey" xml:space="preserve"><value>Ğ</value></data>
   <data name="Menu_View_FileType.Text" xml:space="preserve"><value>Dosya Türü</value></data>
   <data name="Menu_View_FileType.AccessKey" xml:space="preserve"><value>Ü</value></data>
   <data name="HexView_Menu_Statistics" xml:space="preserve"><value>İstatistikler</value></data>
@@ -4948,7 +4948,7 @@ Ayrıntılar şuraya yazıldı:
   <data name="Menu_Data.Title" xml:space="preserve"><value>Veri</value></data>
   <data name="Menu_Data.AccessKey" xml:space="preserve"><value>V</value></data>
   <data name="Menu_Data_Operation.Text" xml:space="preserve"><value>Veri işlemleri...</value></data>
-  <data name="Menu_Data_Operation.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_Data_Operation.AccessKey" xml:space="preserve"><value>R</value></data>
   <data name="Menu_Data_RepeatOperation.Text" xml:space="preserve"><value>Son veri işlemini yinele</value></data>
   <data name="Menu_Data_RepeatOperation.AccessKey" xml:space="preserve"><value>Y</value></data>
   <data name="Menu_Data_ConvertEncoding.Text" xml:space="preserve"><value>Kodlamayı dönüştür...</value></data>
@@ -5375,18 +5375,18 @@ Ayrıntılar şuraya yazıldı:
   <data name="SaveSelection_MultiTitle" xml:space="preserve"><value>Seçimi Bir Dosyaya Kaydet</value></data>
   <data name="SaveSelection_Continue" xml:space="preserve"><value>Devam</value></data>
   <data name="Menu_View_SyncMapped.Text" xml:space="preserve"><value>Karşılaştırmayı izle</value></data>
-  <data name="Menu_View_SyncMapped.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_View_SyncMapped.AccessKey" xml:space="preserve"><value>R</value></data>
   <data name="Cmd_view_syncMapped" xml:space="preserve"><value>Eşitlenmiş kaydırma: Karşılaştırmayı izle</value></data>
   <data name="CmdAlias_view_syncMapped" xml:space="preserve"><value>eşitle karşılaştır sync compare</value></data>
   <data name="Command_NoCompareResult" xml:space="preserve"><value>Önce bu iki belgeyi karşılaştırın (Analiz &gt; Karşılaştır).</value></data>
   <data name="Menu_File_OpenDisk.Text" xml:space="preserve"><value>Disk Aç...</value></data>
   <data name="Menu_File_OpenDisk.AccessKey" xml:space="preserve"><value>H</value></data>
   <data name="Menu_File_OpenProcess.Text" xml:space="preserve"><value>İşlem Aç...</value></data>
-  <data name="Menu_File_OpenProcess.AccessKey" xml:space="preserve"><value>İ</value></data>
+  <data name="Menu_File_OpenProcess.AccessKey" xml:space="preserve"><value>Ö</value></data>
   <data name="Menu_Go_NextSector.Text" xml:space="preserve"><value>Sonraki Sektör</value></data>
   <data name="Menu_Go_NextSector.AccessKey" xml:space="preserve"><value>T</value></data>
   <data name="Menu_Go_PreviousSector.Text" xml:space="preserve"><value>Önceki Sektör</value></data>
-  <data name="Menu_Go_PreviousSector.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_Go_PreviousSector.AccessKey" xml:space="preserve"><value>B</value></data>
   <data name="Menu_Go_ToSector.Text" xml:space="preserve"><value>Sektöre Git...</value></data>
   <data name="Menu_Go_ToSector.AccessKey" xml:space="preserve"><value>Ö</value></data>
   <data name="Project_FileMissing" xml:space="preserve"><value>{0} projesi bulunamayan bir dosyaya başvuruyor: {1}</value></data>
@@ -6082,7 +6082,7 @@ Kaydedileceği yer: {1}
   <data name="Menu_Templates_ApplyHere.Text" xml:space="preserve"><value>Buradan şablon uygula...</value></data>
   <data name="Menu_Templates_ApplyHere.AccessKey" xml:space="preserve"><value>B</value></data>
   <data name="Menu_Templates_FollowType.Text" xml:space="preserve"><value>İmleçteki türü göster...</value></data>
-  <data name="Menu_Templates_FollowType.AccessKey" xml:space="preserve"><value>İ</value></data>
+  <data name="Menu_Templates_FollowType.AccessKey" xml:space="preserve"><value>L</value></data>
   <data name="Menu_Templates_ApplyKaitai.Text" xml:space="preserve"><value>Kaitai Struct uygula...</value></data>
   <data name="Menu_Templates_ApplyKaitai.AccessKey" xml:space="preserve"><value>K</value></data>
   <data name="Menu_Templates_FindCandidates.Text" xml:space="preserve"><value>Eşleşen şablonları bul</value></data>
@@ -6710,7 +6710,7 @@ Tür: {4}</value></data>
   <data name="Menu_Forensics_Carving_Run.Text" xml:space="preserve"><value>Dosyaları carving ile çıkar...</value></data>
   <data name="Menu_Forensics_Carving_Run.AccessKey" xml:space="preserve"><value>D</value></data>
   <data name="Menu_Forensics_Carving_Signatures.Text" xml:space="preserve"><value>İmzaları yönet...</value></data>
-  <data name="Menu_Forensics_Carving_Signatures.AccessKey" xml:space="preserve"><value>İ</value></data>
+  <data name="Menu_Forensics_Carving_Signatures.AccessKey" xml:space="preserve"><value>M</value></data>
   <data name="Menu_Forensics_Carving_Results.Text" xml:space="preserve"><value>Sonuçlar</value></data>
   <data name="Menu_Forensics_Carving_Results.AccessKey" xml:space="preserve"><value>S</value></data>
   <data name="Menu_Forensics_Report.Text" xml:space="preserve"><value>Rapor oluştur...</value></data>
@@ -8636,7 +8636,7 @@ Anahtarı değiştirmeyi seçmedikçe bağlantı kurulmaz.</value></data>
   <data name="Menu_Forensics_WriteBlock.Text" xml:space="preserve"><value>Yazma koruması modu</value></data>
   <data name="Menu_Forensics_WriteBlock.AccessKey" xml:space="preserve"><value>Y</value></data>
   <data name="Menu_Forensics_UsbWriteProtect.Text" xml:space="preserve"><value>İşletim sistemi USB yazma koruması</value></data>
-  <data name="Menu_Forensics_UsbWriteProtect.AccessKey" xml:space="preserve"><value>İ</value></data>
+  <data name="Menu_Forensics_UsbWriteProtect.AccessKey" xml:space="preserve"><value>L</value></data>
   <data name="Menu_Forensics_Device.Text" xml:space="preserve"><value>Aygıt</value></data>
   <data name="Menu_Forensics_Device.AccessKey" xml:space="preserve"><value>A</value></data>
   <data name="Menu_Forensics_Device_Hpa.Text" xml:space="preserve"><value>HPA / DCO denetle</value></data>
@@ -8879,7 +8879,7 @@ Anahtarı değiştirmeyi seçmedikçe bağlantı kurulmaz.</value></data>
   <data name="Menu_Forensics_Image.Text" xml:space="preserve"><value>İmaj</value></data>
   <data name="Menu_Forensics_Image.AccessKey" xml:space="preserve"><value>M</value></data>
   <data name="Menu_Forensics_ImageCreate.Text" xml:space="preserve"><value>İmaj oluştur...</value></data>
-  <data name="Menu_Forensics_ImageCreate.AccessKey" xml:space="preserve"><value>İ</value></data>
+  <data name="Menu_Forensics_ImageCreate.AccessKey" xml:space="preserve"><value>M</value></data>
   <data name="Menu_Forensics_ImageSkeleton.Text" xml:space="preserve"><value>İskelet imajı oluştur...</value></data>
   <data name="Menu_Forensics_ImageSkeleton.AccessKey" xml:space="preserve"><value>O</value></data>
   <data name="Menu_Forensics_ImageOpen.Text" xml:space="preserve"><value>İmajı aç...</value></data>
@@ -9647,7 +9647,7 @@ Anahtarı değiştirmeyi seçmedikçe bağlantı kurulmaz.</value></data>
   <data name="Cmd_forensics_fs_selectSlack" xml:space="preserve"><value>Slack alanını seç</value></data>
   <data name="CmdAlias_forensics_fs_selectSlack" xml:space="preserve"><value>slack seç ara carving slack select search carve</value></data>
   <data name="Menu_Forensics_FsSelectUnallocated.Text" xml:space="preserve"><value>Ayrılmamış alanı seç</value></data>
-  <data name="Menu_Forensics_FsSelectUnallocated.AccessKey" xml:space="preserve"><value>I</value></data>
+  <data name="Menu_Forensics_FsSelectUnallocated.AccessKey" xml:space="preserve"><value>Ş</value></data>
   <data name="Menu_Forensics_FsSelectSlack.Text" xml:space="preserve"><value>Slack alanını seç</value></data>
   <data name="Menu_Forensics_FsSelectSlack.AccessKey" xml:space="preserve"><value>C</value></data>
   <data name="Fs_SelectingUnallocated" xml:space="preserve"><value>Ayrılmamış alan seçiliyor</value></data>

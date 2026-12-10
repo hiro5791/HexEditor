@@ -804,7 +804,7 @@ BitLocker で暗号化した VHDX で、Windows 11 Pro でないと作れない 
 
 | 項目 | 内容 |
 | --- | --- |
-| 引数 | --ui-lang tr |
+| 引数 | --ui-lang tr {TD-SEQ-1M} |
 | 必要なもの | 追加の入力方式 |
 
 1. 準備ボタンが、前提の PowerShell のコマンドの代わりに、トルコ語の表示で HexEditor を起動する。
