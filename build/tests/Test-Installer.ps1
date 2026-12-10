@@ -387,6 +387,11 @@ Invoke-TestCase 'TC-PKG-08-04' 'no writes to HKLM' {
     Assert-True ($null -ne $procmon) "Process Monitor did not start: $procmonError"
     # Setup.exe (HexEditor-<ver>-<arch>-Setup.exe), Update.exe and HexEditor.exe (child processes have these names too).
     $recorded = Stop-ProcessMonitor $procmon $backing '(?i)^(HexEditor.*Setup\.exe|Setup\.exe|Update\.exe|HexEditor\.exe)$'
+    # The start probe saw not even its own reg.exe reads and the recording has no registry event of any process:
+    # Process Monitor does not work on this runner. That is not a result about HexEditor.
+    if ($recorded.Total -eq 0 -and -not $script:ProcmonRecording) {
+        Skip-TestCase 'Process Monitor recorded no event on this runner (not even the reg.exe reads of its start probe).'
+    }
     Assert-True ($recorded.Processes.Count -gt 0) 'no registry events of the installer processes were recorded'
     $writes = @($recorded.Writes | Where-Object { $_.Path -like 'HKLM\*' })
     Assert-True ($writes.Count -eq 0) ("writes to HKLM: " + (($writes | Select-Object -First 20 | ForEach-Object { "$($_.Process) $($_.Operation) $($_.Path) $($_.Result)" }) -join '; '))

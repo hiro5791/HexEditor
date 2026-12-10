@@ -3,6 +3,8 @@
 # Dot-source after TestCase.ps1:  . "$PSScriptRoot/ProcessMonitor.ps1"
 
 $script:ProcmonExe = $null
+# $false after Start-ProcessMonitor when its start probe saw no event (the driver records nothing on this machine).
+$script:ProcmonRecording = $false
 
 # Downloads Process Monitor into -Folder and returns the exe for this machine's architecture.
 function Get-ProcessMonitor([Parameter(Mandatory)][string]$Folder) {
@@ -23,7 +25,7 @@ function Get-ProcessMonitor([Parameter(Mandatory)][string]$Folder) {
 # stopped and started again once.
 function Start-ProcessMonitor([Parameter(Mandatory)][string]$Exe, [Parameter(Mandatory)][string]$BackingFile) {
     for ($try = 1; $try -le 2; $try++) {
-        if (Start-ProcessMonitorOnce $Exe $BackingFile) { return }
+        if (Start-ProcessMonitorOnce $Exe $BackingFile) { $script:ProcmonRecording = $true; return }
         if ($try -eq 1) {
             Write-Host 'Process Monitor: the backing file did not grow during the start probe; starting it again.'
             Start-Process $Exe -ArgumentList '/AcceptEula /Terminate' -Wait
@@ -33,6 +35,7 @@ function Start-ProcessMonitor([Parameter(Mandatory)][string]$Exe, [Parameter(Man
             }
         }
     }
+    $script:ProcmonRecording = $false
     Write-Host 'Process Monitor: the backing file did not grow during the start probe; continuing (the caller checks the recording).'
 }
 

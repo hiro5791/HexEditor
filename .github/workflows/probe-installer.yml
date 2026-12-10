@@ -35,29 +35,3 @@ jobs:
         shell: pwsh
         run: |
           Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter '*.log' -ErrorAction SilentlyContinue | Where-Object FullName -match 'velopack|HexEditor' | ForEach-Object { "==== $($_.FullName)"; Get-Content $_.FullName -Tail 80 }
-  procmon:
-    runs-on: windows-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - name: Process Monitor start
-        shell: powershell
-        run: |
-          . ./build/tests/TestCase.ps1
-          . ./build/tests/ProcessMonitor.ps1
-          $exe = Get-ProcessMonitor (Join-Path $env:RUNNER_TEMP 'procmon')
-          $b = Join-Path $env:RUNNER_TEMP 'probe.pml'
-          Start-Process $exe -ArgumentList "/AcceptEula /Quiet /Minimized /BackingFile `"$b`""
-          for ($i = 0; $i -lt 90; $i++) {
-            Start-Sleep 2
-            $len = if (Test-Path $b) { (Get-Item $b).Length } else { -1 }
-            & reg.exe query 'HKCU\Control Panel' /s | Out-Null
-            "t=$($i*2) size=$len procs=$(@(Get-Process Procmon* -ErrorAction SilentlyContinue | ForEach-Object { "$($_.Name):$($_.Id)" }) -join ',')"
-            if ($i -eq 5) { fltmc filters }
-          }
-          Start-Process $exe -ArgumentList '/AcceptEula /Terminate' -Wait
-          Start-Sleep 5
-          "final size: $((Get-Item $b).Length)"
-          $csv = Join-Path $env:RUNNER_TEMP 'probe.csv'
-          Start-Process $exe -ArgumentList "/AcceptEula /Quiet /OpenLog `"$b`" /SaveAs `"$csv`"" -Wait
-          "csv lines: $((Get-Content $csv).Count)"
