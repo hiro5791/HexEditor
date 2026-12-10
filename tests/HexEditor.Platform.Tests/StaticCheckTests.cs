@@ -156,7 +156,7 @@ public sealed partial class StaticCheckTests
         Assert.DoesNotContain("x-generate", manifest);
         Assert.Contains("ms-resource:AppDisplayName", manifest);
         Assert.Contains("ms-resource:AppDescription", manifest);
-        Assert.Contains("Name=\"HexEditor\"", manifest);
+        Assert.Contains("Name=\"9B6C9F60.TekuTekuHexEditor\"", manifest);
         Assert.DoesNotContain("Windows.Universal", manifest);
         Assert.DoesNotContain("allowElevation", manifest);
         foreach (string lang in new[] { "en", "ja" })
