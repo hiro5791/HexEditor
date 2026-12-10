@@ -87,6 +87,9 @@ function Get-DefaultApp([string]$Extension) {
     $sb = New-Object System.Text.StringBuilder $length
     $hr = [HexTest.Assoc]::AssocQueryStringW(0, 2, $Extension, 'open', $sb, [ref]$length)
     if ($hr -ne 0) { return '' }
+    # No default app: "Open with" (OpenWith.exe) is reported once the extension key exists (for example after
+    # HexEditor is added to its OpenWithProgids). Both mean the same and are returned as ''.
+    if ((Split-Path -Leaf $sb.ToString()) -ieq 'OpenWith.exe') { return '' }
     $sb.ToString()
 }
 $isoDefaultBefore = Get-DefaultApp '.iso'

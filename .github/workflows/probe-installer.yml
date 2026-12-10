@@ -22,8 +22,13 @@ jobs:
           path: installer
           run-id: 48553091015
           github-token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Installer tests
-        shell: ${{ matrix.shell }}
+      - name: Installer tests (Windows PowerShell)
+        if: matrix.shell == 'powershell'
+        shell: powershell
+        run: ./build/tests/Test-Installer.ps1 -Setup (Get-ChildItem installer -Recurse -Filter '*-Setup.exe' | Select-Object -First 1).FullName
+      - name: Installer tests (pwsh)
+        if: matrix.shell == 'pwsh'
+        shell: pwsh
         run: ./build/tests/Test-Installer.ps1 -Setup (Get-ChildItem installer -Recurse -Filter '*-Setup.exe' | Select-Object -First 1).FullName
       - name: Velopack logs
         if: always()
