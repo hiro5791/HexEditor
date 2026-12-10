@@ -309,7 +309,7 @@ Hossz: {2} ({3} bájt)</value></data>
   <data name="HexView_Char_Space" xml:space="preserve"><value>szóköz</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>nem nyomtatható karakter</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>{0} bájt törölve</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Gyors hexadecimális szerkesztő bármilyen méretű fájlokhoz és lemezekhez</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>A meglévő ablak nem válaszol, ezért egy új példányban nyílt meg.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>A beállítások nem lesznek mentve, mert az adatmappa nem írható.</value></data>

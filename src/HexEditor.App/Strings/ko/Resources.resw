@@ -309,7 +309,7 @@
   <data name="HexView_Char_Space" xml:space="preserve"><value>공백</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>인쇄할 수 없는 문자</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>{0}바이트 삭제됨</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>모든 크기의 파일과 디스크를 다루는 빠른 16진수 편집기</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>기존 창이 응답하지 않아 새 인스턴스에서 열었습니다.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>데이터 폴더에 쓸 수 없으므로 설정이 저장되지 않습니다.</value></data>

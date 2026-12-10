@@ -309,7 +309,7 @@ Uzunluk: {2} ({3} bayt)</value></data>
   <data name="HexView_Char_Space" xml:space="preserve"><value>boşluk</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>yazdırılamayan karakter</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>{0} bayt silindi</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Her boyutta dosya ve disk için hızlı bir hex düzenleyici</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Mevcut pencere yanıt vermediğinden bu, yeni bir örnekte açıldı.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Veri klasörüne yazılamadığından ayarlar kaydedilmeyecek.</value></data>

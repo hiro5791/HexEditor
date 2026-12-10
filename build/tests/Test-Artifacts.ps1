@@ -83,7 +83,7 @@ Invoke-TestCase 'PKG-03-4' 'MSIX version generated from HexVersion' {
             try { [xml]$manifest = $r.ReadToEnd() } finally { $r.Dispose() }
         } finally { $zip.Dispose() }
         Assert-True ($manifest.Package.Identity.Version -eq $expected) "$arch msix version $($manifest.Package.Identity.Version), expected $expected"
-        Assert-True ($manifest.Package.Identity.Name -eq 'HexEditor') "Identity Name is $($manifest.Package.Identity.Name)"
+        Assert-True ($manifest.Package.Identity.Name -eq '9B6C9F60.TekuTekuHexEditor') "Identity Name is $($manifest.Package.Identity.Name)"
     }
 }
 

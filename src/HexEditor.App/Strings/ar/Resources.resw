@@ -309,7 +309,7 @@
   <data name="HexView_Char_Space" xml:space="preserve"><value>مسافة</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>حرف غير قابل للطباعة</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>تم حذف {0} بايت</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>محرر ست عشري سريع للملفات والأقراص بأي حجم</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>النافذة الحالية لا تستجيب، لذا تم الفتح في مثيل جديد.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>لن يتم حفظ الإعدادات لأنه تتعذّر الكتابة في مجلد البيانات.</value></data>

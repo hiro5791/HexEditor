@@ -309,7 +309,7 @@
   <data name="HexView_Char_Space" xml:space="preserve"><value>κενό</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>μη εκτυπώσιμος χαρακτήρας</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>Διαγράφηκαν {0} byte</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Ένας γρήγορος δεκαεξαδικός επεξεργαστής για αρχεία και δίσκους οποιουδήποτε μεγέθους</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Το υπάρχον παράθυρο δεν αποκρίνεται, επομένως το άνοιγμα έγινε σε νέα παρουσία.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Οι ρυθμίσεις δεν θα αποθηκευτούν, επειδή δεν είναι δυνατή η εγγραφή στον φάκελο δεδομένων.</value></data>

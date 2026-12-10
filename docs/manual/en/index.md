@@ -72,3 +72,4 @@ New to HexEditor? Start with [Getting started](getting-started.md).
 - [Settings and keyboard shortcuts](settings.md)
 - [Accessibility](accessibility.md)
 - [Troubleshooting](troubleshooting.md)
+- [Privacy policy](privacy-policy.md)

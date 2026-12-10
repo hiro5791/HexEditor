@@ -72,3 +72,4 @@ HexEditor は Windows 向けのバイナリエディタです。どんなに大�
 - [設定とショートカット](settings.md)
 - [アクセシビリティ](accessibility.md)
 - [トラブルシューティング](troubleshooting.md)
+- [プライバシーポリシー](privacy-policy.md)

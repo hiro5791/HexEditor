@@ -309,7 +309,7 @@
   <data name="HexView_Char_Space" xml:space="preserve"><value>пробіл</value></data>
   <data name="HexView_Char_Unprintable" xml:space="preserve"><value>недрукований символ</value></data>
   <data name="HexView_Announce_Deleted" xml:space="preserve"><value>Видалено байтів: {0}</value></data>
-  <data name="AppDisplayName" xml:space="preserve"><value>HexEditor</value></data>
+  <data name="AppDisplayName" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
   <data name="AppDescription" xml:space="preserve"><value>Швидкий шістнадцятковий редактор для файлів і дисків будь-якого розміру</value></data>
   <data name="Startup_RedirectTimedOut" xml:space="preserve"><value>Наявне вікно не відповідає, тому файл відкрито в новому екземплярі.</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Параметри не буде збережено, оскільки запис у папку даних неможливий.</value></data>
