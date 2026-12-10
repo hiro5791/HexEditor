@@ -33,5 +33,16 @@ public sealed class MenuAccessKeyTests
                 .Select(g => $"{menu.Key}: '{g.Key}' is used by {string.Join(", ", g.Select(i => i["text"]!.GetValue<string>()))}"))
             .ToList();
         Assert.True(duplicates.Count == 0, $"{language}: duplicate access keys:\n" + string.Join("\n", duplicates));
+
+        // 3. トルコ語では I と İ を使わない (UI-03 の仕様 5)。WinUI はアクセスキーを言語に依存しない大文字・小文字の規則で比べるので、
+        //    ドット付きの i のキーが I に当たり、İ にはどのキーも当たらない (手動テスト TC-UI-03-05 で見つかった)。
+        if (language == "tr")
+        {
+            var dotted = items.Select(i => i!.AsObject())
+                .Where(i => i["accessKey"]?.GetValue<string>() is "I" or "İ" or "i" or "ı")
+                .Select(i => $"{i["path"]!.GetValue<string>()} ({i["accessKey"]!.GetValue<string>()})")
+                .ToList();
+            Assert.True(dotted.Count == 0, "tr: I / İ access keys:\n" + string.Join("\n", dotted));
+        }
     });
 }
