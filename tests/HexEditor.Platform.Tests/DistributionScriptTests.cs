@@ -242,6 +242,35 @@ public sealed partial class DistributionScriptTests : IDisposable
         Assert.Contains("PROCESSES=HexEditor-1.0.0-x64-Setup.exe,Update.exe", output);
     }
 
+    [Fact]
+    [Trait(TC, "TC-PKG-08-04")]
+    public void OnlyTheHklmValuesThatWindowsItselfKeepsAreNotCounted()
+    {
+        string[] paths =
+        [
+            @"HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-1-2-3-500\\Device\HarddiskVolume3\Users\u\AppData\Local\HexEditor\current\HexEditor.exe",
+            @"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\GlobalAssocChangedCounter",
+            @"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC2475",
+            @"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\StartPage\FavoritesRemovedChanges",
+            @"HKLM\SOFTWARE\Classes\.iso",
+            @"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\HexEditor.exe",
+            @"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\HexEditor",
+            @"HKLM\System\CurrentControlSet\Services\bam\Other",
+            @"HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\GlobalAssocChangedCounter\Sub",
+            @"HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Environment\Path",
+        ];
+        string list = string.Join(", ", paths.Select(p => "'" + p.Replace("'", "''", StringComparison.Ordinal) + "'"));
+        (int exit, string output) = RunPowerShell(
+            $". {Quote(RepoFile("build/tests/TestCase.ps1"))}; . {Quote(RepoFile("build/tests/ProcessMonitor.ps1"))}; " +
+            $"foreach ($p in @({list})) {{ 'MANAGED=' + (Test-WindowsManagedRegistryPath $p) }}");
+        Assert.True(exit == 0, output);
+        string[] results = [.. output.Split('\n').Select(l => l.Trim()).Where(l => l.StartsWith("MANAGED=", StringComparison.Ordinal))];
+        Assert.Equal(
+            ["MANAGED=True", "MANAGED=True", "MANAGED=True", "MANAGED=True",
+             "MANAGED=False", "MANAGED=False", "MANAGED=False", "MANAGED=False", "MANAGED=False", "MANAGED=False"],
+            results);
+    }
+
     // ---- アプリ側の補助 ----
 
     /// <summary>アプリがログに書く AppUserModelID (TC-PKG-12-03 が Test-Distributions.ps1 で比べる値) の取得。</summary>
