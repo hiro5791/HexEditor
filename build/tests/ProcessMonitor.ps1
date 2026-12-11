@@ -140,3 +140,24 @@ function Read-RegistryWrites([Parameter(Mandatory)][string]$Csv, [Parameter(Mand
     Write-Host "Process Monitor: registry events of $(@($processes) -join ', '); $($rows.Count) writes. (registry events of all processes: $total; CSV lines: $lines)"
     [pscustomobject]@{ Processes = @($processes); Writes = $rows.ToArray(); Total = $total }
 }
+
+# HKLM values that Windows itself keeps up to date while a process runs. Process Monitor puts the write on that
+# process, but the process's own code does not write them, and they are written for a standard user too:
+# - bam\State\UserSettings: the Background Activity Moderator records each program that runs.
+# - Explorer\GlobalAssocChangedCounter: SHChangeNotify(SHCNE_ASSOCCHANGED) after a change of the HKCU file types.
+# - Notifications\Data: the state of the Windows notification platform (WNF).
+# - Explorer\StartPage\Favorites*: the shell after a Start menu shortcut is added or removed.
+$script:WindowsManagedHklmPatterns = @(
+    '^HKLM\\System\\CurrentControlSet\\Services\\bam\\State\\UserSettings\\'
+    '^HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\GlobalAssocChangedCounter$'
+    '^HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Notifications\\Data\\[0-9A-F]+$'
+    '^HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\StartPage\\Favorites[A-Za-z]*$'
+)
+
+# True when the registry path is one of the HKLM values above (TC-PKG-08-04 does not count them).
+function Test-WindowsManagedRegistryPath([Parameter(Mandatory)][string]$Path) {
+    foreach ($pattern in $script:WindowsManagedHklmPatterns) {
+        if ($Path -match "(?i)$pattern") { return $true }
+    }
+    $false
+}

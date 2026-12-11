@@ -896,6 +896,13 @@
 
 **備考**: 書き込みの試みを数えるので、管理者のアカウントで書き込みが成功する場合も失敗にする。記録は TC-PKG-07-01〜TC-PKG-09-02 のインストール・アンインストールの全体で取る。手順 2 (更新) は、更新の機能 (PKG-18、フェーズ 1) ができるまで行わない。 Process Monitor が起動時の確認 (自分の `reg.exe` の読み取り) さえ記録できず、記録にどのプロセスのレジストリの操作もないときは、ランナーで記録できないものとして「Skipped」にし、理由をジョブの概要に出す。
 
+Windows 自身が管理する次の HKLM の値への書き込みは数えない。Process Monitor では書き込んだプロセスが Setup.exe などになるが、更新しているのは OS の部品である。数えなかった値はジョブの概要に出す。判定は `build/tests/ProcessMonitor.ps1` の `Test-WindowsManagedRegistryPath` で行う。
+
+- `HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\...` (BAM によるプログラムの実行記録)
+- `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\GlobalAssocChangedCounter` (HKCU の関連付けを変えたあとの `SHChangeNotify`)
+- `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\<16 進数>` (通知の状態)
+- `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\StartPage\Favorites...` (スタートメニューのショートカットの追加・削除の記録)
+
 ## PKG-09 アンインストール
 
 ### TC-PKG-09-01 既定の設定でアンインストールし、再インストールする

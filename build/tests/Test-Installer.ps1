@@ -16,7 +16,8 @@
                   PATH has %LocalAppData%\HexEditor\current\ once at its end and its other entries are unchanged
     TC-PKG-08-02  after the uninstallation: no key or value of ShellRegistration remains; the user PATH is as before
     TC-PKG-08-04  no writes to HKLM by Setup.exe, Update.exe and HexEditor.exe during all of the above
-                  (Process Monitor records from the first install to the last uninstall)
+                  (Process Monitor records from the first install to the last uninstall; the values that Windows
+                  itself keeps, see Test-WindowsManagedRegistryPath in ProcessMonitor.ps1, are not counted)
     TC-UI-54-01   the classic context menu "Open with HexEditor" is registered in HKCU with the app icon
     TC-UI-54-04   three files opened with the menu end up in one process (the tabs are checked with a test build)
     TC-UI-55-02   signed (HEX_SIGNING_ENABLED): the sparse package is registered and the new context menu has "Open with HexEditor"
@@ -393,7 +394,12 @@ Invoke-TestCase 'TC-PKG-08-04' 'no writes to HKLM' {
         Skip-TestCase 'Process Monitor recorded no event on this runner (not even the reg.exe reads of its start probe).'
     }
     Assert-True ($recorded.Processes.Count -gt 0) 'no registry events of the installer processes were recorded'
-    $writes = @($recorded.Writes | Where-Object { $_.Path -like 'HKLM\*' })
+    # Values that Windows itself keeps (see Test-WindowsManagedRegistryPath) are not writes of HexEditor.
+    $writes = @($recorded.Writes | Where-Object { $_.Path -like 'HKLM\*' -and -not (Test-WindowsManagedRegistryPath $_.Path) })
+    $windows = @($recorded.Writes | Where-Object { $_.Path -like 'HKLM\*' -and (Test-WindowsManagedRegistryPath $_.Path) })
+    if ($windows.Count -gt 0) {
+        Add-TestNote ("TC-PKG-08-04: not counted, kept by Windows: " + (($windows | ForEach-Object { $_.Path -replace '\\UserSettings\\.*$', '\UserSettings\...' } | Sort-Object -Unique) -join '; '))
+    }
     Assert-True ($writes.Count -eq 0) ("writes to HKLM: " + (($writes | Select-Object -First 20 | ForEach-Object { "$($_.Process) $($_.Operation) $($_.Path) $($_.Result)" }) -join '; '))
     Add-TestNote 'TC-PKG-08-04: the update step is not run (the updater, PKG-18, is phase 1).'
 }
