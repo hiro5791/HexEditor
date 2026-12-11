@@ -167,6 +167,27 @@ public sealed partial class StaticCheckTests
         }
     }
 
+    /// <summary>Store はヘッドレス アプリ (AppListEntry="none" の Application) を受け付けない (PKG-03 の仕様 5)。</summary>
+    [Fact]
+    [Trait(TC, "TC-PKG-03-05")]
+    public void ManifestHasOneApplicationThatCarriesBothExecutionAliases()
+    {
+        var manifest = System.Xml.Linq.XDocument.Load(RepoFile("src/HexEditor.App/Package.appxmanifest"));
+        var all = manifest.Descendants().ToList();
+        var application = Assert.Single(all, e => e.Name.LocalName == "Application");
+        Assert.DoesNotContain(all, e => e.Attributes().Any(a => a.Name.LocalName == "AppListEntry"));
+
+        string? ExtensionExecutable(string alias) => application.Descendants()
+            .Single(e => e.Name.LocalName == "ExecutionAlias" && (string?)e.Attribute("Alias") == alias)
+            .Ancestors().First(e => e.Name.LocalName == "Extension").Attribute("Executable")?.Value;
+
+        Assert.Null(ExtensionExecutable("hexeditor.exe"));
+        Assert.Equal("hexed.exe", ExtensionExecutable("hexed.exe"));
+        var hexedAlias = application.Descendants().Single(e => e.Name.LocalName == "AppExecutionAlias"
+            && e.Descendants().Any(a => (string?)a.Attribute("Alias") == "hexed.exe"));
+        Assert.Equal("console", hexedAlias.Attributes().Single(a => a.Name.LocalName == "Subsystem").Value);
+    }
+
     [Fact]
     public void PowerShellScriptsAreAscii()
     {

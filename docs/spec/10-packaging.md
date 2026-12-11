@@ -108,6 +108,7 @@
 2. 機能 (`Capabilities`): `runFullTrust`。`allowElevation` は宣言しない (MSIX 版は Store でだけ配り、管理者権限の補助プロセスを同梱しないため。管理者権限が必要な操作は、利用者がアプリ全体を管理者として実行して使う。PKG-04、PKG-14)。
 3. `Resources` に 23 言語 (00-overview.md 5.1 のフォルダ名) をすべて列挙する。表示名・説明はパッケージのリソース (`resources.pri`) で言語ごとに持つ。
 4. マニフェストの版 (`Identity Version`) は PKG-28 の対応表で SemVer から作る。手で書かない。
+5. `Application` は本体の 1 つだけにする。`hexed.exe` の実行エイリアスは、本体の `Application` の拡張に `Executable="hexed.exe"` を付けて宣言する (Windows Terminal の `wt.exe` と同じ形)。`AppListEntry="none"` の `Application` (ヘッドレス アプリ) は、Microsoft Store が特別な許可 (`HeadlessAppBypass`) なしでは受け付けないため使わない。
 
 **画面**: なし。
 
@@ -121,6 +122,7 @@
 - [ ] MSIX 版のインストール後、コマンドプロンプトで `hexeditor.exe file.bin` を実行すると開く。
 - [ ] MSIX 版のインストール後、コマンドプロンプトで `hexed hash file.bin` を実行すると、同じコンソールに結果が出て終了コードが返る。
 - [ ] ドイツ語の Windows で、スタートメニューの説明がドイツ語で表示される (訳がある場合)。
+- [ ] マニフェストの `Application` は 1 つだけで、`AppListEntry="none"` を使わず、`hexed.exe` と `hexeditor.exe` の実行エイリアスがその中にある。
 
 ### PKG-04 Microsoft Store での配布
 

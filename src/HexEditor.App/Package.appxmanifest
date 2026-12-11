@@ -129,27 +129,13 @@
             <uap5:ExecutionAlias Alias="hexeditor.exe" />
           </uap5:AppExecutionAlias>
         </uap5:Extension>
-      </Extensions>
-    </Application>
-    <!--
-      コマンドライン hexed.exe (08 の AUTO-36、PKG-03 の仕様 1)。コンソール用の小さな実行ファイルで、App Execution Alias で
-      どのフォルダからでも `hexed` で呼べる。アプリの一覧には出さない。hexed.exe とその DLL は HexEditor.exe と同じパッケージのフォルダに置き
-      (HexEditor.App.csproj の HexCliDir)、HexEditor.exe を起動して `open` を渡す。
-    -->
-    <Application
-      Id="Hexed"
-      Executable="hexed.exe"
-      EntryPoint="Windows.FullTrustApplication"
-      desktop4:Subsystem="console"
-      desktop4:SupportsMultipleInstances="true">
-      <uap:VisualElements
-        DisplayName="ms-resource:AppDisplayName"
-        Description="ms-resource:AppDescription"
-        BackgroundColor="transparent"
-        Square150x150Logo="Assets\Square150x150Logo.png"
-        Square44x44Logo="Assets\Square44x44Logo.png"
-        AppListEntry="none" />
-      <Extensions>
+        <!--
+          コマンドライン hexed.exe (08 の AUTO-36、PKG-03 の仕様 1)。コンソール用の小さな実行ファイルで、App Execution Alias で
+          どのフォルダからでも `hexed` で呼べる。hexed.exe とその DLL は HexEditor.exe と同じパッケージのフォルダに置き
+          (HexEditor.App.csproj の HexCliDir)、HexEditor.exe を起動して `open` を渡す。
+          AppListEntry="none" の 2 つめの Application にしない (Store が「ヘッドレス アプリ」として受け付けないため。PKG-03 の仕様 5)。
+          Windows Terminal の wt.exe と同じく、本体の Application の拡張で別の実行ファイルを指す。
+        -->
         <uap5:Extension Category="windows.appExecutionAlias" Executable="hexed.exe" EntryPoint="Windows.FullTrustApplication">
           <uap5:AppExecutionAlias desktop4:Subsystem="console">
             <uap5:ExecutionAlias Alias="hexed.exe" />
