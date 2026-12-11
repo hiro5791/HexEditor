@@ -177,12 +177,11 @@ public sealed partial class StaticCheckTests
         var application = Assert.Single(all, e => e.Name.LocalName == "Application");
         Assert.DoesNotContain(all, e => e.Attributes().Any(a => a.Name.LocalName == "AppListEntry"));
 
-        string? ExtensionExecutable(string alias) => application.Descendants()
-            .Single(e => e.Name.LocalName == "ExecutionAlias" && (string?)e.Attribute("Alias") == alias)
-            .Ancestors().First(e => e.Name.LocalName == "Extension").Attribute("Executable")?.Value;
-
-        Assert.Null(ExtensionExecutable("hexeditor.exe"));
-        Assert.Equal("hexed.exe", ExtensionExecutable("hexed.exe"));
+        // 実行エイリアスの拡張は 1 つの Application に 1 つだけ置ける。hexeditor.exe はテスト用のビルドだけ (HexEditor.App.csproj が足す)。
+        var aliases = application.Descendants().Where(e => e.Name.LocalName == "ExecutionAlias").ToList();
+        var alias = Assert.Single(aliases);
+        Assert.Equal("hexed.exe", (string?)alias.Attribute("Alias"));
+        Assert.Equal("hexed.exe", alias.Ancestors().First(e => e.Name.LocalName == "Extension").Attribute("Executable")?.Value);
         var hexedAlias = application.Descendants().Single(e => e.Name.LocalName == "AppExecutionAlias"
             && e.Descendants().Any(a => (string?)a.Attribute("Alias") == "hexed.exe"));
         Assert.Equal("console", hexedAlias.Attributes().Single(a => a.Name.LocalName == "Subsystem").Value);

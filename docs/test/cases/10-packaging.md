@@ -201,7 +201,7 @@
 - 手順 1 で HexEditor が起動し、TD-SEQ-1M (`seq.bin`) のタブが開く。
 - 手順 2 で、既定のアプリはインストール前と同じで、候補に HexEditor がある。
 
-### TC-PKG-03-02 hexeditor.exe の実行エイリアス
+### TC-PKG-03-02 hexed でファイルを開く
 
 | 項目 | 内容 |
 | --- | --- |
@@ -216,12 +216,14 @@
 
 **手順**:
 
-1. 新しいコマンドプロンプトを `C:\work` で開き、`hexeditor.exe file.bin` を実行する。
-2. HexEditor のウィンドウとタブを取得する。
+1. 新しいコマンドプロンプトを `C:\work` で開き、`hexed file.bin` を実行する。
+2. パッケージの中の HexEditor.exe のプロセスと、そのウィンドウのタイトルを取得する。
 
 **期待結果**:
 
-- HexEditor が起動し、`C:\work\file.bin` のタブが開く。
+- パッケージの中の HexEditor が起動し、ウィンドウのタイトルに `file.bin` が含まれる。
+
+**備考**: MSIX 版には `hexeditor.exe` の実行エイリアスがない (PKG-03 の仕様 5)。`hexed` はテスト用の引数を GUI に渡さないため、テストの命令の通り道は使わず、ウィンドウのタイトルで確かめる。
 
 ### TC-PKG-03-03 hexed の実行エイリアスとコンソールの出力
 
@@ -288,10 +290,10 @@
 
 **期待結果**:
 
-- `Application` は 1 つだけで、どの要素にも `AppListEntry="none"` がない。
-- その `Application` の中に、`hexeditor.exe` の実行エイリアスと、`Executable="hexed.exe"` の拡張の中の `hexed.exe` の実行エイリアス (`Subsystem="console"`) がある。
+- `Application` は 1 つだけで、どの要素にも `AppListEntry` がない。
+- その `Application` の中に、`Executable="hexed.exe"` の拡張の中の `hexed.exe` の実行エイリアス (`Subsystem="console"`) があり、`hexeditor.exe` の実行エイリアスはない。
 
-**備考**: Partner Center は `AppListEntry="none"` の `Application` を「ヘッドレス アプリ」として拒む (v0.1.0 の申請で見つかった)。
+**備考**: Partner Center は `AppListEntry="none"` の `Application` を「ヘッドレス アプリ」として拒む (v0.1.0 の申請で見つかった)。実行エイリアスの拡張は 1 つの `Application` に 1 つしか置けない (MakeAppx が拒む)。配布する MSIX そのもの (リリースのビルド) も、`build/tests/Test-Artifacts.ps1` の PKG-03-5 で同じことを確かめる。
 
 ## PKG-04 Microsoft Store での配布
 
