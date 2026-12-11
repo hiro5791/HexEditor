@@ -5,7 +5,7 @@
 .DESCRIPTION
     TC-PKG-03-01  file type associations: proj.hexproj opens HexEditor of the package; the default app of .iso is
                   unchanged and HexEditor is among its "Open with" handlers (SHAssocEnumHandlers)
-    TC-PKG-03-02  hexeditor.exe (execution alias) in a new command prompt opens the file of the current folder
+    TC-PKG-03-02  hexed file.bin (execution alias) in a new command prompt opens the file of the current folder in HexEditor
     TC-PKG-03-03  hexed (execution alias) in a new command prompt prints the SHA-256 of file.bin to the same console
                   and exits with 0
     TC-PKG-03-04  resources.pri has the 23 languages; with German as the user's language the Start menu
@@ -134,19 +134,28 @@ Invoke-TestCase 'TC-UI-55-04' 'exceptions in the COM server do not crash Explore
     }
 }
 
-Invoke-TestCase 'TC-PKG-03-02' 'hexeditor.exe execution alias' {
+Invoke-TestCase 'TC-PKG-03-02' 'hexed file.bin opens the file in HexEditor of the package' {
     $work = 'C:\work'
     New-Item -ItemType Directory -Force $work | Out-Null
     [void](Copy-TestData $TestDataDir 'TD-SEQ-1M' (Join-Path $work 'file.bin'))
-    # 1. A new command prompt in C:\work runs "hexeditor.exe file.bin" (the test arguments come after the alias).
-    $app = Start-TestApp -Exe $env:ComSpec -Prefix '/c', 'hexeditor.exe' -Arguments 'file.bin' -WorkingDirectory $work -ImageFolder $package.InstallLocation
+    # The package has no execution alias hexeditor.exe (PKG-03 spec 5), and hexed does not pass the test arguments to the GUI.
+    # The test starts HexEditor with its test channel through the alias of the test build first (TestLauncher), then
+    # "hexed file.bin" hands the file to that running instance (single instance, PKG-11).
+    $app = Start-TestApp -Exe (Get-MsixAlias) -ImageFolder $package.InstallLocation
     try {
-        # 2. The window and its tab.
-        Wait-Until { $null -ne (Get-TestState $app).document } 30 'the tab of file.bin'
-        $state = Get-TestState $app
-        Write-Host "Process: $($app.Process.Path); tab: $($state.document.path)"
-        Assert-True ($state.document.path -ieq (Join-Path $work 'file.bin')) "the tab is $($state.document.path)"
-        Assert-True ($app.Process.Path -like "$($package.InstallLocation)*") "the alias started $($app.Process.Path)"
+        # 1. A new command prompt in C:\work runs "hexed file.bin".
+        $info = New-Object System.Diagnostics.ProcessStartInfo $env:ComSpec
+        $info.Arguments = '/c hexed file.bin & exit /b %ERRORLEVEL%'
+        $info.WorkingDirectory = $work
+        $info.UseShellExecute = $false
+        $info.CreateNoWindow = $true
+        $process = [System.Diagnostics.Process]::Start($info)
+        Assert-True ($process.WaitForExit(60000)) 'hexed file.bin did not exit'
+        Assert-True ($process.ExitCode -eq 0) "hexed file.bin exit code $($process.ExitCode)"
+        # 2. The tab of the running HexEditor of the package.
+        Wait-Until { (Get-TestState $app).document.path -ieq (Join-Path $work 'file.bin') } 30 'the tab of file.bin'
+        Write-Host "Process: $($app.Process.Path); tab: $((Get-TestState $app).document.path)"
+        Assert-True ($app.Process.Path -like "$($package.InstallLocation)*") "the app is $($app.Process.Path)"
     } finally { Stop-TestApp $app }
 }
 

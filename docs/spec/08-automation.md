@@ -1538,7 +1538,7 @@ await app.commands.execute("edit.fill", { range: "sel", pattern: "00" });
 
      | 配布形態 | `hexed` の呼び出し方 |
      | --- | --- |
-     | MSIX | App Execution Alias で `hexed.exe` と `hexeditor.exe` を登録する。どのフォルダからでも `hexed` で呼べる |
+     | MSIX | App Execution Alias で `hexed.exe` を登録する。どのフォルダからでも `hexed` で呼べる (`hexeditor.exe` のエイリアスはない。10 の PKG-03 の仕様 5) |
      | インストーラ | インストール時にユーザーの PATH にアプリのフォルダを追加する (既定: 追加する。設定画面で外せる)。`hexed` で呼べる |
      | ポータブル | PATH は変えない。`<展開したフォルダ>\hexed.exe` をフルパスで呼ぶか、利用者が自分で PATH に追加する。`README.txt` に書く |
 

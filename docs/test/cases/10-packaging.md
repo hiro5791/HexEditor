@@ -201,7 +201,7 @@
 - 手順 1 で HexEditor が起動し、TD-SEQ-1M (`seq.bin`) のタブが開く。
 - 手順 2 で、既定のアプリはインストール前と同じで、候補に HexEditor がある。
 
-### TC-PKG-03-02 hexeditor.exe の実行エイリアス
+### TC-PKG-03-02 hexed でファイルを開く
 
 | 項目 | 内容 |
 | --- | --- |
@@ -216,12 +216,14 @@
 
 **手順**:
 
-1. 新しいコマンドプロンプトを `C:\work` で開き、`hexeditor.exe file.bin` を実行する。
-2. HexEditor のウィンドウとタブを取得する。
+1. 新しいコマンドプロンプトを `C:\work` で開き、`hexed file.bin` を実行する。
+2. パッケージの中の HexEditor.exe のプロセスと、そのウィンドウのタイトルを取得する。
 
 **期待結果**:
 
-- HexEditor が起動し、`C:\work\file.bin` のタブが開く。
+- パッケージの中の HexEditor が起動し、ウィンドウのタイトルに `file.bin` が含まれる。
+
+**備考**: MSIX 版には `hexeditor.exe` の実行エイリアスがない (PKG-03 の仕様 5)。`hexed` はテスト用の引数を GUI に渡さないため、テストの命令の通り道は使わず、ウィンドウのタイトルで確かめる。
 
 ### TC-PKG-03-03 hexed の実行エイリアスとコンソールの出力
 
@@ -270,6 +272,28 @@
 - 手順 2 の説明が、手順 1 の `de` の説明と一致する (訳がない場合は英語の説明と一致する)。
 
 **備考**: ランナーの表示言語は変えない (言語パックのインストールとサインインのし直しが要るため)。パッケージのリソース (MRT) は利用者の言語の一覧で選ばれるので、一覧の先頭を de-DE にして、新しいプロセスで説明を取得する。スタートメニューの画面そのものの表示は確かめない。
+
+### TC-PKG-03-05 Store が受け付けるアプリの宣言
+
+| 項目 | 内容 |
+| --- | --- |
+| 確認する基準 | PKG-03 の受け入れ基準 5 |
+| 種別 | 自動: 単体 |
+| 優先度 | 高 |
+| フェーズ | 1 |
+| テストデータ | なし |
+| 環境 | なし (リポジトリの `Package.appxmanifest` を読む) |
+
+**手順**:
+
+1. `src/HexEditor.App/Package.appxmanifest` を XML として読み、`Application` 要素と `ExecutionAlias` 要素を取得する。
+
+**期待結果**:
+
+- `Application` は 1 つだけで、どの要素にも `AppListEntry` がない。
+- その `Application` の中に、`Executable="hexed.exe"` の拡張の中の `hexed.exe` の実行エイリアス (`Subsystem="console"`) があり、`hexeditor.exe` の実行エイリアスはない。
+
+**備考**: Partner Center は `AppListEntry="none"` の `Application` を「ヘッドレス アプリ」として拒む (v0.1.0 の申請で見つかった)。実行エイリアスの拡張は 1 つの `Application` に 1 つしか置けない (MakeAppx が拒む)。配布する MSIX そのもの (リリースのビルド) も、`build/tests/Test-Artifacts.ps1` の PKG-03-5 で同じことを確かめる。
 
 ## PKG-04 Microsoft Store での配布
 

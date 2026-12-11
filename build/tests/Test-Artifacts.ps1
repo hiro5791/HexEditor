@@ -117,7 +117,7 @@ Invoke-TestCase 'TC-AUTO-03-01' 'no Roslyn (C# script component) in the distribu
     }
 }
 
-Invoke-TestCase 'PKG-03-5' 'MSIX: hexed.exe is packaged and declared as an App Execution Alias (console)' {
+Invoke-TestCase 'PKG-03-5' 'MSIX: hexed.exe is packaged and declared as an App Execution Alias (console) of the only application' {
     foreach ($arch in 'x64', 'arm64') {
         $path = Join-Path $ArtifactsDir "Msix/$arch/HexEditor-$Version-$arch.msix"
         $zip = [System.IO.Compression.ZipFile]::OpenRead($path)
@@ -132,7 +132,12 @@ Invoke-TestCase 'PKG-03-5' 'MSIX: hexed.exe is packaged and declared as an App E
         [xml]$manifest = $text
         $aliases = @($manifest.SelectNodes("//*[local-name()='ExecutionAlias']") | ForEach-Object { $_.GetAttribute('Alias') })
         Assert-True ($aliases -contains 'hexed.exe') "$arch msix has no alias hexed.exe ($($aliases -join ', '))"
-        Assert-True ($aliases -contains 'hexeditor.exe') "$arch msix has no alias hexeditor.exe ($($aliases -join ', '))"
+        # The Store accepts only one Application without AppListEntry="none" (no headless app), and an Application can have
+        # only one execution alias extension: hexeditor.exe is not declared in the release build (PKG-03 spec 5).
+        $applications = @($manifest.SelectNodes("//*[local-name()='Application']"))
+        Assert-True ($applications.Count -eq 1) "$arch msix has $($applications.Count) applications"
+        Assert-True ($text -notmatch 'AppListEntry=') "$arch msix declares AppListEntry (a headless app)"
+        Assert-True ($aliases -notcontains 'hexeditor.exe') "$arch msix declares the alias hexeditor.exe (only test builds have it)"
         Assert-True ($text -match 'Subsystem="console"') "$arch msix does not declare the console subsystem for hexed.exe"
     }
 }

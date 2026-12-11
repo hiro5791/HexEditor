@@ -115,6 +115,27 @@
   <Target Name="HexGenerateAppxManifest" BeforeTargets="PrepareForBuild;_ValidatePresenceOfAppxManifestItems"
           Condition="'$(WindowsPackageType)' == 'MSIX'">
     <Copy SourceFiles="Package.appxmanifest" DestinationFiles="@(AppxManifest)" SkipUnchangedFiles="false" />
+    <!--
+      テスト用のビルド (HexTestHooks) だけ、テストの起動に使う実行エイリアス hexeditor.exe を、アプリの一覧に出ない 2 つ目の Application に足す
+      (テストは引数を付けてパッケージのアプリを起動する。PKG-03 の仕様 5)。Store に出すビルドには入れない (Store はヘッドレス アプリを受け付けない)。
+    -->
+    <PropertyGroup Condition="'$(HexTestHooks)' == 'true'">
+      <HexGeneratedManifest>$([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', '$(BaseIntermediateOutputPath)manifest', '$(Configuration)', '$(Platform)', 'Package.appxmanifest'))</HexGeneratedManifest>
+      <HexTestLauncherXml><![CDATA[    <Application Id="TestLauncher" Executable="$targetnametoken$.exe" EntryPoint="$targetentrypoint$">
+      <uap:VisualElements DisplayName="ms-resource:AppDisplayName" Description="ms-resource:AppDescription" BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" AppListEntry="none" />
+      <Extensions>
+        <uap5:Extension Category="windows.appExecutionAlias">
+          <uap5:AppExecutionAlias>
+            <uap5:ExecutionAlias Alias="hexeditor.exe" />
+          </uap5:AppExecutionAlias>
+        </uap5:Extension>
+      </Extensions>
+    </Application>
+  </Applications>]]></HexTestLauncherXml>
+    </PropertyGroup>
+    <WriteLinesToFile Condition="'$(HexTestHooks)' == 'true'" File="@(AppxManifest)" Overwrite="true" Encoding="utf-8"
+                      Lines="$([MSBuild]::Escape($([System.IO.File]::ReadAllText('$(HexGeneratedManifest)').Replace('  &lt;/Applications&gt;', '$(HexTestLauncherXml)'))))" />
     <XmlPoke XmlInputPath="@(AppxManifest)" Query="/m:Package/m:Identity/@Version" Value="$(HexMsixVersion)"
              Namespaces="&lt;Namespace Prefix='m' Uri='http://schemas.microsoft.com/appx/manifest/foundation/windows10' /&gt;" />
   </Target>
@@ -134,7 +155,7 @@
   </Target>
 
   <!--
-    コマンドライン hexed.exe (08 の AUTO-36)。MSIX 版はマニフェストの 2 つ目の Application (App Execution Alias hexed.exe) が指すため、
+    コマンドライン hexed.exe (08 の AUTO-36)。MSIX 版はマニフェストの Application の App Execution Alias hexed.exe が指すため、
     hexed.exe とその 3 つのファイルをパッケージに入れる。build/publish.ps1 が HexEditor.Cli を発行して HexCliDir で渡す。
     .NET の実行環境は HexEditor.exe のものを使う (補助プロセスと同じ。同じバージョンで自己完結型に発行する)。
   -->

@@ -65,5 +65,5 @@ function Uninstall-TestMsix {
     foreach ($p in @(Get-AppxPackage -Name 9B6C9F60.TekuTekuHexEditor)) { Remove-AppxPackage -Package $p.PackageFullName }
 }
 
-# The execution alias of the MSIX version (PKG-03): %LocalAppData%\Microsoft\WindowsApps\hexeditor.exe.
+# The execution alias hexeditor.exe of the MSIX test build (only test builds declare it, PKG-03 spec 5).
 function Get-MsixAlias { Join-Path $env:LOCALAPPDATA 'Microsoft\WindowsApps\hexeditor.exe' }

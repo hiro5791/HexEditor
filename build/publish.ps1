@@ -323,7 +323,7 @@ switch ($Distro) {
         }
         # Store-only and unsigned: the Store signs it on submission (PKG-02, PKG-04).
         $msixExtra = @(if ($shellExtension) { "-p:HexShellExtensionDir=$shellExtension" })
-        # hexed.exe (AUTO-36): the manifest declares it as the second application with the execution alias hexed.exe.
+        # hexed.exe (AUTO-36): the manifest declares the execution alias hexed.exe in the extensions of the only application (PKG-03 spec 5).
         Build-Cli | Out-Null
         $msixExtra += "-p:HexCliDir=$script:CliDir"
         $applierDir = Build-PatchApplier

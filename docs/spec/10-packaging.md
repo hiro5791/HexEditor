@@ -102,12 +102,14 @@
    | `uap:FileTypeAssociation` (`Name="hexeditor.binary"`) | `.bin`、`.dat`、`.img`、`.rom`、`.dmp`、`.raw`、`.iso`。「プログラムから開く」の候補 (09 の UI-56) |
    | `desktop4:FileExplorerContextMenus` + `desktop5:ItemType Type="*"` | 「TekuTeku Hex Editor で開く」の `IExplorerCommand` (09 の UI-55) |
    | `com:Extension` (`com:SurrogateServer`) | 上記の `IExplorerCommand` の COM クラス |
-   | `uap5:AppExecutionAlias` | `hexed.exe` (コンソール用の CLI、08 の AUTO-36。`desktop:Subsystem="console"`) と `hexeditor.exe` (GUI 本体)。どのフォルダからでもコマンドラインで呼べるようにする |
+   | `uap5:AppExecutionAlias` | `hexed.exe` (コンソール用の CLI、08 の AUTO-36。`desktop4:Subsystem="console"`)。どのフォルダからでもコマンドラインで呼べるようにする。GUI 本体は `hexed ファイル` で開く (仕様 5) |
    | `uap:VisualElements` | アイコン、表示名 (言語ごとのリソース)、背景色は透明 |
 
 2. 機能 (`Capabilities`): `runFullTrust`。`allowElevation` は宣言しない (MSIX 版は Store でだけ配り、管理者権限の補助プロセスを同梱しないため。管理者権限が必要な操作は、利用者がアプリ全体を管理者として実行して使う。PKG-04、PKG-14)。
 3. `Resources` に 23 言語 (00-overview.md 5.1 のフォルダ名) をすべて列挙する。表示名・説明はパッケージのリソース (`resources.pri`) で言語ごとに持つ。
 4. マニフェストの版 (`Identity Version`) は PKG-28 の対応表で SemVer から作る。手で書かない。
+5. `Application` は本体の 1 つだけにする。`hexed.exe` の実行エイリアスは、本体の `Application` の拡張に `Executable="hexed.exe"` を付けて宣言する (Windows Terminal の `wt.exe` と同じ形)。`AppListEntry="none"` の `Application` (ヘッドレス アプリ) は、Microsoft Store が特別な許可 (`HeadlessAppBypass`) なしでは受け付けないため使わない。実行エイリアスの拡張は 1 つの `Application` に 1 つしか置けないため、GUI 本体の `hexeditor.exe` のエイリアスは置かない (コマンドラインからは `hexed ファイル` で開く)。
+   - テスト用のビルド (`-p:HexTestHooks=true`) だけは、テストが引数を付けてアプリを起動するために、`hexeditor.exe` のエイリアスを持つ `AppListEntry="none"` の `Application` (`TestLauncher`) を足す (`HexEditor.App.csproj` がマニフェストを作るときに足す)。テスト用のビルドは Store に出さない。
 
 **画面**: なし。
 
@@ -118,9 +120,10 @@
 **受け入れ基準**:
 
 - [ ] MSIX 版のインストール後、`.hexproj` が HexEditor に関連付けられ、`.iso` の「プログラムから開く」に HexEditor が出る。
-- [ ] MSIX 版のインストール後、コマンドプロンプトで `hexeditor.exe file.bin` を実行すると開く。
+- [ ] MSIX 版のインストール後、コマンドプロンプトで `hexed file.bin` を実行すると HexEditor で開く。
 - [ ] MSIX 版のインストール後、コマンドプロンプトで `hexed hash file.bin` を実行すると、同じコンソールに結果が出て終了コードが返る。
 - [ ] ドイツ語の Windows で、スタートメニューの説明がドイツ語で表示される (訳がある場合)。
+- [ ] 配布する MSIX のマニフェストの `Application` は 1 つだけで、`AppListEntry="none"` を使わず、`hexed.exe` の実行エイリアスがその中にあり、`hexeditor.exe` の実行エイリアスはない。
 
 ### PKG-04 Microsoft Store での配布
 
@@ -1222,7 +1225,7 @@
 2. 取り込みは 09 の UI-25 のインポートと同じ処理 (設定、キー割り当て、配色。区分ごとに選べる) で、元のフォルダは変更しない。最近使ったファイルとドキュメントの付随データも、選べば取り込む。
 3. 同じ PC に複数の配布形態があってもよい。データ・単一インスタンスのキー (PKG-11)・自動更新はそれぞれ独立する。
 4. 右クリックメニューとファイル関連付けは、複数の配布形態が登録すると重複して表示される。設定画面「Explorer 連携」で、他の配布形態の登録があることを示す (09 の UI-54)。
-5. MSIX 版とインストーラ版の両方がある場合、`hexeditor.exe` / `hexed.exe` の実行エイリアス (MSIX) と App Paths・ユーザーの PATH (インストーラ) のどちらが使われるかは Windows の規則に従う。ドキュメントに注意を書く。
+5. MSIX 版とインストーラ版の両方がある場合、`hexed.exe` の実行エイリアス (MSIX) と App Paths・ユーザーの PATH (インストーラ) のどちらが使われるかは Windows の規則に従う。ドキュメントに注意を書く。
 
 **画面**: スタートページ、設定画面「詳細」。
 
