@@ -4634,6 +4634,8 @@ Szczegóły zapisano w:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Koniec (włącznie)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Typ</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Wyłączone</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Włączone</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Krok</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Rozmiar typu</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Przedziały</value></data>

@@ -4635,6 +4635,8 @@ Podrobnosti byly zapsány do:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Konec (včetně)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Typ</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Vypnuto</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Zapnuto</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Krok</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Velikost typu</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Třídy</value></data>

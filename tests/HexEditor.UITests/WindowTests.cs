@@ -449,6 +449,30 @@ public sealed partial class WindowTests
         Assert.True(result["afterIsCurrentView"]!.GetValue<bool>(), result.ToJsonString());
     });
 
+    /// <summary>
+    /// 非アクティブのタイトルは、設定のテーマの薄い色になる (不具合: OS のテーマの色を使い、OS がライトで設定がダークのとき、
+    /// ダークの背景に黒に近い色で出てほとんど読めなかった)。ダークとライトの両方を起動するので、OS のテーマがどちらでも、
+    /// 設定のテーマと OS のテーマが違う場合を必ず含む。
+    /// </summary>
+    [Theory]
+    [Trait(UiTest.TC, "TC-UI-02-10")]
+    [InlineData("dark", "#5DFFFFFF", "#FFFFFFFF")]
+    [InlineData("light", "#5C000000", "#E4000000")]
+    public Task Inactive_title_uses_the_color_of_the_theme_setting(string theme, string inactive, string active) => UiTestContext.RunAsync(async ctx =>
+    {
+        string profile = ctx.NewProfile();
+        await File.WriteAllTextAsync(Path.Combine(profile, "settings.json"), $"{{\"$schemaVersion\": 1, \"ui.theme\": \"{theme}\"}}");
+        AppSession app = await ctx.StartAsync(new AppOptions { Profile = profile });
+        await app.WaitForAsync("WindowTitle");
+
+        JsonObject title = await app.SendAsync("titleActive", new JsonObject { ["active"] = false });
+        Assert.Equal(theme == "dark" ? "Dark" : "Light", title["actualTheme"]?.GetValue<string>());
+        Assert.Equal(inactive, title["foreground"]?.GetValue<string>());
+
+        title = await app.SendAsync("titleActive", new JsonObject { ["active"] = true });
+        Assert.Equal(active, title["foreground"]?.GetValue<string>());
+    });
+
     [Fact]
     [Trait(UiTest.TC, "TC-UI-27-03")]
     public Task Accent_color_setting_is_used_by_accent_controls() => UiTestContext.RunAsync(async ctx =>

@@ -4635,6 +4635,8 @@
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Конец (включительно)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Тип</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Выкл.</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Вкл.</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Шаг</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Размер типа</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Интервалы</value></data>

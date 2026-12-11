@@ -4635,6 +4635,8 @@ Chi tiết đã được ghi vào:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Kết thúc (bao gồm)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Kiểu</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Tắt</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Bật</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Bước nhảy</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Kích thước kiểu</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Số ô</value></data>

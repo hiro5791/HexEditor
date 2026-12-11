@@ -193,6 +193,8 @@ public sealed partial class MainWindow
             "text" => TestText(request),
             "invoke" => TestInvoke(request["id"]!.GetValue<string>()),
             "element" => TestElement(request["id"]!.GetValue<string>()),
+            // ウィンドウが前面にあるかないかのタイトルの色 (UI-02 の仕様 6)。テストではウィンドウを前面に出さないので、状態を与える。
+            "titleActive" => TestTitleActive(request["active"]!.GetValue<bool>()),
             "setSelectedIndex" => TestSetSelectedIndex(request["id"]!.GetValue<string>(), (int)TestHookSettings.ReadLong(request["index"], 0),
                 request["text"]?.GetValue<string>()),
             "open" => TestOpen(request),
@@ -546,6 +548,12 @@ public sealed partial class MainWindow
     }
 
     /// <summary>AutomationId で探した要素の状態 (見つからなければ found = false)。</summary>
+    private JsonObject TestTitleActive(bool active)
+    {
+        SetTitleActive(active);
+        return TestElement("WindowTitle");
+    }
+
     private JsonObject TestElement(string id)
     {
         if (FindElement(id) is not { } e)
@@ -572,6 +580,8 @@ public sealed partial class MainWindow
             case TextBlock t:
                 result["text"] = t.Text;
                 result["isTextTrimmed"] = t.IsTextTrimmed;
+                result["foreground"] = (t.Foreground as SolidColorBrush)?.Color.ToString();
+                result["actualTheme"] = t.ActualTheme.ToString();
                 break;
             case ContentControl { Content: string content }:
                 result["content"] = content;

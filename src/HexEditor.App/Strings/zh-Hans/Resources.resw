@@ -4635,6 +4635,8 @@
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>结束（包含此字节）</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>类型</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>大端序</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>关</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>开</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>步长</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>类型大小</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>分组数</value></data>

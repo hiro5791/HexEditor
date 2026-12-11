@@ -4635,6 +4635,8 @@ Ayrıntılar şuraya yazıldı:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Son (dahil)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Tür</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Açık</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Adım</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Tür boyutu</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Kutular</value></data>

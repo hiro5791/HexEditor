@@ -4634,6 +4634,8 @@ Los detalles se escribieron en:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Final (incluido)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Tipo</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Desactivado</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Activado</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Paso</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Tamaño del tipo</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Intervalos</value></data>

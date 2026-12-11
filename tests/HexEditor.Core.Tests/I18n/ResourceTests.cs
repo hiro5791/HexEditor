@@ -65,6 +65,51 @@ public sealed class ResourceTests
         Assert.True(errors.Count == 0, string.Join(Environment.NewLine, errors));
     }
 
+    /// <summary>
+    /// ToggleSwitch の「オン」「オフ」は、指定しないと WinUI が Windows の表示言語で出す (アプリの表示言語を英語にしても
+    /// 日本語の Windows では「オフ」と出ていた)。すべての ToggleSwitch に、リソースの文字列を指定する。
+    /// </summary>
+    [Fact]
+    public void ToggleSwitchesShowOnAndOffInTheAppLanguage()
+    {
+        Dictionary<string, string> en = Load("en");
+        var errors = new List<string>();
+        foreach (string file in AppFiles("*.xaml"))
+        {
+            string xaml = File.ReadAllText(file);
+            string codeBehind = File.Exists(file + ".cs") ? File.ReadAllText(file + ".cs") : string.Empty;
+            foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(xaml, @"<ToggleSwitch\b([^>]*)>"))
+            {
+                string attributes = m.Groups[1].Value;
+                string? uid = System.Text.RegularExpressions.Regex.Match(attributes, @"x:Uid=""([^""]+)""") is { Success: true } u ? u.Groups[1].Value : null;
+                string? name = System.Text.RegularExpressions.Regex.Match(attributes, @"x:Name=""([^""]+)""") is { Success: true } n ? n.Groups[1].Value : null;
+                bool ok = (attributes.Contains("OnContent=", StringComparison.Ordinal) && attributes.Contains("OffContent=", StringComparison.Ordinal))
+                    || (uid is not null && en.ContainsKey(uid + ".OnContent") && en.ContainsKey(uid + ".OffContent"))
+                    || (name is not null && codeBehind.Contains(name + ".OnContent =", StringComparison.Ordinal) && codeBehind.Contains(name + ".OffContent =", StringComparison.Ordinal));
+                if (!ok)
+                {
+                    errors.Add($"{Path.GetFileName(file)}: ToggleSwitch {uid ?? name ?? "(no x:Uid or x:Name)"} has no OnContent and OffContent from the resources");
+                }
+            }
+        }
+
+        foreach (string file in AppFiles("*.cs"))
+        {
+            string code = File.ReadAllText(file);
+            for (int i = code.IndexOf("new ToggleSwitch", StringComparison.Ordinal); i >= 0; i = code.IndexOf("new ToggleSwitch", i + 1, StringComparison.Ordinal))
+            {
+                int end = code.IndexOf(';', i);
+                string statement = code[i..(end < 0 ? code.Length : end)];
+                if (!statement.Contains("OnContent", StringComparison.Ordinal) || !statement.Contains("OffContent", StringComparison.Ordinal))
+                {
+                    errors.Add($"{Path.GetFileName(file)}: {statement.Split('\n')[0].Trim()} has no OnContent and OffContent");
+                }
+            }
+        }
+
+        Assert.True(errors.Count == 0, string.Join(Environment.NewLine, errors));
+    }
+
     [Theory]
     [MemberData(nameof(AllLanguages))]
     [Trait(TC, "TC-UI-03-04")]

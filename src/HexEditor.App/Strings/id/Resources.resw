@@ -4635,6 +4635,8 @@ Detail ditulis ke:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Akhir (inklusif)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Tipe</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Nonaktif</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Aktif</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Langkah</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Ukuran tipe</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Bin</value></data>

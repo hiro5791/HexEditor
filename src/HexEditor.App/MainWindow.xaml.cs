@@ -45,8 +45,7 @@ public sealed partial class MainWindow : Window
         Closed += MainWindow_Closed;
 
         // 非アクティブのときはタイトルを薄い色にする (UI-02 の仕様 6)。
-        Activated += (_, e) => WindowTitle.Foreground = (Microsoft.UI.Xaml.Media.Brush)Application.Current.Resources[
-            e.WindowActivationState == WindowActivationState.Deactivated ? "TextFillColorDisabledBrush" : "TextFillColorPrimaryBrush"];
+        Activated += (_, e) => SetTitleActive(e.WindowActivationState != WindowActivationState.Deactivated);
 
         InitializeStatusBar();
         InitializeDragDrop();

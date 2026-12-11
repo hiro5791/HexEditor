@@ -4634,6 +4634,8 @@ Details wurden hier gespeichert:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Ende (einschließlich)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Typ</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-Endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Aus</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Ein</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Schrittweite</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Typgröße</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Klassen</value></data>
