@@ -190,6 +190,22 @@ public sealed partial class ReleaseWorkflowTests
         Assert.Contains("Remove-Item previous -Recurse -Force", build, StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// 同じタグの再実行は、前回の下書きを消してからファイルを上げる (PKG-24 の仕様 4)。vpk upload は既存のリリースの
+    /// releases.*.json を上書きしないので、消さないと publish が失敗する (v0.1.0 の再実行で失敗した)。
+    /// </summary>
+    [Fact]
+    [Trait(TC, "TC-PKG-24-01")]
+    public void RunningTheTagAgainRemovesTheEarlierDraftBeforeUploading()
+    {
+        string publish = Job(Release, "publish");
+        int remove = publish.IndexOf("gh release delete '${{ github.ref_name }}' --yes", StringComparison.Ordinal);
+        int upload = publish.IndexOf("'vpk', 'upload', 'github'", StringComparison.Ordinal);
+        Assert.True(remove >= 0, "publish removes the earlier draft");
+        Assert.True(upload > remove, "the draft is removed before vpk upload");
+        Assert.Contains("if ($existing -and $existing.isDraft)", publish[..upload], StringComparison.Ordinal);
+    }
+
     [Fact]
     [Trait(TC, "TC-PKG-25-04")]
     public void GitHubReleasesHaveNoMsix()

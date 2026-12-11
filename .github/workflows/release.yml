@@ -341,6 +341,20 @@ jobs:
             Where-Object { $_.Extension -notin '.msix', '.msixbundle', '.appx', '.appxbundle' } |
             Where-Object { $_.Name -like 'HexEditor-*' -or $_.Name -like 'releases.*.json' -or $_.Name -like 'RELEASES*' -or $_.Name -like 'assets.*.json' } |
             Copy-Item -Destination release
+      - name: Remove the draft of an earlier run of this tag
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Running the tag again replaces its draft (PKG-24 spec 4; prepare has checked that it is not published).
+          # vpk upload does not overwrite the feed files (releases.*.json) of an existing release, so the draft is removed first.
+          $existing = gh release view '${{ github.ref_name }}' --json isDraft 2>$null | ConvertFrom-Json
+          # No release yet (the first run of the tag) is not an error: gh's exit code must not end the step.
+          $global:LASTEXITCODE = 0
+          if ($existing -and $existing.isDraft) {
+            gh release delete '${{ github.ref_name }}' --yes
+            if ($LASTEXITCODE -ne 0) { throw 'removing the earlier draft failed' }
+          }
       - name: Velopack upload
         shell: pwsh
         env:
