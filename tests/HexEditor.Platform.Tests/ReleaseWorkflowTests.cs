@@ -172,6 +172,24 @@ public sealed partial class ReleaseWorkflowTests
         Assert.Contains("arch: [x64, arm64]", build, StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// 同じタグの再実行 (PKG-24 の仕様 4) では、置き換える下書き (同じ版) が「前の版」として取れてしまう。vpk pack は同じ版の
+    /// リリースがあると失敗するので、同じ版のときは前の版を使わない (v0.1.0 の再実行で Installer の build が失敗した)。
+    /// </summary>
+    [Fact]
+    [Trait(TC, "TC-PKG-24-04")]
+    public void RunningTheTagAgainDoesNotUseItsOwnDraftAsThePreviousRelease()
+    {
+        string build = Job(Release, "build");
+        int download = build.IndexOf("vpk download github", StringComparison.Ordinal);
+        int publish = build.IndexOf("./build/publish.ps1", StringComparison.Ordinal);
+        int check = build.IndexOf("\"*-$current-win-*\"", StringComparison.Ordinal);
+        Assert.True(download >= 0 && publish > download, "the download of the previous release and the publish step");
+        Assert.True(check > download && check < publish, "the same-version check between the download and the publish step");
+        Assert.Contains("$current = '${{ needs.prepare.outputs.version }}'", build, StringComparison.Ordinal);
+        Assert.Contains("Remove-Item previous -Recurse -Force", build, StringComparison.Ordinal);
+    }
+
     [Fact]
     [Trait(TC, "TC-PKG-25-04")]
     public void GitHubReleasesHaveNoMsix()

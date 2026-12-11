@@ -170,6 +170,13 @@ jobs:
           dotnet vpk download github --repoUrl "${{ github.server_url }}/${{ github.repository }}" --token "${{ github.token }}" --channel $channel @preArgs --outputDir previous
           if ($LASTEXITCODE -ne 0) { Write-Host 'No previous release; no delta package this time.' }
           $global:LASTEXITCODE = 0
+          # Running the tag again (PKG-24 spec 4) finds the draft of this same version; vpk pack refuses a release
+          # that is not newer than the one in the folder, and a delta from the same version means nothing.
+          $current = '${{ needs.prepare.outputs.version }}'
+          if (Get-ChildItem previous -Filter "*-$current-win-*" -ErrorAction SilentlyContinue) {
+            Write-Host "The draft of $current itself was downloaded (the tag is run again); no delta package from it."
+            Remove-Item previous -Recurse -Force
+          }
       - uses: actions/download-artifact@v4
         with:
           name: CSharpComponent-${{ matrix.arch }}
