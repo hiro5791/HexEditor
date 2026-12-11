@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Authors>Hiroyura</Authors>
     <Company>Hiroyura</Company>
-    <Product>HexEditor</Product>
+    <Product>TekuTeku Hex Editor</Product>
     <Copyright>Copyright (c) 2026 Hiroyura</Copyright>
   </PropertyGroup>
 

@@ -13,7 +13,7 @@
        hexed &lt;file&gt; [επιλογές]          (όπως: hexed open &lt;file&gt;)
 
 Εντολές:
-  open      Ανοίγει αρχεία, δίσκους ή διεργασίες στο παράθυρο του HexEditor
+  open      Ανοίγει αρχεία, δίσκους ή διεργασίες στο παράθυρο του TekuTeku Hex Editor
   hash      Υπολογίζει και επαληθεύει κατακερματισμούς και αθροίσματα ελέγχου
   dump      Εκτυπώνει ένα hex dump
   compare   Συγκρίνει δύο αρχεία
@@ -44,7 +44,7 @@
 εισαγωγικά (για παράδειγμα '$1F00').</value></data>
   <data name="Cli_Help_open" xml:space="preserve"><value>Χρήση: hexed open [paths...] [επιλογές]
 
-Ανοίγει αρχεία στο παράθυρο του HexEditor. Αν το HexEditor εκτελείται ήδη, τα αρχεία ανοίγουν ως καρτέλες
+Ανοίγει αρχεία στο παράθυρο του TekuTeku Hex Editor. Αν το TekuTeku Hex Editor εκτελείται ήδη, τα αρχεία ανοίγουν ως καρτέλες
 εκεί. Οι σχετικές διαδρομές επιλύονται από τον τρέχοντα φάκελο.
 
 Επιλογές:
@@ -173,7 +173,7 @@ IPS32, UPS, BPS και .hexpatch.
 Κωδικοί εξόδου: 1 η επαλήθευση απέτυχε, 8 η επιδιόρθωση είναι κατεστραμμένη.</value></data>
   <data name="Cli_Help_convert" xml:space="preserve"><value>Χρήση: hexed convert &lt;input&gt; &lt;output&gt; [επιλογές]
 
-Μετατρέπει ένα αρχείο μεταξύ των μορφών εισαγωγής/εξαγωγής του HexEditor.
+Μετατρέπει ένα αρχείο μεταξύ των μορφών εισαγωγής/εξαγωγής του TekuTeku Hex Editor.
 
 Επιλογές:
       --from &lt;format&gt;       Μορφή εισόδου (προεπιλογή: ανίχνευση από το περιεχόμενο και την επέκταση)
@@ -314,7 +314,7 @@ IPS32, UPS, BPS και .hexpatch.
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Άγνωστο ψευδο-locale: {0}. Χρησιμοποιήστε qps-ploc ή qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>Το HexEditor.exe δεν βρέθηκε δίπλα στο hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>Δεν είναι δυνατή η εκκίνηση του {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>Το HexEditor τερμάτισε με κωδικό {0} πριν κλείσουν τα έγγραφα.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>Το TekuTeku Hex Editor τερμάτισε με κωδικό {0} πριν κλείσουν τα έγγραφα.</value></data>
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Όλες οι καταχωρίσεις αφαιρέθηκαν.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Αφαιρέθηκε: {0}</value></data>
   <data name="Cli_Unregister_Failed" xml:space="preserve"><value>Δεν ήταν δυνατή η αφαίρεση: {0} ({1})</value></data>

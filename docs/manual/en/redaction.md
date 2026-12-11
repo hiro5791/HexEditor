@@ -12,9 +12,9 @@ Before you hand a copy of a disk image to someone else, you can black out the co
 6. Check where the redaction log is written. By default, `redaction-log.csv` is written next to the image.
 7. Select **Redact**.
 
-HexEditor overwrites the data fragments and the slack of each file. Small NTFS files stored inside the MFT are overwritten there. Compressed files have their compressed fragments overwritten. The size, the dates, and the location of the fragments do not change.
+TekuTeku Hex Editor overwrites the data fragments and the slack of each file. Small NTFS files stored inside the MFT are overwritten there. Compressed files have their compressed fragments overwritten. The size, the dates, and the location of the fragments do not change.
 
-Folders, deleted items, file system metadata, and files whose fragment information is broken are not redacted. HexEditor lists them with the reason.
+Folders, deleted items, file system metadata, and files whose fragment information is broken are not redacted. TekuTeku Hex Editor lists them with the reason.
 
 ## Save the redacted image {#save}
 
@@ -23,7 +23,7 @@ The redaction is an edit: nothing is written until you save, and you can undo it
 1. Select **File > Save As**.
 2. Save the image under a new name.
 
-If you save to the original image or disk instead, HexEditor asks you to confirm, because this cannot be undone.
+If you save to the original image or disk instead, TekuTeku Hex Editor asks you to confirm, because this cannot be undone.
 
 ## The redaction log {#log}
 
@@ -33,4 +33,4 @@ If you save to the original image or disk instead, HexEditor asks you to confirm
 
 - On NTFS, the names in the MFT and in the folder index are replaced. Because the replaced names no longer match the sort order of the index, chkdsk may rebuild the index.
 - On FAT and exFAT, the checksums of the names are updated so that the volume stays readable.
-- If HexEditor cannot find all the entries for a name, it leaves the name as it is and tells you.
+- If TekuTeku Hex Editor cannot find all the entries for a name, it leaves the name as it is and tells you.

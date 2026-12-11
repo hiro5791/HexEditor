@@ -203,7 +203,7 @@ public sealed partial class MainWindow
             Bookmarks = CollectBookmarks(bookmarkSources, options.DumpBytes, token),
             CarvingManifests = File.Exists(manifest) ? [manifest] : [],
             AuditLogPath = current.AuditPath,
-            AppName = "HexEditor",
+            AppName = "TekuTeku Hex Editor",
             AppVersion = Program.Environment.AppVersion,
             NowUtc = ForensicsService.Clock.GetUtcNow().UtcDateTime,
             Registry = ReportRegistry.Shared,

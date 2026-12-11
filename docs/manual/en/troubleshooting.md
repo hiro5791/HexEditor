@@ -2,9 +2,9 @@
 
 This page explains how to find out what went wrong when something does not work, and how to fix it. When you are in trouble, look here first.
 
-## Where HexEditor keeps its data {#data-folder}
+## Where TekuTeku Hex Editor keeps its data {#data-folder}
 
-Everything HexEditor creates, such as settings, logs and recovery data, is kept in one data folder. Its location depends on the edition.
+Everything TekuTeku Hex Editor creates, such as settings, logs and recovery data, is kept in one data folder. Its location depends on the edition.
 
 | Edition | Data folder |
 | --- | --- |
@@ -12,7 +12,7 @@ Everything HexEditor creates, such as settings, logs and recovery data, is kept 
 | Installer | `%LocalAppData%\HexEditorData\` |
 | Portable | The `Data` folder next to `HexEditor.exe` |
 
-Open the folder with **Open data folder** in **Tools > Settings > Advanced**, or with **Settings: Open data folder** in the command palette. **Help > About HexEditor** also has a button to open it.
+Open the folder with **Open data folder** in **Tools > Settings > Advanced**, or with **Settings: Open data folder** in the command palette. **Help > About TekuTeku Hex Editor** also has a button to open it.
 
 It contains:
 
@@ -30,9 +30,9 @@ Data from edits in progress is kept as temporary files in the data folder (in th
 
 ## After a crash {#crash-recovery}
 
-Even if HexEditor stops abnormally, you can usually get your unsaved changes back. Documents with changes are saved as recovery data every minute.
+Even if TekuTeku Hex Editor stops abnormally, you can usually get your unsaved changes back. Documents with changes are saved as recovery data every minute.
 
-1. Start HexEditor again.
+1. Start TekuTeku Hex Editor again.
 2. When the **Recover unsaved changes** window appears, choose the documents you want and select **Recover**.
 3. Check the recovered documents and save them, for example with **File > Save As**.
 
@@ -44,13 +44,13 @@ Even if HexEditor stops abnormally, you can usually get your unsaved changes bac
 - If a save stopped halfway, **Restore** is offered.
 - Recovery data older than 30 days is deleted automatically.
 
-If a bar says "HexEditor closed unexpectedly last time." when you start, **Open crash info** shows the file in the `crash\` folder. It contains the version, edition, exception details and recent log lines. It does not contain the contents of the files you had open. **Report a problem** lets you report it as is ([Reporting a problem](#report-a-problem)).
+If a bar says "TekuTeku Hex Editor closed unexpectedly last time." when you start, **Open crash info** shows the file in the `crash\` folder. It contains the version, edition, exception details and recent log lines. It does not contain the contents of the files you had open. **Report a problem** lets you report it as is ([Reporting a problem](#report-a-problem)).
 
 See also [Backups and recovery](opening-files.md#backups-and-recovery).
 
 ### Safe mode
 
-If you hold the <kbd>Shift</kbd> key while starting, HexEditor starts in safe mode. It does not load plug-ins or scripts that run automatically, and the title shows **(Safe Mode)**. Use it when these prevent HexEditor from starting. **Restart normally** in the bar returns to normal.
+If you hold the <kbd>Shift</kbd> key while starting, TekuTeku Hex Editor starts in safe mode. It does not load plug-ins or scripts that run automatically, and the title shows **(Safe Mode)**. Use it when these prevent TekuTeku Hex Editor from starting. **Restart normally** in the bar returns to normal.
 
 ## A file or disk cannot be opened {#cannot-open}
 
@@ -68,8 +68,8 @@ If you hold the <kbd>Shift</kbd> key while starting, HexEditor starts in safe mo
 
 Also check:
 
-- If you cannot open files by dragging from Explorer, check whether HexEditor is running as administrator. While it is, Windows does not allow dropping. Open with <kbd>Ctrl</kbd>+<kbd>O</kbd> instead.
-- If you drop 21 or more files at once, HexEditor asks before opening them. Folders cannot be opened.
+- If you cannot open files by dragging from Explorer, check whether TekuTeku Hex Editor is running as administrator. While it is, Windows does not allow dropping. Open with <kbd>Ctrl</kbd>+<kbd>O</kbd> instead.
+- If you drop 21 or more files at once, TekuTeku Hex Editor asks before opening them. Folders cannot be opened.
 - A file with the extension `.hex` or `.s19` opens decoded instead of as text. That is intended. To see it as text, set **Format** to **Binary as is** in **Open with options**.
 
 ## A file cannot be saved {#cannot-save}
@@ -88,12 +88,12 @@ Even if a save fails, the original file is unchanged. The message gives the reas
 | Saving over a file open in another tab | Close that tab first |
 
 - The document cannot be edited until the save is done. Progress is shown in the status bar and the processing center.
-- If you save over a file that was changed outside HexEditor, you are asked to confirm the overwrite ([When the file changes on disk](opening-files.md#external-changes)).
+- If you save over a file that was changed outside TekuTeku Hex Editor, you are asked to confirm the overwrite ([When the file changes on disk](opening-files.md#external-changes)).
 - When writing to a disk, if the volume cannot be locked, you are asked whether to dismount it. You cannot write to the system volume.
 
-## HexEditor is slow {#slow}
+## TekuTeku Hex Editor is slow {#slow}
 
-HexEditor is built to stay fast even with huge files. If it feels slow, check the following.
+TekuTeku Hex Editor is built to stay fast even with huge files. If it feels slow, check the following.
 
 - **Running operations**: searching, saving and calculating hashes run in the background. Select the operations indicator in the status bar to open the processing center, where you can see progress and time left, and cancel.
 - **Network and removable drives**: files on a network and USB drives read slowly. Opening a file reads only the start, but searching and saving depend on how fast the drive is.
@@ -104,7 +104,7 @@ HexEditor is built to stay fast even with huge files. If it feels slow, check th
 - **Very many changes**: a lot of edits use memory. Saving reduces it.
 - **Searching many files on a hard disk**: reducing how many files are searched at once can make it faster.
 
-HexEditor does not use memory in proportion to the size of the file, and it never loads a whole file when you open it.
+TekuTeku Hex Editor does not use memory in proportion to the size of the file, and it never loads a whole file when you open it.
 
 ## Log files {#logs}
 
@@ -129,7 +129,7 @@ The names and contents of the files you had open are not added. These details ma
 - The kind and size of the file (please do not include its contents)
 - For a crash, the contents of the file in `crash\`
 
-**Copy info** in **Help > About HexEditor** copies the version and other details. Paste it into your report. In offline mode, the address is shown before the browser opens.
+**Copy info** in **Help > About TekuTeku Hex Editor** copies the version and other details. Paste it into your report. In offline mode, the address is shown before the browser opens.
 
 ## Reporting a translation error {#report-a-translation}
 
@@ -148,10 +148,10 @@ If you want to fix a translation yourself, you can also send a Pull Request that
 
 ## Supporting development {#support-development}
 
-HexEditor is free. If it helps you, you can support its development with a donation.
+TekuTeku Hex Editor is free. If it helps you, you can support its development with a donation.
 
-1. Select **Help > Support development**. You can also open it from **Support development** in **Help > About HexEditor**.
+1. Select **Help > Support development**. You can also open it from **Support development** in **Help > About TekuTeku Hex Editor**.
 2. The donation services (GitHub Sponsors and Ko-fi) are listed. Select the one you want to use.
 3. The donation page of that service opens in your default browser.
 
-HexEditor does not handle any payment details. All features are the same whether you donate or not, and HexEditor never asks for donations on its own.
+TekuTeku Hex Editor does not handle any payment details. All features are the same whether you donate or not, and TekuTeku Hex Editor never asks for donations on its own.

@@ -102,7 +102,7 @@ These nodes cannot be edited. A tooltip tells you why:
 
 ## Automatic template selection {#auto-apply}
 
-When you open a file, HexEditor looks at its start and end and searches for a matching template. It uses the magic number, the MIME type and the extension. If only the extension matches, the template is a candidate but is not applied automatically.
+When you open a file, TekuTeku Hex Editor looks at its start and end and searches for a matching template. It uses the magic number, the MIME type and the extension. If only the extension matches, the template is a candidate but is not applied automatically.
 
 Choose what happens when a template matches with **Auto-apply** in **Settings > Templates**:
 
@@ -136,14 +136,14 @@ Standard templates are read-only and cannot be saved directly. To change one, se
 
 ## Kaitai Struct files {#kaitai}
 
-HexEditor can run Kaitai Struct definition files (`.ksy`) as they are. You do not need an external compiler. The result appears in the same tree as a normal template.
+TekuTeku Hex Editor can run Kaitai Struct definition files (`.ksy`) as they are. You do not need an external compiler. The result appears in the same tree as a normal template.
 
 1. Select **Analysis > Structure templates > Apply Kaitai Struct**.
 2. Choose the `.ksy` file and select **Apply**.
 
 You can also pick a `.ksy` file in the template list.
 
-To keep working on a `.ksy` file by hand, convert it into a HexEditor template (`.hxt`). Select **Analysis > Structure templates > Convert .ksy to HXT**. Parts that cannot be converted are marked with comments.
+To keep working on a `.ksy` file by hand, convert it into a TekuTeku Hex Editor template (`.hxt`). Select **Analysis > Structure templates > Convert .ksy to HXT**. Parts that cannot be converted are marked with comments.
 
 If a type uses a feature that is not supported (for example `opaque-types`), only that type becomes an error. The rest can still be read.
 
@@ -314,11 +314,11 @@ To see a visualizer:
 
 The top of the panel shows the kind and the size. For sound, use **Play**, **Stop** and the position bar; the waveform is drawn under them. **Save** writes images as PNG, sound as WAV and tables as CSV.
 
-A visualizer shows at most 64 MB of data, and images up to 16,384 × 16,384 pixels. If the data is larger, only the beginning is shown and the panel says so. If an image cannot be decoded, the panel shows "Cannot show this image" and the reason. HexEditor keeps working.
+A visualizer shows at most 64 MB of data, and images up to 16,384 × 16,384 pixels. If the data is larger, only the beginning is shown and the panel says so. If an image cannot be decoded, the panel shows "Cannot show this image" and the reason. TekuTeku Hex Editor keeps working.
 
 ## Infer a template from records {#infer-a-template}
 
-If there is no template for your data but it is made of fixed-length records, select the records, right-click and select **Infer template from selection**. HexEditor guesses the record length and the field types and makes a draft template that you can apply at once or open in the template editor. See [Template inference](template-inference.md).
+If there is no template for your data but it is made of fixed-length records, select the records, right-click and select **Infer template from selection**. TekuTeku Hex Editor guesses the record length and the field types and makes a draft template that you can apply at once or open in the template editor. See [Template inference](template-inference.md).
 
 ## Online templates {#online-templates}
 
@@ -335,5 +335,5 @@ Installed templates are kept in the `templates-online` folder in your settings f
 - The official repository is signed. If its signature cannot be verified, its list is not used. A downloaded file is installed only if it matches the checksum in the index. Otherwise you see "The file may have been tampered with" and nothing is installed.
 - A template that uses script functions asks for your confirmation before it is installed. Downloaded templates run in the same safe environment as other templates.
 - **Check for updates at startup** (in **Settings > Templates**) checks once a day. When a newer version exists, an InfoBar tells you, and you select **Update** to install it. Turn on **Update online templates automatically** to install new versions without asking.
-- HexEditor sends only requests for the index and the template files. It never sends the names or the contents of your files.
-- The connection uses the proxy of Windows. To stop all downloads, turn off downloads or use offline mode in **Settings > Privacy**. Then the online page shows "Online templates are turned off." and **Open settings**, and HexEditor does not connect. Installed templates keep working.
+- TekuTeku Hex Editor sends only requests for the index and the template files. It never sends the names or the contents of your files.
+- The connection uses the proxy of Windows. To stop all downloads, turn off downloads or use offline mode in **Settings > Privacy**. Then the online page shows "Online templates are turned off." and **Open settings**, and TekuTeku Hex Editor does not connect. Installed templates keep working.

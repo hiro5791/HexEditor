@@ -18,7 +18,7 @@ Overwrite a file with other data and then delete it, so that the usual recovery 
    Tick **Read back and verify the last pass** to check the last pass after it is written (not for random data).
 4. Select **Delete...**. A confirmation shows the number of files, the total size and the method. Select **Delete permanently** to go on, or **Cancel**.
 
-For each file, HexEditor opens it for exclusive use, overwrites all of it and flushes every pass to the disk, sets the length to 0, renames it to a random name and then deletes it. The file does not go to the Recycle Bin. NTFS alternate data streams are overwritten the same way.
+For each file, TekuTeku Hex Editor opens it for exclusive use, overwrites all of it and flushes every pass to the disk, sets the length to 0, renames it to a random name and then deletes it. The file does not go to the Recycle Bin. NTFS alternate data streams are overwritten the same way.
 
 The work appears in the processing center. If you cancel, the file that was being overwritten is not deleted and is reported as corrupted. If a file cannot be opened or written, for example because another program uses it, it is skipped and listed with the reason when everything else is done.
 
@@ -30,6 +30,6 @@ The work appears in the processing center. If you cancel, the file that was bein
 
 ## What cannot be deleted {#rules}
 
-- A file that is open in HexEditor. Close its tab first.
+- A file that is open in TekuTeku Hex Editor. Close its tab first.
 - System folders such as `C:\Windows` and `Program Files`, and the root of a drive.
 - Anything while write-protect mode is on. The menu item is disabled and says so.

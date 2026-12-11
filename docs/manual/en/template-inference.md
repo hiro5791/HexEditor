@@ -1,6 +1,6 @@
 # Template inference
 
-This page shows how to let HexEditor guess a structure template from a range of repeated records. You get a draft template that you can try at once and finish in the template editor.
+This page shows how to let TekuTeku Hex Editor guess a structure template from a range of repeated records. You get a draft template that you can try at once and finish in the template editor.
 
 Template inference works on ranges where records of the same shape follow each other, such as a table of entries or a log of fixed-size items. It finds the record length and a type for each field, and tells you how sure it is and why.
 

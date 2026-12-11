@@ -6,15 +6,15 @@ Keep everything about one investigation in a case: the list of evidence with its
 
 1. Select **Forensics > Case > New case...**, or run **Forensics: New case** from the command palette.
 2. Type the case number and the case name. These two are required. You can also enter the investigator, the organization and a description.
-3. Choose the case folder. HexEditor puts `case.json`, `audit.log` and the folders `exports` and `reports` in it.
+3. Choose the case folder. TekuTeku Hex Editor puts `case.json`, `audit.log` and the folders `exports` and `reports` in it.
 4. Choose the time zone of the case. It is used to read times that have no time zone, such as FAT file times (see [Times](#times)).
 5. Select **Create**. If the folder cannot be written, the case is not created and the reason is shown.
 
-Only one case can be open at a time. To open an existing case, select **Forensics > Case > Open case...** and choose its folder. If `case.json` is damaged, HexEditor shows the line of the error and does not open the case or change the file. Select **Forensics > Case > Close case** to close it. **Forensics > Case > Case properties...** changes the case information, including the time zone.
+Only one case can be open at a time. To open an existing case, select **Forensics > Case > Open case...** and choose its folder. If `case.json` is damaged, TekuTeku Hex Editor shows the line of the error and does not open the case or change the file. Select **Forensics > Case > Close case** to close it. **Forensics > Case > Case properties...** changes the case information, including the time zone.
 
 While a case is open, its name is shown in the window title and in the status bar.
 
-When you open a case, HexEditor turns on [write-protect mode](write-protection.md), or asks you whether to turn it on. You can choose which in **Settings > Forensics**.
+When you open a case, TekuTeku Hex Editor turns on [write-protect mode](write-protection.md), or asks you whether to turn it on. You can choose which in **Settings > Forensics**.
 
 ## Add evidence {#evidence}
 

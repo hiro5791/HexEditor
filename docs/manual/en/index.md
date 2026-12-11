@@ -1,8 +1,8 @@
-# HexEditor manual
+# TekuTeku Hex Editor manual
 
-HexEditor is a hex editor for Windows. It opens files, disks and process memory of any size, and lets you view, edit, search and analyze the bytes.
+TekuTeku Hex Editor is a hex editor for Windows. It opens files, disks and process memory of any size, and lets you view, edit, search and analyze the bytes.
 
-New to HexEditor? Start with [Getting started](getting-started.md).
+New to TekuTeku Hex Editor? Start with [Getting started](getting-started.md).
 
 ## Basics {#basics}
 
@@ -57,7 +57,7 @@ New to HexEditor? Start with [Getting started](getting-started.md).
 - [Plugins](plugins.md)
 - [External automation](external-automation.md)
 - [Automation API reference](api-reference.md)
-- [HexEditor plugin SDK](api-plugins.md)
+- [TekuTeku Hex Editor plugin SDK](api-plugins.md)
 - [Command line (hexed)](command-line.md)
 
 ## Forensics {#forensics}

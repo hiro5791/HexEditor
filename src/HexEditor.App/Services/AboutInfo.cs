@@ -24,7 +24,7 @@ public static class AboutInfo
 
     /// <summary>「情報をコピー」でクリップボードに入れるテキスト (仕様 3)。データフォルダの場所は含めない (利用者名を含むため)。</summary>
     public static string Text(IAppEnvironment env) =>
-        "HexEditor" + Environment.NewLine + string.Join(Environment.NewLine, Items(env).Select(i => $"{i.Label}: {i.Value}"));
+        "TekuTeku Hex Editor" + Environment.NewLine + string.Join(Environment.NewLine, Items(env).Select(i => $"{i.Label}: {i.Value}"));
 
     /// <summary>GitHub の Issue 作成ページ。本文に環境の情報を入れる。<paramref name="note"/> は追加の案内。</summary>
     public static Uri IssueUrl(IAppEnvironment env, string? note = null)

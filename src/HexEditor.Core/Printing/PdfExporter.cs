@@ -24,7 +24,7 @@ public static class PdfExporter
         }
 
         catalog ??= SystemFontCatalog.Instance;
-        using var writer = new PdfWriter(output, new PdfInfo(data.Name, "HexEditor", fields.Now));
+        using var writer = new PdfWriter(output, new PdfInfo(data.Name, "TekuTeku Hex Editor", fields.Now));
         PdfFont primary = writer.AddFont(fonts.Primary);
         var substitutes = new Dictionary<string, PdfFont>(StringComparer.OrdinalIgnoreCase);
         operation?.SetTotal(plan.PrintedPages);

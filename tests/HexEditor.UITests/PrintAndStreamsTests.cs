@@ -264,7 +264,7 @@ public sealed class PrintAndStreamsTests
         string text = document.GetPage(1).Text;
         Assert.Single(System.Text.RegularExpressions.Regex.Matches(text, "7C 7D 7E 7F"));
         Assert.Equal(Path.GetFileName(source), document.Information.Title);
-        Assert.Equal("HexEditor", document.Information.Creator);
+        Assert.Equal("TekuTeku Hex Editor", document.Information.Creator);
         Assert.NotNull(document.Information.CreationDate);
         Assert.True(document.TryGetBookmarks(out UglyToad.PdfPig.Outline.Bookmarks? bookmarks));
         Assert.Equal("0x0-0xFF", Assert.Single(bookmarks!.GetNodes()).Title);

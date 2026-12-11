@@ -25,10 +25,10 @@ You can also create a patch from the history panel (**Create patch from these tw
 | **IPS32** | Like IPS, for offsets below 4 GiB |
 | **UPS** | No size limit. Records the CRC-32 of the original and the result, and can be reversed |
 | **BPS** | No size limit. Records CRC-32 values and describes insertions and deletions efficiently |
-| **HexEditor patch (.hexpatch)** | No size limit. Records insertions, deletions and the identity of the original file, and can be reversed |
+| **TekuTeku Hex Editor patch (.hexpatch)** | No size limit. Records insertions, deletions and the identity of the original file, and can be reversed |
 | **Self-applying (EXE)** | A program that applies the patch by itself (see below) |
 
-A format that cannot represent your changes is unavailable, and the reason is shown. If your changes insert or delete bytes and the format cannot represent that efficiently, you see a warning suggesting BPS or the HexEditor patch format.
+A format that cannot represent your changes is unavailable, and the reason is shown. If your changes insert or delete bytes and the format cannot represent that efficiently, you see a warning suggesting BPS or the TekuTeku Hex Editor patch format.
 
 Comparing the original and the result reads the whole data for UPS and BPS (for the CRC-32), so large files take longer. Creating a patch runs in the background with progress.
 
@@ -42,9 +42,9 @@ Comparing the original and the result reads the whole data for UPS and BPS (for 
    - **Cannot be checked**: IPS and IPS32 patches do not record the original.
 4. Select **Apply**.
 
-The patch is applied as one edit, so one <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes it. Nothing is written to the file until you save. For UPS and BPS, checking reads the whole document; for large files you can select **Skip check and apply**. After a UPS, BPS or HexEditor patch is applied, the result is checked against the patch, and the patch is undone if it does not match.
+The patch is applied as one edit, so one <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes it. Nothing is written to the file until you save. For UPS and BPS, checking reads the whole document; for large files you can select **Skip check and apply**. After a UPS, BPS or TekuTeku Hex Editor patch is applied, the result is checked against the patch, and the patch is undone if it does not match.
 
-To undo a patch that was already applied to a file, turn on **Reverse**. This is available for UPS and HexEditor patches.
+To undo a patch that was already applied to a file, turn on **Reverse**. This is available for UPS and TekuTeku Hex Editor patches.
 
 A patch that changes the length cannot be applied to data with a fixed length, such as a disk.
 
@@ -52,7 +52,7 @@ If a [transform view](transform-view.md) is active, the patch is checked against
 
 ## Self-applying patches {#self-applying}
 
-A self-applying patch is a small program with the patch inside. People who do not have HexEditor can run it to patch their copy of the file.
+A self-applying patch is a small program with the patch inside. People who do not have TekuTeku Hex Editor can run it to patch their copy of the file.
 
 1. Create a patch and choose the format **Self-applying (EXE)**.
 2. Optionally set the **Default file name to patch** and a **Message shown to the user**.

@@ -7,7 +7,7 @@ namespace HexEditor.ShellExtension;
 /// <summary>メニューの表示とアプリの起動 (テストでは差し替える)。</summary>
 internal interface ICommandHost
 {
-    /// <summary>メニューの名前「HexEditor で開く」(表示言語のリソース)。</summary>
+    /// <summary>メニューの名前「TekuTeku Hex Editor で開く」(表示言語のリソース)。</summary>
     string Title();
 
     /// <summary>起動するアプリ (パッケージの中の HexEditor.exe)。アイコンもここから取る。</summary>
@@ -18,7 +18,7 @@ internal interface ICommandHost
 }
 
 /// <summary>
-/// Windows 11 の新しい右クリックメニューの「HexEditor で開く」(09 の UI-55)。項目は 1 つだけで、サブメニューを作らない (仕様 5)。
+/// Windows 11 の新しい右クリックメニューの「TekuTeku Hex Editor で開く」(09 の UI-55)。項目は 1 つだけで、サブメニューを作らない (仕様 5)。
 /// <list type="bullet">
 /// <item><c>GetTitle</c>: 表示言語のリソース (仕様 1)。</item>
 /// <item><c>GetIcon</c>: アプリのアイコン (HexEditor.exe の最初のアイコン)。</item>

@@ -180,7 +180,7 @@ Each document opens in its own tab.
 - Drag a tab out of the tab strip to move it to a new window, or drop it on another window's tab strip. Unsaved edits, undo history and selection move with it. **Move to new window** in the right-click menu does the same.
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd> (**File > New window**) opens another window.
 
-HexEditor runs as a single app. When you open a file from Explorer or the command line, it opens as a tab in the window that is already running.
+TekuTeku Hex Editor runs as a single app. When you open a file from Explorer or the command line, it opens as a tab in the window that is already running.
 
 ## Split view and synchronized views {#split-view}
 

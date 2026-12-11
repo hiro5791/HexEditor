@@ -66,7 +66,7 @@ Decompression stops at the end of the compressed data. If the selection continue
 
 ### Select compressed data {#select-compressed}
 
-Put the cursor at the start of compressed data, for example just after the local file header of a zip entry, and select **Data > Select compressed data**. HexEditor tries to decompress from the cursor and selects the compressed data. The message shows the format and the decompressed size. The data is not changed.
+Put the cursor at the start of compressed data, for example just after the local file header of a zip entry, and select **Data > Select compressed data**. TekuTeku Hex Editor tries to decompress from the cursor and selects the compressed data. The message shows the format and the decompressed size. The data is not changed.
 
 ## Where the result goes {#destination}
 

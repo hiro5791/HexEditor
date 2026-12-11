@@ -14,7 +14,7 @@
       hexed &lt;file&gt; [選項]          (等同於: hexed open &lt;file&gt;)
 
 命令:
-  open      在 HexEditor 視窗中開啟檔案、磁碟或處理序
+  open      在 TekuTeku Hex Editor 視窗中開啟檔案、磁碟或處理序
   hash      計算並驗證雜湊與總和檢查碼
   dump      輸出十六進位傾印
   compare   比較兩個檔案
@@ -45,7 +45,7 @@
 
   <data name="Cli_Help_open" xml:space="preserve"><value>用法: hexed open [paths...] [選項]
 
-在 HexEditor 視窗中開啟檔案。如果 HexEditor 已在執行，檔案會以索引標籤的形式在其中開啟。
+在 TekuTeku Hex Editor 視窗中開啟檔案。如果 TekuTeku Hex Editor 已在執行，檔案會以索引標籤的形式在其中開啟。
 相對路徑從目前資料夾解析。
 
 選項:
@@ -181,7 +181,7 @@ IPS32、UPS、BPS 和 .hexpatch 修補檔。
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>用法: hexed convert &lt;input&gt; &lt;output&gt; [選項]
 
-在 HexEditor 的匯入/匯出格式之間轉換檔案。
+在 TekuTeku Hex Editor 的匯入/匯出格式之間轉換檔案。
 
 選項:
       --from &lt;format&gt;       輸入格式 (預設: 依內容和副檔名偵測)
@@ -333,7 +333,7 @@ IPS32、UPS、BPS 和 .hexpatch 修補檔。
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>未知的虛擬地區設定: {0}。請使用 qps-ploc 或 qps-plocm。</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>在 hexed.exe 旁邊找不到 HexEditor.exe。</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>無法啟動 {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor 在檔案關閉之前就以代碼 {0} 結束了。</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor 在檔案關閉之前就以代碼 {0} 結束了。</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>已移除所有登錄。</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>已移除: {0}</value></data>

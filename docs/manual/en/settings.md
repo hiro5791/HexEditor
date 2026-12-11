@@ -58,9 +58,9 @@ The main files in that folder are:
 | `recent.json` | Recent files |
 | `documents\` | Per-document display settings, bookmarks and so on |
 
-To open `settings.json`, use **Settings: Open settings file** in the command palette. It lists settings keys and values, like `"ui.theme": "dark"`. If you edit it while HexEditor is running, the change is picked up in about a second. If there is a mistake, HexEditor keeps using the previous settings and the bar at the top shows where the mistake is.
+To open `settings.json`, use **Settings: Open settings file** in the command palette. It lists settings keys and values, like `"ui.theme": "dark"`. If you edit it while TekuTeku Hex Editor is running, the change is picked up in about a second. If there is a mistake, TekuTeku Hex Editor keeps using the previous settings and the bar at the top shows where the mistake is.
 
-- If the settings file is broken, HexEditor starts with default settings and keeps the broken file.
+- If the settings file is broken, TekuTeku Hex Editor starts with default settings and keeps the broken file.
 - A settings file written by a newer version is read but never rewritten.
 
 ## Importing, exporting and resetting settings {#import-export-settings}
@@ -99,7 +99,7 @@ The font of menus and dialogs is the Windows standard and cannot be changed.
 
 Change how files are handled in **Tools > Settings > Files and saving**.
 
-- **File lock**: whether other apps can write to a file while it is open in HexEditor. A change applies to files you open afterwards. Files that are already open do not change.
+- **File lock**: whether other apps can write to a file while it is open in TekuTeku Hex Editor. A change applies to files you open afterwards. Files that are already open do not change.
   - **Block writes by other apps only while there are unsaved changes** (default): other apps cannot write only while the file has unsaved changes.
   - **Always block writes by other apps while open**: other apps cannot write for as long as the file is open.
   - **Don't lock (always allow other apps to write)**: other apps can always write.
@@ -116,7 +116,7 @@ For the backup and recovery settings, see [Backups and recovery](opening-files.m
 
 ## Display language {#display-language}
 
-HexEditor can be shown in 23 languages. By default it follows the Windows display language.
+TekuTeku Hex Editor can be shown in 23 languages. By default it follows the Windows display language.
 
 1. Open **Tools > Settings > Language** (or use **Settings: Change display language** in the command palette).
 2. Choose a language from the list. The first item is **Use the Windows setting**. Each language is written in its own name.
@@ -202,11 +202,11 @@ Depending on your keyboard layout, symbol keys such as `Ctrl+=`, `Ctrl+-`, `Ctrl
 
 ## Shortcut presets {#presets}
 
-If you are used to another editor, you can switch the whole set of shortcuts. Choose it with **Preset** in **Tools > Settings > Keyboard**, or in **Get started** on the start page the first time you run HexEditor.
+If you are used to another editor, you can switch the whole set of shortcuts. Choose it with **Preset** in **Tools > Settings > Keyboard**, or in **Get started** on the start page the first time you run TekuTeku Hex Editor.
 
 | Preset | Contents |
 | --- | --- |
-| **Default** | HexEditor's own |
+| **Default** | TekuTeku Hex Editor's own |
 | **HxD style** | Matches HxD's keys |
 | **010 Editor style** | Matches 010 Editor's keys |
 | **VS Code style** | Matches VS Code's keys |
@@ -226,8 +226,8 @@ A workspace does not contain the contents of files or per-document data such as 
 
 In **Tools > Settings > Explorer integration** you set up the Explorer right-click menu and file associations.
 
-- **Right-click menu "Open with HexEditor"**: right-click a file in Explorer to open it in HexEditor. If you select several files, they all open as tabs in one window. In Windows 11, it may be under **Show more options**.
-- **File associations**: `.hexproj` and `.hexworkspace` are associated with HexEditor. `.bin`, `.dat`, `.img`, `.rom`, `.dmp`, `.raw` and `.iso` are only added to the **Open with** list, and your default app does not change. To make HexEditor the default, use **Set default apps**, which opens the Windows **Default apps** settings.
+- **Right-click menu "Open with TekuTeku Hex Editor"**: right-click a file in Explorer to open it in TekuTeku Hex Editor. If you select several files, they all open as tabs in one window. In Windows 11, it may be under **Show more options**.
+- **File associations**: `.hexproj` and `.hexworkspace` are associated with TekuTeku Hex Editor. `.bin`, `.dat`, `.img`, `.rom`, `.dmp`, `.raw` and `.iso` are only added to the **Open with** list, and your default app does not change. To make TekuTeku Hex Editor the default, use **Set default apps**, which opens the Windows **Default apps** settings.
 
 It depends on the edition:
 
@@ -241,13 +241,13 @@ If you move the folder of a portable edition after registering, a bar suggests u
 
 Before deleting the portable edition, select **Unregister from this PC** to remove the right-click menu, associations, jump list and temporary files together. Then delete the folder.
 
-If you right-click the HexEditor icon on the taskbar, the jump list shows pinned and recent files and common actions.
+If you right-click the TekuTeku Hex Editor icon on the taskbar, the jump list shows pinned and recent files and common actions.
 
 ## Privacy and network {#privacy}
 
-HexEditor does not send usage data, crash information, settings or information about the files you open anywhere. There is no setting for sending them either.
+TekuTeku Hex Editor does not send usage data, crash information, settings or information about the files you open anywhere. There is no setting for sending them either.
 
-HexEditor uses the internet only in these cases:
+TekuTeku Hex Editor uses the internet only in these cases:
 
 | Feature | Destination |
 | --- | --- |
@@ -260,11 +260,11 @@ In **Tools > Settings > Privacy** you can turn these off individually or all tog
 
 Remote data sources and script network access connect only to destinations you specify, and only when you allow it. Offline mode does not cover them.
 
-The first time you start HexEditor, the start page lists the features that use the network. Logs stay on this computer and never contain file contents.
+The first time you start TekuTeku Hex Editor, the start page lists the features that use the network. Logs stay on this computer and never contain file contents.
 
 ## Updates {#updates}
 
-HexEditor checks for updates 30 seconds after startup and then every 24 hours. You can check at any time with **Help > Check for updates**. A manual check always shows a result.
+TekuTeku Hex Editor checks for updates 30 seconds after startup and then every 24 hours. You can check at any time with **Help > Check for updates**. A manual check always shows a result.
 
 In **Tools > Settings > Updates** you can choose:
 

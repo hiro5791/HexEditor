@@ -14,7 +14,7 @@
         hexed &lt;ファイル&gt; [オプション]      ('hexed open &lt;ファイル&gt;' と同じ)
 
 コマンド:
-  open      ファイル・ディスク・プロセスを HexEditor のウィンドウで開く
+  open      ファイル・ディスク・プロセスを TekuTeku Hex Editor のウィンドウで開く
   hash      ハッシュ・チェックサムの計算と検証
   dump      Hex ダンプの出力
   compare   2 つのファイルの比較
@@ -45,7 +45,7 @@ PowerShell では $ を含む値を単一引用符で囲んでください (例:
 
   <data name="Cli_Help_open" xml:space="preserve"><value>使い方: hexed open [パス...] [オプション]
 
-ファイルを HexEditor のウィンドウで開きます。HexEditor が起動していれば、そのウィンドウのタブとして開きます。
+ファイルを TekuTeku Hex Editor のウィンドウで開きます。TekuTeku Hex Editor が起動していれば、そのウィンドウのタブとして開きます。
 相対パスは現在のフォルダを基準にします。
 
 オプション:
@@ -179,7 +179,7 @@ PowerShell では $ を含む値を単一引用符で囲んでください (例:
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>使い方: hexed convert &lt;入力&gt; &lt;出力&gt; [オプション]
 
-HexEditor のインポート・エクスポート形式の間で変換します。
+TekuTeku Hex Editor のインポート・エクスポート形式の間で変換します。
 
 オプション:
       --from &lt;形式&gt;         入力の形式 (既定: 内容と拡張子から判定)
@@ -331,7 +331,7 @@ PowerShell では $ を含む値を単一引用符で囲んでください (例:
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>不明な疑似翻訳です: {0}。qps-ploc か qps-plocm を指定してください。</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>hexed.exe と同じフォルダに HexEditor.exe が見つかりません。</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>{0} を起動できません: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>ドキュメントが閉じられる前に HexEditor が終了コード {0} で終わりました。</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>ドキュメントが閉じられる前に TekuTeku Hex Editor が終了コード {0} で終わりました。</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>登録をすべて解除しました。</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>解除しました: {0}</value></data>

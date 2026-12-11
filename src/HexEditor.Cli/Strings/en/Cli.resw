@@ -14,7 +14,7 @@
        hexed &lt;file&gt; [options]          (same as: hexed open &lt;file&gt;)
 
 Commands:
-  open      Open files, disks or processes in the HexEditor window
+  open      Open files, disks or processes in the TekuTeku Hex Editor window
   hash      Compute and verify hashes and checksums
   dump      Print a hex dump
   compare   Compare two files
@@ -46,8 +46,8 @@ quotes (for example '$1F00').</value></data>
 
   <data name="Cli_Help_open" xml:space="preserve"><value>Usage: hexed open [paths...] [options]
 
-Opens files in the HexEditor window. If HexEditor is already running, the files open as tabs
-there. Relative paths are resolved from the current folder.
+Opens files in the TekuTeku Hex Editor window. If TekuTeku Hex Editor is already running,
+the files open as tabs there. Relative paths are resolved from the current folder.
 
 Options:
   -g, --offset &lt;expr&gt;      Put the cursor at this position (for example 0x1000 or end-16)
@@ -182,7 +182,7 @@ Exit codes: 1 verification failed, 8 the patch is broken.</value></data>
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>Usage: hexed convert &lt;input&gt; &lt;output&gt; [options]
 
-Converts a file between the import/export formats of HexEditor.
+Converts a file between the import/export formats of TekuTeku Hex Editor.
 
 Options:
       --from &lt;format&gt;       Input format (default: detected from the content and extension)
@@ -335,7 +335,7 @@ In PowerShell, put values that contain $ in single quotes (for example '$1F00').
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Unknown pseudo-locale: {0}. Use qps-ploc or qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>HexEditor.exe was not found next to hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>Cannot start {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor exited with code {0} before the documents were closed.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor exited with code {0} before the documents were closed.</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>All registrations were removed.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Removed: {0}</value></data>

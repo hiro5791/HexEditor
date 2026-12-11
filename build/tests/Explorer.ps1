@@ -146,7 +146,7 @@ function Get-ContextMenuVerbs([string]$Path) {
 }
 
 function Get-HexEditorVerb([string]$Path) {
-    Get-ContextMenuVerbs $Path | Where-Object { ($_.Name -replace '&', '') -like '*HexEditor*' } | Select-Object -First 1
+    Get-ContextMenuVerbs $Path | Where-Object { ($_.Name -replace '&', '') -like '*Hex Editor*' } | Select-Object -First 1
 }
 
 # Packages with an identity for HexEditor (the MSIX version, or a sparse package of UI-55 spec 2).

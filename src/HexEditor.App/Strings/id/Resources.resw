@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>Salin</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>Tempel</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>Tempel Timpa</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor: {0} byte. Hanya dapat ditempel di dalam HexEditor.]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor: {0} byte. Hanya dapat ditempel di dalam TekuTeku Hex Editor.]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>{0} byte yang melewati akhir dokumen berpanjang tetap ini tidak ditempel.</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>Bentuk teks dari pilihan melebihi batas papan klip, sehingga hanya data biner yang disalin.</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>Pulihkan perubahan yang belum disimpan</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>HexEditor tidak ditutup secara normal terakhir kali. Anda dapat memulihkan perubahan yang belum disimpan di bawah ini.</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>TekuTeku Hex Editor tidak ditutup secara normal terakhir kali. Anda dapat memulihkan perubahan yang belum disimpan di bawah ini.</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>Pulihkan</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>Buang</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>Nanti</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>Belum disimpan ke file</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>File asli telah berubah sejak saat itu, sehingga konten yang dipulihkan mungkin tidak benar. File dibuka sebagai baca-saja.</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>Tidak dapat memulihkan: {0} Data pemulihan tetap disimpan.</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Tidak dapat menyimpan data pemulihan ({0}). Jika HexEditor tertutup secara tidak terduga, perubahan yang belum disimpan akan hilang.</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Tidak dapat menyimpan data pemulihan ({0}). Jika TekuTeku Hex Editor tertutup secara tidak terduga, perubahan yang belum disimpan akan hilang.</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>Penyimpanan terhenti. Anda dapat mengembalikan file ke kondisi sebelum disimpan.</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>Kembalikan</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>HexEditor tertutup secara tidak terduga terakhir kali.</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>TekuTeku Hex Editor tertutup secara tidak terduga terakhir kali.</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>Buka info kerusakan</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>Laporkan masalah</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>HexEditor tertutup secara tidak terduga. Tempelkan isi file info kerusakan di bawah ini. File tersebut tidak berisi konten file Anda.</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>TekuTeku Hex Editor tertutup secara tidak terduga. Tempelkan isi file info kerusakan di bawah ini. File tersebut tidak berisi konten file Anda.</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>Browser tidak dapat dibuka, sehingga tautan disalin ke papan klip.</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>{0} lainnya</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>Pemberitahuan</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>Riwayat pemberitahuan</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>(Administrator)</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>(Mode Aman)</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>File pengaturan tidak dapat dibaca, sehingga HexEditor dimulai dengan pengaturan default. File yang rusak tetap disimpan.</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>File pengaturan tidak dapat dibaca, sehingga TekuTeku Hex Editor dimulai dengan pengaturan default. File yang rusak tetap disimpan.</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>Buka folder</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>File pengaturan ditulis oleh versi HexEditor yang lebih baru, sehingga perubahan pengaturan tidak akan disimpan.</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>File pengaturan ditulis oleh versi TekuTeku Hex Editor yang lebih baru, sehingga perubahan pengaturan tidak akan disimpan.</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>File pengaturan yang diedit memiliki kesalahan ({0}). Pengaturan sebelumnya masih digunakan.</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>Tampilan</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>Tema</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>Bantuan</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>Dokumentasi</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>Laporkan Masalah...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>Tentang HexEditor</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>Tentang TekuTeku Hex Editor</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>F</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>B</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>K</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>Berjalan sebagai administrator</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>Buka folder data</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>HexEditor tidak mengirim telemetri. HexEditor tidak pernah mengirim data penggunaan, laporan kerusakan, pengaturan, atau informasi file ke mana pun. Tidak ada fitur yang menggunakan jaringan di versi ini (tautan bantuan dibuka di browser Anda).</value></data>
-  <data name="About_License" xml:space="preserve"><value>HexEditor adalah perangkat lunak sumber terbuka dengan Lisensi MIT.</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>TekuTeku Hex Editor tidak mengirim telemetri. TekuTeku Hex Editor tidak pernah mengirim data penggunaan, laporan kerusakan, pengaturan, atau informasi file ke mana pun. Tidak ada fitur yang menggunakan jaringan di versi ini (tautan bantuan dibuka di browser Anda).</value></data>
+  <data name="About_License" xml:space="preserve"><value>TekuTeku Hex Editor adalah perangkat lunak sumber terbuka dengan Lisensi MIT.</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>Salin info</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>Lisensi pihak ketiga</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>File lisensi tidak ditemukan.</value></data>
@@ -315,8 +315,8 @@ Panjang: {2} ({3} byte)</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Pengaturan tidak akan disimpan karena folder data tidak dapat ditulisi.</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>Ekspor pengaturan</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>{0} item pemulihan yang lebih lama dari 30 hari telah dihapus.</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>HexEditor tidak dapat dimulai.
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>TekuTeku Hex Editor tidak dapat dimulai.
 
 {0}
 
@@ -351,7 +351,7 @@ Detail ditulis ke:
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>Tulis tanpa perlindungan</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>Dokumen ini baca-saja, sehingga tidak dapat ditimpa. Gunakan Simpan Sebagai.</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>Penyimpanan gagal, sehingga file dikembalikan ke kondisi sebelum disimpan.</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>Penyimpanan gagal dan hanya sebagian file yang ditulis ulang. Anda dapat memulihkannya saat HexEditor dimulai lagi.</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>Penyimpanan gagal dan hanya sebagian file yang ditulis ulang. Anda dapat memulihkannya saat TekuTeku Hex Editor dimulai lagi.</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0} ({1} byte)</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>{0} byte</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>Teks bukan urutan byte hex, sehingga ditempel sebagai teks.</value></data>
@@ -359,11 +359,11 @@ Detail ditulis ke:
   <data name="PasteTruncate_Title" xml:space="preserve"><value>Tempel hingga akhir?</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>Panjang dokumen ini tidak dapat diubah. {0} byte dari data yang ditempel melewati akhir dan tidak akan ditempel.</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>Tempel hingga akhir</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>Aplikasi lain masih dapat menulis ke file ini. Jika file diubah di luar HexEditor, perubahan yang belum disimpan mungkin tidak tersimpan dengan benar.</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>Aplikasi lain masih dapat menulis ke file ini. Jika file diubah di luar TekuTeku Hex Editor, perubahan yang belum disimpan mungkin tidak tersimpan dengan benar.</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>Ada begitu banyak pengeditan sehingga batas memori ({0}) terlampaui. Menyimpan akan mengurangi penggunaan memori.</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>Menyimpan data yang disalin dari {0}</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>Simpan data yang disalin?</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>Agar {0} data yang disalin tetap tersedia setelah ditutup, HexEditor akan menulisnya ke penyimpanan sementara.</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>Agar {0} data yang disalin tetap tersedia setelah ditutup, TekuTeku Hex Editor akan menulisnya ke penyimpanan sementara.</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>Tulis dan tutup</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>Kosongkan papan klip dan tutup</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>Data yang disalin tidak dapat disimpan, sehingga papan klip dikosongkan.</value></data>
@@ -502,13 +502,13 @@ Detail ditulis ke:
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>Memulai</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>Tutup</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>Bahasa tampilan</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Bahasa tampilan baru digunakan saat HexEditor dimulai lagi.</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Bahasa tampilan baru digunakan saat TekuTeku Hex Editor dimulai lagi.</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>Tema</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>Gunakan pengaturan sistem</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>Terang</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>Gelap</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>Pintasan keyboard</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>HexEditor menggunakan internet hanya untuk memeriksa pembaruan, mengunduh templat, plug-in, dan komponen saat Anda memintanya, serta membuka halaman bantuan dan laporan di browser. Anda dapat menonaktifkannya di Pengaturan &gt; Privasi.</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>TekuTeku Hex Editor menggunakan internet hanya untuk memeriksa pembaruan, mengunduh templat, plug-in, dan komponen saat Anda memintanya, serta membuka halaman bantuan dan laporan di browser. Anda dapat menonaktifkannya di Pengaturan &gt; Privasi.</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>Pulihkan sesi sebelumnya</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>File terbaru</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>Tampilkan semua...</value></data>
@@ -517,7 +517,7 @@ Detail ditulis ke:
   <data name="Session_Missing" xml:space="preserve"><value>File tidak ditemukan: {0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>Tutup</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>Cari lokasi...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>File telah berubah sejak HexEditor terakhir ditutup.</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>File telah berubah sejak TekuTeku Hex Editor terakhir ditutup.</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>File diubah oleh aplikasi lain, sehingga dimuat ulang.</value></data>
   <data name="External_Changed" xml:space="preserve"><value>{0} diubah oleh aplikasi lain.</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>{0} diubah oleh aplikasi lain. Perubahan Anda yang belum disimpan dan perubahan aplikasi lain kini tercampur.</value></data>
@@ -760,7 +760,7 @@ Detail ditulis ke:
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>Cari pengaturan</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>Cari pengaturan</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>Perlu dimulai ulang</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Beberapa perubahan berlaku setelah HexEditor dimulai ulang.</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Beberapa perubahan berlaku setelah TekuTeku Hex Editor dimulai ulang.</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>Mulai ulang sekarang</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>Opsi lainnya</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>Atur ulang kategori ini ke default</value></data>
@@ -802,7 +802,7 @@ Detail ditulis ke:
   <data name="Settings_ImportTitle" xml:space="preserve"><value>Impor pengaturan</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>Impor</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>File terlalu besar.</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>File dibuat oleh versi HexEditor yang lebih baru dan tidak dapat diimpor: {0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>File dibuat oleh versi TekuTeku Hex Editor yang lebih baru dan tidak dapat diimpor: {0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>File tidak dapat diimpor: {0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>Nilai tidak valid dilewati: {0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>Diimpor.</value></data>
@@ -932,7 +932,7 @@ Detail ditulis ke:
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>Normal</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>Debug</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>Simpan dump memori saat terjadi kerusakan</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Menyimpan dump memori kecil untuk pemecahan masalah saat HexEditor mengalami kerusakan.</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Menyimpan dump memori kecil untuk pemecahan masalah saat TekuTeku Hex Editor mengalami kerusakan.</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>Buka baca-saja</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>buka baca-saja lihat saja lindungi view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>Buka disk...</value></data>
@@ -979,7 +979,7 @@ Detail ditulis ke:
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>H</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>Hash</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>Saat memulai</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Apakah tab dari sesi sebelumnya dibuka kembali saat HexEditor dimulai.</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Apakah tab dari sesi sebelumnya dibuka kembali saat TekuTeku Hex Editor dimulai.</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>Pulihkan sesi sebelumnya</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>Tawarkan pemulihan di halaman awal</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>Mulai tanpa file</value></data>
@@ -1317,7 +1317,7 @@ Detail ditulis ke:
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>Mengunduh versi {0}</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>Mode offline aktif</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>Buka halaman ini?</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>Mode offline aktif. HexEditor akan membuka alamat ini di browser Anda:</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>Mode offline aktif. TekuTeku Hex Editor akan membuka alamat ini di browser Anda:</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>Alamat</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>Buka di browser</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>Salin alamat</value></data>
@@ -1331,21 +1331,21 @@ Detail ditulis ke:
   <data name="Language_Item" xml:space="preserve"><value>{0} ({1}, ditinjau {2}%)</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>Bahasa tampilan berubah setelah dimulai ulang.</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>Mulai ulang sekarang</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>HexEditor tidak dapat dimulai ulang. Mulai ulang secara manual.</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>TekuTeku Hex Editor tidak dapat dimulai ulang. Mulai ulang secara manual.</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>Disematkan</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>Terbaru</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>Jendela baru</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>Buka disk</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>File baru</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>Buka dengan HexEditor</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>Proyek HexEditor</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Ruang kerja HexEditor</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>Buka dengan TekuTeku Hex Editor</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>Proyek TekuTeku Hex Editor</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Ruang kerja TekuTeku Hex Editor</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>File biner</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Menu klik kanan Explorer mengarah ke lokasi lama HexEditor.</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Menu klik kanan Explorer mengarah ke lokasi lama TekuTeku Hex Editor.</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>Perbarui</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>Batalkan pendaftaran</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>Integrasi Explorer tidak dapat diubah: {0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>Impor pengaturan dari {0} HexEditor</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>Impor pengaturan dari {0} TekuTeku Hex Editor</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>Pengaturan telah diimpor.</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>Beberapa pengaturan tidak dapat diimpor: {0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>versi penginstal</value></data>
@@ -1387,17 +1387,17 @@ Detail ditulis ke:
   <data name="SetSection_Network" xml:space="preserve"><value>Fitur yang menggunakan jaringan</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>jaringan internet koneksi offline privasi network internet connection offline privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>Daftarkan</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>"Buka dengan HexEditor" sudah terdaftar.</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>"Buka dengan HexEditor" belum terdaftar.</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>"Buka dengan TekuTeku Hex Editor" sudah terdaftar.</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>"Buka dengan TekuTeku Hex Editor" belum terdaftar.</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>Dikelola oleh pengaturan Windows.</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>Tidak tersedia di build ini.</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>Status pendaftaran tidak dapat dibaca.</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Edisi HexEditor lain juga terdaftar. Menu mungkin menampilkan dua item.</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Edisi TekuTeku Hex Editor lain juga terdaftar. Menu mungkin menampilkan dua item.</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>Batalkan pendaftaran dari PC ini</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>copot hapus registri portabel uninstall remove registry portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Menghapus apa yang didaftarkan salinan HexEditor ini di PC ini: menu klik kanan, asosiasi file, jump list, pendaftaran pemberitahuan, dan file sementara.</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Menghapus apa yang didaftarkan salinan TekuTeku Hex Editor ini di PC ini: menu klik kanan, asosiasi file, jump list, pendaftaran pemberitahuan, dan file sementara.</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>Batalkan pendaftaran dari PC ini</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Pendaftaran HexEditor dari PC ini telah dibatalkan. Hapus folder HexEditor untuk menyelesaikan pencopotan.</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Pendaftaran TekuTeku Hex Editor dari PC ini telah dibatalkan. Hapus folder HexEditor untuk menyelesaikan pencopotan.</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>Beberapa item tidak dapat dihapus: {0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>Pemeriksaan dan unduhan pembaruan</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>Mengunduh templat dan plugin</value></data>
@@ -2156,7 +2156,7 @@ Detail ditulis ke:
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>Jendela yang terakhir aktif</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>Jendela baru</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Memulai tanpa file membuka jendela baru</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Saat HexEditor sudah berjalan, memulainya lagi tanpa file akan membuka jendela baru, bukan hanya membawa jendela yang ada ke depan.</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Saat TekuTeku Hex Editor sudah berjalan, memulainya lagi tanpa file akan membuka jendela baru, bukan hanya membawa jendela yang ada ke depan.</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>Tidak ada jendela lain.</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>Ini satu-satunya tab di jendela.</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>Tab tidak dapat dipindahkan lebih jauh.</value></data>
@@ -2478,12 +2478,12 @@ Detail ditulis ke:
   <data name="Recovery_TempDetails" xml:space="preserve"><value>File sementara tertinggal dari penyimpanan yang tidak selesai. File itu sendiri tidak diubah.</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>Hapus</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>Tidak dapat menghapusnya: {0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Salinan HexEditor ini dikelola oleh Windows. Untuk menghapusnya, copot pemasangannya dari Pengaturan &gt; Aplikasi.</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Salinan HexEditor ini tidak mendaftarkan apa pun di PC ini.</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>Pendaftaran HexEditor di PC ini telah dihapus.</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Salinan TekuTeku Hex Editor ini dikelola oleh Windows. Untuk menghapusnya, copot pemasangannya dari Pengaturan &gt; Aplikasi.</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Salinan TekuTeku Hex Editor ini tidak mendaftarkan apa pun di PC ini.</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>Pendaftaran TekuTeku Hex Editor di PC ini telah dihapus.</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>; </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Menu klik kanan "Buka dengan HexEditor"</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Menu klik kanan "Buka dengan TekuTeku Hex Editor"</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>Asosiasi file</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths (dialog Jalankan)</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>Baris perintah (PATH)</value></data>
@@ -2497,7 +2497,7 @@ Detail ditulis ke:
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>Terdaftar.</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>Tidak terdaftar.</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>Terdaftar, tetapi mengarah ke lokasi lama: {0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>Didaftarkan oleh salinan HexEditor lain: {0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>Didaftarkan oleh salinan TekuTeku Hex Editor lain: {0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>Ekstensi lain (mis. .hex)</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>Tambah</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>Perubahan berlaku saat Anda mendaftarkan asosiasi file berikutnya.</value></data>
@@ -2512,23 +2512,23 @@ Detail ditulis ke:
   <data name="Update_ReturnToStable" xml:space="preserve"><value>Kembali ke versi stabil terbaru sekarang</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>Anda menggunakan versi pratinjau di saluran stabil. Versi ini tidak akan diperbarui sampai versi stabil yang lebih baru dirilis.</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>Kembali ke versi stabil?</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>HexEditor akan beralih ke versi stabil terbaru, yang lebih lama daripada versi yang Anda gunakan. Pengaturan fitur yang lebih baru mungkin diabaikan.</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>TekuTeku Hex Editor akan beralih ke versi stabil terbaru, yang lebih lama daripada versi yang Anda gunakan. Pengaturan fitur yang lebih baru mungkin diabaikan.</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>Impor pengaturan dari edisi lain</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>impor migrasi penginstal portabel edisi import migrate installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>Pengaturan edisi HexEditor lain ditemukan di PC ini. Folder edisi lain tersebut tidak diubah.</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>Tidak ditemukan pengaturan edisi HexEditor lain di PC ini.</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>Pengaturan edisi TekuTeku Hex Editor lain ditemukan di PC ini. Folder edisi lain tersebut tidak diubah.</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>Tidak ditemukan pengaturan edisi TekuTeku Hex Editor lain di PC ini.</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>Impor pengaturan</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>Pilih yang akan diimpor dari {0} HexEditor.</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>Pilih yang akan diimpor dari {0} TekuTeku Hex Editor.</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>Impor</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>Pencopotan</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>copot hapus ekspor cadangan uninstall remove export backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>Mencopot HexEditor juga menghapus pengaturannya. Ekspor pengaturan Anda jika Anda memerlukannya.</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>Mencopot TekuTeku Hex Editor juga menghapus pengaturannya. Ekspor pengaturan Anda jika Anda memerlukannya.</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>Hapus data saya saat mencopot</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Menghapus pengaturan, log, dan data pemulihan saat HexEditor dicopot. Data yang disimpan akan digunakan saat Anda memasang HexEditor lagi.</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>File pengaturan tidak dapat dibaca ({0}). HexEditor dimulai dengan pengaturan default, dan perubahan pengaturan tidak disimpan dalam sesi ini.</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Menghapus pengaturan, log, dan data pemulihan saat TekuTeku Hex Editor dicopot. Data yang disimpan akan digunakan saat Anda memasang TekuTeku Hex Editor lagi.</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>File pengaturan tidak dapat dibaca ({0}). TekuTeku Hex Editor dimulai dengan pengaturan default, dan perubahan pengaturan tidak disimpan dalam sesi ini.</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>File pengaturan yang diedit memiliki kesalahan (baris {0}). Pengaturan sebelumnya tetap digunakan.</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>Pengaturan tidak dapat disimpan: {0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>File pintasan keyboard ditulis oleh versi HexEditor yang lebih baru, sehingga perubahan pintasan tidak disimpan.</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>File pintasan keyboard ditulis oleh versi TekuTeku Hex Editor yang lebih baru, sehingga perubahan pintasan tidak disimpan.</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>File bukan JSON yang valid.</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>"command" tidak ada.</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>"key" tidak valid: {0}</value></data>
@@ -2536,7 +2536,7 @@ Detail ditulis ke:
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>Preset {0} tidak ada.</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>Preset {0} memiliki kesalahan (baris {1}).</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>File bukan JSON yang valid (baris {0}).</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Ini bukan file pengaturan HexEditor.</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Ini bukan file pengaturan TekuTeku Hex Editor.</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>$schemaVersion tidak ada.</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>{0} tidak dipulihkan karena ditetapkan ke "{1}".</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>Nama bahasa Inggris</value></data>
@@ -2797,14 +2797,14 @@ Detail ditulis ke:
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Sesuaikan tempel timpa dengan pilihan</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Jika ada pilihan, Ctrl+B tidak menulis lebih dari panjang yang dipilih.</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>Ukuran papan klip maksimum (MiB)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Pilihan yang lebih besar hanya dapat ditempel di dalam HexEditor (1 hingga 2048 MiB).</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Pilihan yang lebih besar hanya dapat ditempel di dalam TekuTeku Hex Editor (1 hingga 2048 MiB).</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>Pemisah dalam hex yang disalin</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>Teks di antara byte saat Anda menyalin dari kolom Hex, mis. spasi atau koma.</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>Huruf besar dalam hex yang disalin</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>Menyalin DE AD, bukan de ad.</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Byte per baris dalam hex yang disalin</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Menyisipkan jeda baris setelah sejumlah byte ini. 0 tidak menambahkan jeda baris.</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Pilihan ({0}) terlalu besar untuk diberikan ke aplikasi lain. Anda dapat menempelnya di dalam HexEditor.</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Pilihan ({0}) terlalu besar untuk diberikan ke aplikasi lain. Anda dapat menempelnya di dalam TekuTeku Hex Editor.</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>Jumlah rentang maksimum dalam multi-pilihan</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>Penambahan rentang melebihi jumlah ini ditolak. 1.000 hingga 10.000.000.</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>Jumlah baris maksimum untuk edit persegi panjang yang mengubah panjang</value></data>
@@ -3646,10 +3646,10 @@ Detail ditulis ke:
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>Karakter kontrol</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>Bit tinggi diset</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Penanda HexEditor</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Penanda TekuTeku Hex Editor</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV (UTF-8)</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>Tag wxHexEditor</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>Proyek HexEditor</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>Proyek TekuTeku Hex Editor</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>Legenda</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>Hitung di seluruh dokumen</value></data>
@@ -3997,7 +3997,7 @@ Detail ditulis ke:
   <data name="Export_LineLength" xml:space="preserve"><value>Karakter per baris (0: tanpa pemisah baris)</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>Aman untuk URL</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>Padding (=)</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>Ruang kerja HexEditor</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>Ruang kerja TekuTeku Hex Editor</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>Ruang kerja {0} disimpan.</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>Tidak dapat menyimpan ruang kerja: {0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>Tidak dapat membuka ruang kerja {0}: {1}</value></data>
@@ -4619,7 +4619,7 @@ Detail ditulis ke:
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>Interval penyegaran peta memori (detik)</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>Default “Buka sebagai baca-saja” di dialog Buka proses.</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>Buka proses sebagai baca-saja secara default</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Helper berakhir selang waktu ini setelah disk atau proses terakhir yang dibuka melaluinya ditutup. 0 mempertahankannya sampai HexEditor keluar. Jika diperlukan lagi, Windows akan meminta hak administrator lagi.</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Helper berakhir selang waktu ini setelah disk atau proses terakhir yang dibuka melaluinya ditutup. 0 mempertahankannya sampai TekuTeku Hex Editor keluar. Jika diperlukan lagi, Windows akan meminta hak administrator lagi.</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>Tutup helper administrator setelah (menit)</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>Permintaan ke proses helper administrator yang memakan waktu lebih lama akan gagal; pembacaan menjadi tidak terbaca.</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>Batas waktu permintaan helper administrator (detik)</value></data>
@@ -5333,8 +5333,8 @@ Detail ditulis ke:
   <data name="Helper_Tampered" xml:space="preserve"><value>Proses helper administrator mungkin telah dirusak, sehingga tidak dimulai.</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>Unduh edisi penginstal atau portabel</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>Saat berjalan sebagai administrator, file tidak dapat diseret dari File Explorer.</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Untuk menjalankan HexEditor sebagai administrator: 1. Tutup HexEditor. 2. Klik kanan HexEditor.exe di File Explorer. 3. Pilih “Jalankan sebagai administrator”.</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Untuk menjalankan HexEditor sebagai administrator: 1. Tutup HexEditor. 2. Klik kanan HexEditor di menu Mulai. 3. Pilih “Lainnya” &gt; “Jalankan sebagai administrator”.</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Untuk menjalankan TekuTeku Hex Editor sebagai administrator: 1. Tutup TekuTeku Hex Editor. 2. Klik kanan HexEditor.exe di File Explorer. 3. Pilih “Jalankan sebagai administrator”.</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Untuk menjalankan TekuTeku Hex Editor sebagai administrator: 1. Tutup TekuTeku Hex Editor. 2. Klik kanan TekuTeku Hex Editor di menu Mulai. 3. Pilih “Lainnya” &gt; “Jalankan sebagai administrator”.</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>Proses tidak dapat dibuka karena hak administrator tidak diberikan.</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>Tulis langsung</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>Proses helper administrator sedang berjalan</value></data>
@@ -5913,7 +5913,7 @@ Tetap simpan?</value></data>
   <data name="Script_TimeLimit" xml:space="preserve"><value>Skrip "{0}" telah berjalan lebih dari {1} detik.</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>Lanjutkan ({0} detik lagi)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>Jalankan skrip "{0}"?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>HexEditor berjalan sebagai administrator. Skrip ini berjalan dengan hak administrator dan dapat melakukan hal yang memengaruhi seluruh PC.</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor berjalan sebagai administrator. Skrip ini berjalan dengan hak administrator dan dapat melakukan hal yang memengaruhi seluruh PC.</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>Nama: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>Pembuat: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>Kode ini dapat melakukan apa saja di PC Anda dengan hak Anda (termasuk membaca dan menulis file serta komunikasi jaringan). Jalankan hanya kode dari pembuat yang Anda percayai.</value></data>
@@ -6044,9 +6044,9 @@ Diunduh dari: {2}</value></data>
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>Selalu percayai plugin dari {0}</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>Aktifkan</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>Jangan aktifkan</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>HexEditor berjalan sebagai administrator. Plugin ini berjalan dengan hak administrator dan dapat memengaruhi seluruh PC.</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor berjalan sebagai administrator. Plugin ini berjalan dengan hak administrator dan dapat memengaruhi seluruh PC.</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>Muat plugin sebagai administrator?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>HexEditor berjalan sebagai administrator. Plugin berikut berjalan dengan hak administrator dan dapat memengaruhi seluruh PC:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>TekuTeku Hex Editor berjalan sebagai administrator. Plugin berikut berjalan dengan hak administrator dan dapat memengaruhi seluruh PC:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>— belum dipercaya</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>Muat</value></data>
@@ -6056,7 +6056,7 @@ Diunduh dari: {2}</value></data>
   <data name="Plugin_RetryButton" xml:space="preserve"><value>Coba lagi saat restart</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>Plugin "{0}" tidak akan dimuat setelah restart.</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>Nonaktifkan plugin?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>HexEditor berakhir tiba-tiba terakhir kali, mungkin karena plugin "{0}". Nonaktifkan?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>TekuTeku Hex Editor berakhir tiba-tiba terakhir kali, mungkin karena plugin "{0}". Nonaktifkan?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>Tetap aktif</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>Perintah plugin ini tidak dapat dijalankan sekarang.</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>Perintah "{0}" dari plugin "{1}" gagal. Lihat panel keluaran.</value></data>
@@ -6592,7 +6592,7 @@ Tipe: {4}</value></data>
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>Komponen skrip C#</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn komponen cache versi hapus</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>Versi terinstal: {0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Versi lain terinstal ({0}). Tambahkan komponen untuk versi HexEditor ini.</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Versi lain terinstal ({0}). Tambahkan komponen untuk versi TekuTeku Hex Editor ini.</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>Belum terinstal. Skrip C# memerlukan komponen ini.</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>Tambahkan...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>Hapus</value></data>
@@ -7294,7 +7294,7 @@ Tipe: {4}</value></data>
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>Templat online</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>Otomatisasi eksternal</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>Izinkan otomatisasi eksternal (JSON-RPC melalui named pipe)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Program lain di akun Anda (PowerShell, Python, alat uji) dapat mengoperasikan HexEditor. Koneksi pertama dari setiap program meminta izin Anda. Nonaktif secara default.</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Program lain di akun Anda (PowerShell, Python, alat uji) dapat mengoperasikan TekuTeku Hex Editor. Koneksi pertama dari setiap program meminta izin Anda. Nonaktif secara default.</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>Otomatisasi eksternal: aktif</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>({0} terhubung)</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>Dioperasikan oleh program eksternal: {0}</value></data>
@@ -7302,7 +7302,7 @@ Tipe: {4}</value></data>
   <data name="RpcTrust_Title" xml:space="preserve"><value>Izinkan koneksi dari {0}?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>Program: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>Ditandatangani oleh: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>Program ini ingin mengoperasikan HexEditor melalui otomatisasi eksternal. Program dapat membaca dan mengedit dokumen yang terbuka, membuka dan menyimpan file, serta menggunakan fungsi otomatisasi lainnya. Izinkan hanya program yang Anda percayai.</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>Program ini ingin mengoperasikan TekuTeku Hex Editor melalui otomatisasi eksternal. Program dapat membaca dan mengedit dokumen yang terbuka, membuka dan menyimpan file, serta menggunakan fungsi otomatisasi lainnya. Izinkan hanya program yang Anda percayai.</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>Program tidak memiliki tanda tangan digital yang valid.</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>Izinkan kali ini</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>Jangan izinkan</value></data>
@@ -7314,7 +7314,7 @@ Tipe: {4}</value></data>
   <data name="RpcClients_Module" xml:space="preserve"><value>Modul PowerShell: {0} (Import-Module). Daftar metode: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>Belum ada program yang diizinkan secara permanen.</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>Diizinkan pada {0}</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Memerlukan HexEditor {0} atau yang lebih baru</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Memerlukan TekuTeku Hex Editor {0} atau yang lebih baru</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>Buat patch...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>ips ups bps hexpatch diff tambalan</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>Terapkan patch...</value></data>
@@ -7372,7 +7372,7 @@ Tipe: {4}</value></data>
   <data name="HistorySave_FullHash" xml:space="preserve"><value>Sertakan SHA-256 dari seluruh file asli (lambat untuk file besar)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>Perkiraan ukuran: {0} ({1} simpul)</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>Simpan</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>Riwayat HexEditor</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>Riwayat TekuTeku Hex Editor</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>Ruang kosong tidak cukup untuk menyimpan riwayat: dibutuhkan {0}, tetapi hanya {1} yang kosong.</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>Menyimpan riwayat</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>Riwayat disimpan ke {0}.</value></data>
@@ -7466,12 +7466,12 @@ Ditampilkan: {2}</value></data>
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Patch HexEditor (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Patch TekuTeku Hex Editor (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>Menerapkan sendiri (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>IPS tidak dapat merepresentasikan perubahan pada offset 16 MiB (0x1000000) atau lebih.</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>IPS32 tidak dapat merepresentasikan perubahan pada offset 4 GiB atau lebih.</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>Build ini tidak menyertakan program penerap patch.</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Gunakan IPS32, UPS, BPS, atau format patch HexEditor.</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Gunakan IPS32, UPS, BPS, atau format patch TekuTeku Hex Editor.</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>Buat patch di tab asli dari tampilan tertaut ini.</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>Buat patch</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>Bandingkan</value></data>
@@ -7495,7 +7495,7 @@ Ditampilkan: {2}</value></data>
   <data name="PatchCreate_Computing" xml:space="preserve"><value>Menghitung perbedaan...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>Tidak ada perbedaan.</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>Rekaman: {0}, perkiraan ukuran: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Format ini tidak dapat merepresentasikan penyisipan dan penghapusan secara efisien. Gunakan BPS atau format patch HexEditor.</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Format ini tidak dapat merepresentasikan penyisipan dan penghapusan secara efisien. Gunakan BPS atau format patch TekuTeku Hex Editor.</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>Perbedaan tidak dapat dihitung: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>Buat</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>Membuat patch {0}</value></data>
@@ -10288,5 +10288,5 @@ Koneksi tidak dibuat kecuali Anda memilih untuk mengganti kunci.</value></data>
   <data name="Cmd_help_support" xml:space="preserve"><value>Dukung pengembangan</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>donasi sponsor donate</value></data>
   <data name="Support_Title" xml:space="preserve"><value>Dukung pengembangan</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>HexEditor gratis. Jika bermanfaat bagi Anda, Anda dapat mendukung pengembangannya melalui salah satu layanan ini. Halaman dibuka di browser. HexEditor tidak menangani data pembayaran apa pun.</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>TekuTeku Hex Editor gratis. Jika bermanfaat bagi Anda, Anda dapat mendukung pengembangannya melalui salah satu layanan ini. Halaman dibuka di browser. TekuTeku Hex Editor tidak menangani data pembayaran apa pun.</value></data>
 </root>

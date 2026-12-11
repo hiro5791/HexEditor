@@ -113,7 +113,7 @@ The result is shown with an icon and text, not only color.
 
 1. Select **Verify with checksum file...**. You can also run **Analysis: Verify with checksum file** from the command palette.
 2. Choose a checksum file: `.md5`, `.sha1`, `.sha256`, `.sha512` or `.sfv`.
-3. HexEditor finds the line for the document's file name and checks it. The algorithm comes from the file extension and the length of the value.
+3. TekuTeku Hex Editor finds the line for the document's file name and checks it. The algorithm comes from the file extension and the length of the value.
 
 If there is no line for the file, the message "There's no line for this file." appears and you can choose a line from the file.
 

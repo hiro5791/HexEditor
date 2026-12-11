@@ -14,7 +14,7 @@
               hexed &lt;file&gt; [options]          (те саме, що: hexed open &lt;file&gt;)
 
 Команди:
-  open      Відкрити файли, диски або процеси у вікні HexEditor
+  open      Відкрити файли, диски або процеси у вікні TekuTeku Hex Editor
   hash      Обчислити та перевірити хеші й контрольні суми
   dump      Вивести Hex-дамп
   compare   Порівняти два файли
@@ -46,7 +46,7 @@
 
   <data name="Cli_Help_open" xml:space="preserve"><value>Використання: hexed open [paths...] [options]
 
-Відкриває файли у вікні HexEditor. Якщо HexEditor уже запущено, файли відкриваються в ньому як
+Відкриває файли у вікні TekuTeku Hex Editor. Якщо TekuTeku Hex Editor уже запущено, файли відкриваються в ньому як
 вкладки. Відносні шляхи відраховуються від поточної теки.
 
 Параметри:
@@ -182,7 +182,7 @@
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>Використання: hexed convert &lt;input&gt; &lt;output&gt; [options]
 
-Перетворює файл між форматами імпорту та експорту HexEditor.
+Перетворює файл між форматами імпорту та експорту TekuTeku Hex Editor.
 
 Параметри:
       --from &lt;format&gt;       Вхідний формат (за замовчуванням визначається за вмістом і розширенням)
@@ -335,7 +335,7 @@
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Невідома псевдолокаль: {0}. Використовуйте qps-ploc або qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>HexEditor.exe не знайдено поруч із hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>Не вдалося запустити {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor завершився з кодом {0} до закриття документів.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor завершився з кодом {0} до закриття документів.</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Усі реєстрації видалено.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Видалено: {0}</value></data>

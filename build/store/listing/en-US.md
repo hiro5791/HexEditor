@@ -4,7 +4,7 @@
   スクリーンショットは 09 の UI-47 の自動撮影 (言語ごと) を使う。
 -->
 
-# HexEditor
+# TekuTeku Hex Editor
 
 ## Short description
 
@@ -12,7 +12,7 @@ A hex editor for Windows that opens, edits, searches and saves files and disks o
 
 ## Description
 
-HexEditor opens files of hundreds of GB instantly and keeps memory use small, whatever the size of the file.
+TekuTeku Hex Editor opens files of hundreds of GB instantly and keeps memory use small, whatever the size of the file.
 Edit in the hex column or the text column, in overwrite or insert mode, with unlimited undo. Saving never breaks
 the original file: changes are written to a temporary file first.
 
@@ -21,13 +21,13 @@ the original file: changes are written to a temporary file first.
 - Bookmarks, jump history, go to an offset with expressions such as end-0x10.
 - Light, dark and high contrast themes; full keyboard operation; screen reader support.
 - 23 display languages.
-- No telemetry. HexEditor never sends the contents of your files anywhere.
+- No telemetry. TekuTeku Hex Editor never sends the contents of your files anywhere.
 
 ## Notes
 
 Features that need administrator rights (physical disks, internal disk volumes, memory of elevated processes)
 work in the Microsoft Store version only when you start the whole app with **Run as administrator**
-(Start menu > right-click HexEditor > More > Run as administrator). Memory of your own processes and USB storage
+(Start menu > right-click TekuTeku Hex Editor > More > Run as administrator). Memory of your own processes and USB storage
 volumes work without administrator rights.
 
 ## Keywords

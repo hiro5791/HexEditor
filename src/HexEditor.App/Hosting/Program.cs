@@ -166,8 +166,8 @@ public static class Program
         }
 
         string? log = StartupError.WriteLog(ex, step, logsFolder, Path.GetTempPath());
-        string title = "HexEditor";
-        string message = $"HexEditor couldn't start.\n\n{ex.Message}\n\nDetails were written to:\n{log ?? "-"}";
+        string title = "TekuTeku Hex Editor";
+        string message = $"TekuTeku Hex Editor couldn't start.\n\n{ex.Message}\n\nDetails were written to:\n{log ?? "-"}";
         try
         {
             if (Loc.Get("StartupError_Message") != "StartupError_Message")

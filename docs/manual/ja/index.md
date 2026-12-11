@@ -1,6 +1,6 @@
-# HexEditor マニュアル
+# TekuTeku Hex Editor マニュアル
 
-HexEditor は Windows 向けのバイナリエディタです。どんなに大きなファイル・ディスク・プロセスのメモリも開けて、バイトを表示・編集・検索・解析できます。
+TekuTeku Hex Editor は Windows 向けのバイナリエディタです。どんなに大きなファイル・ディスク・プロセスのメモリも開けて、バイトを表示・編集・検索・解析できます。
 
 初めて使うときは、[はじめに](getting-started.md) から読んでください。
 
@@ -57,7 +57,7 @@ HexEditor は Windows 向けのバイナリエディタです。どんなに大�
 - [プラグイン](plugins.md)
 - [外部からの自動操作](external-automation.md)
 - [自動化 API リファレンス](api-reference.md)
-- [HexEditor のプラグイン SDK](api-plugins.md)
+- [TekuTeku Hex Editor のプラグイン SDK](api-plugins.md)
 - [コマンドライン (hexed)](command-line.md)
 
 ## フォレンジック {#forensics}

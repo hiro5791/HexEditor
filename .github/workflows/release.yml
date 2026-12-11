@@ -345,7 +345,7 @@ jobs:
             # PKG-21 spec 3: the channel of this version (build/publish.ps1 packs with the same name).
             $channel = "win-$arch-" + $(if ($pre) { 'preview' } else { 'stable' })
             $vpkArgs = @('vpk', 'upload', 'github', '--repoUrl', '${{ github.server_url }}/${{ github.repository }}', '--token', '${{ github.token }}',
-              '--tag', '${{ github.ref_name }}', '--releaseName', 'HexEditor ${{ needs.prepare.outputs.version }}', '--merge',
+              '--tag', '${{ github.ref_name }}', '--releaseName', 'TekuTeku Hex Editor ${{ needs.prepare.outputs.version }}', '--merge',
               '--channel', $channel, '--outputDir', "downloaded/HexEditor-Installer-$arch")
             if ($pre) { $vpkArgs += '--pre' }
             dotnet @vpkArgs

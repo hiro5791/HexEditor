@@ -129,7 +129,7 @@ public sealed class PublishingTests : IDisposable
         {
             string text = File.ReadAllText(RepoFile(file));
             Assert.Contains(admin, text);
-            Assert.Contains("HexEditor", text);
+            Assert.Contains("TekuTeku Hex Editor", text);
         }
 
         // Store に提出するパッケージはワークフローの成果物 (store-submission) にだけ置き、Releases には載せない。

@@ -103,7 +103,7 @@ public sealed class WindowLayoutTests
         AppSession app = await ctx.StartAsync(new AppOptions { Hooks = new JsonObject { ["elevated"] = true }, Files = [ctx.TestData("TD-SEQ-1M")] });
         string title = (await app.StateAsync())["title"]!.GetValue<string>();
         Assert.EndsWith("(Administrator)", title, StringComparison.Ordinal);
-        Assert.StartsWith("TD-SEQ-1M.bin - HexEditor", title, StringComparison.Ordinal);
+        Assert.StartsWith("TD-SEQ-1M.bin - TekuTeku Hex Editor", title, StringComparison.Ordinal);
 
         AppSession ja = await ctx.StartAsync(new AppOptions { Profile = ctx.NewProfile(), UiLanguage = "ja", Hooks = new JsonObject { ["elevated"] = true } });
         Assert.EndsWith("(管理者)", (await ja.StateAsync())["title"]!.GetValue<string>(), StringComparison.Ordinal);

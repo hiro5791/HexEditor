@@ -10,10 +10,10 @@
                   and exits with 0
     TC-PKG-03-04  resources.pri has the 23 languages; with German as the user's language the Start menu
                   description (AppListEntry.DisplayInfo.Description) is the German one of resources.pri
-    TC-UI-55-01   Windows 11: the new context menu has one top-level "Open with HexEditor" without a submenu, and
+    TC-UI-55-01   Windows 11: the new context menu has one top-level "Open with TekuTeku Hex Editor" without a submenu, and
                   it starts HexEditor with the selected file (the packaged COM class is also called directly)
     TC-UI-55-04   the COM class answers a null item array with HRESULTs; deleting the file while the menu is open
-                  and choosing "Open with HexEditor" leaves explorer.exe running with the same process IDs
+                  and choosing "Open with TekuTeku Hex Editor" leaves explorer.exe running with the same process IDs
     TC-PKG-28-02  the 1.3.0 package installs as an update of 1.3.0-preview.2 (1.3.999.0) without -ForceUpdateFromAnyVersion
   -TestMsix is a test build (build/publish.ps1 -Distro Msix -TestHooks). -PreviewMsix and -StableMsix are builds
   with -Version 1.3.0-preview.2 and -Version 1.3.0.
@@ -73,11 +73,11 @@ Invoke-TestCase 'TC-PKG-03-01' 'file type associations of the MSIX version' {
     Assert-True (@($handlers | Where-Object { $_ -match 'Hex ?Editor' }).Count -ge 1) 'HexEditor is not an "Open with" handler of .iso'
 }
 
-Invoke-TestCase 'TC-UI-55-01' 'Windows 11 context menu: one top-level "Open with HexEditor"' {
+Invoke-TestCase 'TC-UI-55-01' 'Windows 11 context menu: one top-level "Open with TekuTeku Hex Editor"' {
     if ([Environment]::OSVersion.Version.Build -lt 22000) { Skip-TestCase 'the new context menu exists only on Windows 11 (UI-55 spec 4).' }
     # The packaged COM class (dllhost.exe loads HexEditor.ShellExtension.dll) answers like Explorer asks it.
     $probe = [HexTest.ExplorerNative]::ProbeExplorerCommand($script:ExplorerCommandClsid)
-    Assert-True ($probe[0] -eq 'Open with HexEditor') "GetTitle: '$($probe[0])'"
+    Assert-True ($probe[0] -eq 'Open with TekuTeku Hex Editor') "GetTitle: '$($probe[0])'"
     Assert-True ($probe[4] -eq '0') "GetFlags: $($probe[4]) (ECF_DEFAULT: no submenu)"
     $file = Copy-TestData $TestDataDir 'TD-SEQ-1M' (Join-Path $WorkDir 'menu55\seq.bin')
     Get-Process HexEditor -ErrorAction SilentlyContinue | Stop-Process -Force
@@ -86,9 +86,9 @@ Invoke-TestCase 'TC-UI-55-01' 'Windows 11 context menu: one top-level "Open with
     $window = Open-ExplorerSelection $file
     try {
         # 2. The items of the new menu (UI Automation).
-        $items = @(Get-NewContextMenuItems 'Open with HexEditor')
+        $items = @(Get-NewContextMenuItems 'Open with TekuTeku Hex Editor')
         if ($items.Count -eq 0) { Skip-IfNoContextMenu 'TC-UI-55-01' }
-        Assert-True ($items.Count -eq 1) "$($items.Count) items named 'Open with HexEditor'"
+        Assert-True ($items.Count -eq 1) "$($items.Count) items named 'Open with TekuTeku Hex Editor'"
         Assert-True (-not $items[0].Submenu) 'the item opens a submenu'
         Assert-True ($items[0].ParentType -like '*Menu') "the item is under $($items[0].ParentType), not the top level of the menu"
         # 3. Choose it.
@@ -112,16 +112,16 @@ Invoke-TestCase 'TC-UI-55-04' 'exceptions in the COM server do not crash Explore
     $probe = [HexTest.ExplorerNative]::ProbeExplorerCommand($script:ExplorerCommandClsid)
     Assert-True ($probe[1] -eq '0' -and $probe[2] -eq '0') "GetState: hr $($probe[1]), state $($probe[2])"
     Assert-True ([int]$probe[3] -lt 0) "Invoke with no items returned $($probe[3])"
-    # 3. Open the menu of a file, delete the file, then choose "Open with HexEditor".
+    # 3. Open the menu of a file, delete the file, then choose "Open with TekuTeku Hex Editor".
     $file = Copy-TestData $TestDataDir 'TD-SEQ-1M' (Join-Path $WorkDir 'menu55-deleted\seq-deleted.bin')
     Get-Process HexEditor -ErrorAction SilentlyContinue | Stop-Process -Force
     Enable-NoActivate
     $window = Open-ExplorerSelection $file
     $explorerBefore = Get-ExplorerIds
     try {
-        $items = @(Get-NewContextMenuItems 'Open with HexEditor')
+        $items = @(Get-NewContextMenuItems 'Open with TekuTeku Hex Editor')
         if ($items.Count -eq 0) { Skip-IfNoContextMenu 'TC-UI-55-04' }
-        Assert-True ($items.Count -ge 1) 'the new context menu has no "Open with HexEditor"'
+        Assert-True ($items.Count -ge 1) 'the new context menu has no "Open with TekuTeku Hex Editor"'
         [System.IO.File]::Delete($file)
         Invoke-UiaElement $items[0].Element
         Start-Sleep -Seconds 5

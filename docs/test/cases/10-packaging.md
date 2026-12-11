@@ -339,7 +339,7 @@
 
 **手順**:
 
-1. スタートメニューを開き、HexEditor を右クリックする。
+1. スタートメニューを開き、TekuTeku Hex Editor を右クリックする。
 2. 「その他」>「管理者として実行」を選ぶ。
 3. UAC の確認画面で「はい」を押す。
 4. タイトルバーを見る。
@@ -692,8 +692,8 @@
 
 **期待結果**:
 
-- スタートメニューに HexEditor のショートカットがあり、`current\HexEditor.exe` を指している。
-- デスクトップに HexEditor のショートカットがない。
+- スタートメニューに TekuTeku Hex Editor のショートカットがあり、`current\HexEditor.exe` を指している。
+- デスクトップに TekuTeku Hex Editor のショートカットがない。
 
 ### TC-PKG-07-03 Windows の「アプリ」設定からのアンインストール
 
@@ -716,7 +716,7 @@
 
 **期待結果**:
 
-- 手順 1 で、`DisplayName` が HexEditor、`Publisher` が `Hiroyura`、`DisplayVersion` がビルドの版、`DisplayIcon` がアプリのアイコンを指している。
+- 手順 1 で、`DisplayName` が TekuTeku Hex Editor、`Publisher` が `Hiroyura`、`DisplayVersion` がビルドの版、`DisplayIcon` がアプリのアイコンを指している。
 - 手順 3 で、`%LocalAppData%\HexEditor\` と Uninstall のキーがない。
 
 ### TC-PKG-07-04 App Paths での起動
@@ -772,7 +772,7 @@
 - 手順 1〜2 で、UAC の確認画面と選択肢の画面が出ない。
 - 手順 3 で、スタートページが表示されている。
 - 手順 5 で HexEditor がある。
-- 手順 6 で、HexEditor のショートカットがない。
+- 手順 6 で、TekuTeku Hex Editor のショートカットがない。
 
 ### TC-PKG-07-06 新しいコマンドプロンプトで hexed が動く
 

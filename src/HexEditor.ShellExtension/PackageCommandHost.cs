@@ -10,7 +10,7 @@ namespace HexEditor.ShellExtension;
 /// </summary>
 internal sealed partial class PackageCommandHost : ICommandHost
 {
-    public const string EnglishTitle = "Open with HexEditor";
+    public const string EnglishTitle = "Open with TekuTeku Hex Editor";
     public const string ExeName = "HexEditor.exe";
 
     /// <summary>リソースのキー (Strings/&lt;言語&gt;/Resources.resw)。</summary>

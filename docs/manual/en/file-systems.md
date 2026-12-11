@@ -2,14 +2,14 @@
 
 This page shows how to browse the files of an NTFS, FAT12, FAT16, FAT32, exFAT, ext2/3/4, HFS+, APFS, ISO 9660 or UDF volume without Windows mounting it, find deleted files, see which file uses a cluster, and export files, free space and slack.
 
-HexEditor only reads the file system. It never creates, deletes, renames or undeletes anything on it.
+TekuTeku Hex Editor only reads the file system. It never creates, deletes, renames or undeletes anything on it.
 
 ## Open the file system browser {#browser}
 
 1. Open a volume, a partition tab, or an image of a volume. On a disk, put the cursor in the partition first, or use **Show file system** in the **Partitions** panel.
 2. Select **Forensics > File system > Show browser**.
 
-HexEditor detects the type from the first sectors. If it cannot, it asks you to choose the type. An encrypted volume (BitLocker, LUKS and others) is not opened; HexEditor says which encryption it found. In an APFS container, only the encrypted volumes are hidden.
+TekuTeku Hex Editor detects the type from the first sectors. If it cannot, it asks you to choose the type. An encrypted volume (BitLocker, LUKS and others) is not opened; TekuTeku Hex Editor says which encryption it found. In an APFS container, only the encrypted volumes are hidden.
 
 The **File system** panel has:
 
@@ -43,7 +43,7 @@ On FAT32, if the two FATs differ, the number of different entries is shown and y
 
 ## Deleted files {#deleted}
 
-Open the **Deleted files** folder, or select **Forensics > File system > Find deleted files**. HexEditor reads all MFT records, index slack, and directory entries, and adds the deleted files as it finds them.
+Open the **Deleted files** folder, or select **Forensics > File system > Find deleted files**. TekuTeku Hex Editor reads all MFT records, index slack, and directory entries, and adds the deleted files as it finds them.
 
 The **Recovery** column shows the chance of getting the content back:
 
@@ -53,7 +53,7 @@ The **Recovery** column shows the chance of getting the content back:
 - **Location unknown**: the position of the data is not known.
 - **Resident**: the data is inside the MFT record.
 
-On FAT and exFAT the cluster chain of a deleted file is gone, so HexEditor reads contiguous clusters from the first cluster. The details say so. Open or export deleted files like other files. Before exporting an overwritten file, HexEditor tells you that the content may belong to another file.
+On FAT and exFAT the cluster chain of a deleted file is gone, so TekuTeku Hex Editor reads contiguous clusters from the first cluster. The details say so. Open or export deleted files like other files. Before exporting an overwritten file, TekuTeku Hex Editor tells you that the content may belong to another file.
 
 ## Export files {#export}
 
@@ -61,18 +61,18 @@ On FAT and exFAT the cluster chain of a deleted file is gone, so HexEditor reads
 2. Right-click and select **Export files**.
 3. Choose the options (keep the folder structure, alternate data streams, slack, deleted files) and the destination folder.
 
-HexEditor writes `export-manifest.csv` with the original path, file ID, size, times (UTC), MD5, SHA-256, destination and recovery state of each file. The times of the exported files are not changed to the original ones. If the destination does not have enough free space, nothing is written. Parts that cannot be read are written as zeros and listed in the manifest.
+TekuTeku Hex Editor writes `export-manifest.csv` with the original path, file ID, size, times (UTC), MD5, SHA-256, destination and recovery state of each file. The times of the exported files are not changed to the original ones. If the destination does not have enough free space, nothing is written. Parts that cannot be read are written as zeros and listed in the manifest.
 
 ## Clusters {#clusters}
 
-- The status bar shows the LBA, the cluster number, the offset in the cluster, and the owner of the cluster. Select **Find owner** in the status bar to build the cluster map. HexEditor saves the map and uses it again the next time you open the same volume.
+- The status bar shows the LBA, the cluster number, the offset in the cluster, and the owner of the cluster. Select **Find owner** in the status bar to build the cluster map. TekuTeku Hex Editor saves the map and uses it again the next time you open the same volume.
 - **Forensics > File system > Go to cluster** jumps to a cluster. FAT clusters start at 2. In this box, `cluster` means the current cluster number, so `cluster+1` is the next cluster.
 - **Files using this position** lists the files that use the clusters at the cursor or in the selection, including deleted files.
 - **Show clusters of file** highlights all fragments of the selected file and lists them in the **Fragments** panel. Select a row to jump to it. **Go > Next fragment** and **Go > Previous fragment** move between them.
 
 ## Free space and slack {#slack}
 
-Select **View > Forensic highlight** to mark metadata, unallocated clusters, RAM slack (from the end of a file to the end of its sector), drive slack (to the end of the cluster), volume slack and gaps between partitions. Each kind has its own pattern and a letter at the start of the row, so you can tell them apart without colors. A legend appears at the top right of the hex view. The first time, HexEditor finds the last cluster of every file before it shows slack.
+Select **View > Forensic highlight** to mark metadata, unallocated clusters, RAM slack (from the end of a file to the end of its sector), drive slack (to the end of the cluster), volume slack and gaps between partitions. Each kind has its own pattern and a letter at the start of the row, so you can tell them apart without colors. A legend appears at the top right of the hex view. The first time, TekuTeku Hex Editor finds the last cluster of every file before it shows slack.
 
 - **Export unallocated space** joins all free clusters into one file, and **Export slack** joins the slack of all files. Both can write a map file (`.map.csv`) that gives the disk offset of each part.
 - **Open unallocated space in new tab** shows the free clusters as one document. The status bar shows the disk offset of the cursor.
@@ -84,7 +84,7 @@ The browser reads ext2, ext3 and ext4 volumes: the superblock, the group descrip
 
 - Right-click a file and select **Show inode** to color the inode as a structure template and move to it. To go to an inode by number, select **Forensics > File system > Go to inode** and enter the number.
 - **Deleted files** lists names left in the unused space of directory entries (`rec_len`) and inodes that have a deletion time. ext3 and ext4 usually erase the block list when a file is deleted; such files are marked **Location unknown**.
-- The journal (`$Journal` in **$Metadata**) is only listed: right-click it and select **Show journal** to list its descriptor, commit and revoke blocks. HexEditor never replays the journal.
+- The journal (`$Journal` in **$Metadata**) is only listed: right-click it and select **Show journal** to list its descriptor, commit and revoke blocks. TekuTeku Hex Editor never replays the journal.
 - Files encrypted with fscrypt are marked as encrypted; their names and contents are shown as stored.
 - Free space comes from the block bitmaps. ext, HFS+ and APFS count in blocks, so **Go to cluster** is shown as **Go to block**.
 
@@ -92,7 +92,7 @@ The browser reads ext2, ext3 and ext4 volumes: the superblock, the group descrip
 
 **HFS+ and HFSX**: the summary shows the volume header and whether the alternate volume header at the end of the volume matches it. Files and folders come from the catalog B-tree; fragments after the eighth come from the extents overflow B-tree. A resource fork is listed as `name/..namedfork/rsrc` and opens like any other file. Hard links are resolved to their `iNode` files. Compressed files (decmpfs) are marked as compressed and shown without decompression. The journal is only shown, never replayed. Free space comes from the allocation file.
 
-**APFS**: HexEditor uses the newest container checkpoint whose checksum is correct; if the newest one is damaged, a warning says that an older one is used. The volumes are the top folders of the tree. A volume shows its name, role and whether it is encrypted. Snapshots are listed in the volume's **$Snapshots** folder; their contents cannot be browsed. An encrypted volume (including FileVault) is only detected: it is marked as encrypted and its file list is not shown. Free space comes from the space manager; when it cannot be read, the free space highlight is not available.
+**APFS**: TekuTeku Hex Editor uses the newest container checkpoint whose checksum is correct; if the newest one is damaged, a warning says that an older one is used. The volumes are the top folders of the tree. A volume shows its name, role and whether it is encrypted. Snapshots are listed in the volume's **$Snapshots** folder; their contents cannot be browsed. An encrypted volume (including FileVault) is only detected: it is marked as encrypted and its file list is not shown. Free space comes from the space manager; when it cannot be read, the free space highlight is not available.
 
 Deleted files on HFS+ and APFS are not searched.
 

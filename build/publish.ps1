@@ -276,7 +276,7 @@ switch ($Distro) {
                 '--packVersion', $(if ($Version -eq '0.0.0-local') { '0.0.1-local' } else { $Version }),
                 '--packDir', $publishDir,
                 '--mainExe', 'HexEditor.exe',
-                '--packTitle', 'HexEditor',
+                '--packTitle', 'TekuTeku Hex Editor',
                 '--packAuthors', 'Hiroyura',
                 '--icon', (Join-Path $root 'src/HexEditor.App/Assets/AppIcon.ico'),
                 '--shortcuts', 'StartMenuRoot',
@@ -301,7 +301,7 @@ switch ($Distro) {
         Copy-Item (Join-Path $out "HexEditor-$channel-Setup.exe") (Join-Path $out "HexEditor-$Version-$Arch-Setup.exe")
     }
     'Msix' {
-        # The COM server of the Windows 11 context menu "Open with HexEditor" (UI-55, PKG-03 spec 1): a NativeAOT DLL
+        # The COM server of the Windows 11 context menu "Open with TekuTeku Hex Editor" (UI-55, PKG-03 spec 1): a NativeAOT DLL
         # (needs the C++ build tools of Visual Studio). HexEditor.App.csproj puts it into the package.
         # Without the Visual C++ tools for the target architecture the DLL is left out (local builds only).
         $vcComponent = if ($Arch -eq 'x64') { 'Microsoft.VisualStudio.Component.VC.Tools.x86.x64' } else { 'Microsoft.VisualStudio.Component.VC.Tools.ARM64' }

@@ -14,7 +14,7 @@
         hexed &lt;file&gt; [options]          (to samo co: hexed open &lt;file&gt;)
 
 Polecenia:
-  open      Otwiera pliki, dyski lub procesy w oknie HexEditor
+  open      Otwiera pliki, dyski lub procesy w oknie TekuTeku Hex Editor
   hash      Oblicza i weryfikuje hashe i sumy kontrolne
   dump      Wypisuje zrzut szesnastkowy
   compare   Porównuje dwa pliki
@@ -46,7 +46,7 @@ w apostrofach (na przykład '$1F00').</value></data>
 
   <data name="Cli_Help_open" xml:space="preserve"><value>Użycie: hexed open [paths...] [options]
 
-Otwiera pliki w oknie HexEditor. Jeśli HexEditor już działa, pliki otwierają się w nim
+Otwiera pliki w oknie TekuTeku Hex Editor. Jeśli TekuTeku Hex Editor już działa, pliki otwierają się w nim
 jako karty. Ścieżki względne są rozwiązywane względem bieżącego folderu.
 
 Opcje:
@@ -182,7 +182,7 @@ Kody zakończenia: 1 weryfikacja nie powiodła się, 8 łatka jest uszkodzona.</
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>Użycie: hexed convert &lt;input&gt; &lt;output&gt; [options]
 
-Konwertuje plik między formatami importu/eksportu HexEditor.
+Konwertuje plik między formatami importu/eksportu TekuTeku Hex Editor.
 
 Opcje:
       --from &lt;format&gt;       Format wejściowy (domyślnie: wykrywany na podstawie zawartości i rozszerzenia)
@@ -335,7 +335,7 @@ W PowerShellu wartości zawierające $ umieszczaj w apostrofach (na przykład '$
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>Nieznana pseudolokalizacja: {0}. Użyj qps-ploc lub qps-plocm.</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>Nie znaleziono HexEditor.exe obok hexed.exe.</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>Nie można uruchomić {0}: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor zakończył działanie z kodem {0} przed zamknięciem dokumentów.</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor zakończył działanie z kodem {0} przed zamknięciem dokumentów.</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>Wszystkie rejestracje zostały usunięte.</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>Usunięto: {0}</value></data>

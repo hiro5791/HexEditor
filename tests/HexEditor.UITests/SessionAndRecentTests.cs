@@ -623,7 +623,7 @@ public sealed class SessionAndRecentTests
 
         AppSession again = await ctx.StartAsync();
         await again.WaitForTabsAsync(1);
-        await again.WaitForNotificationAsync(m => m.Contains("has changed since HexEditor last closed", StringComparison.Ordinal), "the changed notice");
+        await again.WaitForNotificationAsync(m => m.Contains("has changed since TekuTeku Hex Editor last closed", StringComparison.Ordinal), "the changed notice");
         Assert.True(await CursorAsync(again) <= 0x100);
     });
 

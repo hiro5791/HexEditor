@@ -12,7 +12,7 @@ public static partial class ResourceChecker
     /// <summary>XAML に書いてよいリテラル (製品名・技術的な名前。翻訳しない)。</summary>
     public static readonly HashSet<string> AllowedLiterals =
     [
-        "HexEditor", "ASCII", "UTF-8", "UTF-16 LE", "UTF-16 BE", "UTF-32", "Shift_JIS", "EUC-JP", "EBCDIC", "ANSI", "OEM",
+        "HexEditor", "TekuTeku Hex Editor", "ASCII", "UTF-8", "UTF-16 LE", "UTF-16 BE", "UTF-32", "Shift_JIS", "EUC-JP", "EBCDIC", "ANSI", "OEM",
     ];
 
     /// <summary>XAML で文字列を表すプロパティ。</summary>

@@ -14,7 +14,7 @@
        hexed &lt;file&gt; [ตัวเลือก]          (เหมือนกับ: hexed open &lt;file&gt;)
 
 คำสั่ง:
-  open      เปิดไฟล์ ดิสก์ หรือโปรเซสในหน้าต่าง HexEditor
+  open      เปิดไฟล์ ดิสก์ หรือโปรเซสในหน้าต่าง TekuTeku Hex Editor
   hash      คำนวณและตรวจสอบแฮชและเช็กซัม
   dump      พิมพ์ฮิกซ์ดัมพ์
   compare   เปรียบเทียบไฟล์สองไฟล์
@@ -45,7 +45,7 @@
 
   <data name="Cli_Help_open" xml:space="preserve"><value>วิธีใช้: hexed open [paths...] [ตัวเลือก]
 
-เปิดไฟล์ในหน้าต่าง HexEditor ถ้า HexEditor ทำงานอยู่แล้ว ไฟล์จะเปิดเป็นแท็บในนั้น
+เปิดไฟล์ในหน้าต่าง TekuTeku Hex Editor ถ้า TekuTeku Hex Editor ทำงานอยู่แล้ว ไฟล์จะเปิดเป็นแท็บในนั้น
 พาธแบบสัมพัทธ์จะอ้างอิงจากโฟลเดอร์ปัจจุบัน
 
 ตัวเลือก:
@@ -181,7 +181,7 @@ IPS32, UPS, BPS และ .hexpatch ได้
 
   <data name="Cli_Help_convert" xml:space="preserve"><value>วิธีใช้: hexed convert &lt;input&gt; &lt;output&gt; [ตัวเลือก]
 
-แปลงไฟล์ระหว่างรูปแบบนำเข้า/ส่งออกของ HexEditor
+แปลงไฟล์ระหว่างรูปแบบนำเข้า/ส่งออกของ TekuTeku Hex Editor
 
 ตัวเลือก:
       --from &lt;format&gt;       รูปแบบอินพุต (ค่าเริ่มต้น: ตรวจจากเนื้อหาและนามสกุล)
@@ -333,7 +333,7 @@ IPS32, UPS, BPS และ .hexpatch ได้
   <data name="Cli_Error_UnknownPseudoLocale" xml:space="preserve"><value>ไม่รู้จัก pseudo-locale: {0} ใช้ qps-ploc หรือ qps-plocm</value></data>
   <data name="Cli_Error_GuiNotFound" xml:space="preserve"><value>ไม่พบ HexEditor.exe ข้างๆ hexed.exe</value></data>
   <data name="Cli_Error_GuiStart" xml:space="preserve"><value>ไม่สามารถเริ่ม {0} ได้: {1}</value></data>
-  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>HexEditor ออกด้วยรหัส {0} ก่อนที่เอกสารจะถูกปิด</value></data>
+  <data name="Cli_Error_GuiExited" xml:space="preserve"><value>TekuTeku Hex Editor ออกด้วยรหัส {0} ก่อนที่เอกสารจะถูกปิด</value></data>
 
   <data name="Cli_Unregister_Done" xml:space="preserve"><value>ลบการลงทะเบียนทั้งหมดแล้ว</value></data>
   <data name="Cli_Unregister_Removed" xml:space="preserve"><value>ลบแล้ว: {0}</value></data>

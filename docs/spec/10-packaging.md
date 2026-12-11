@@ -100,7 +100,7 @@
    | `uap:FileTypeAssociation` (`Name="hexeditor.project"`) | `.hexproj`。既定のアプリの候補 |
    | `uap:FileTypeAssociation` (`Name="hexeditor.workspace"`) | `.hexworkspace`。既定のアプリの候補 (種類の名前をプロジェクトと分ける。インストーラ版・ポータブル版の ProgID `HexEditor.Workspace` と同じ。09 の UI-56 の仕様 4) |
    | `uap:FileTypeAssociation` (`Name="hexeditor.binary"`) | `.bin`、`.dat`、`.img`、`.rom`、`.dmp`、`.raw`、`.iso`。「プログラムから開く」の候補 (09 の UI-56) |
-   | `desktop4:FileExplorerContextMenus` + `desktop5:ItemType Type="*"` | 「HexEditor で開く」の `IExplorerCommand` (09 の UI-55) |
+   | `desktop4:FileExplorerContextMenus` + `desktop5:ItemType Type="*"` | 「TekuTeku Hex Editor で開く」の `IExplorerCommand` (09 の UI-55) |
    | `com:Extension` (`com:SurrogateServer`) | 上記の `IExplorerCommand` の COM クラス |
    | `uap5:AppExecutionAlias` | `hexed.exe` (コンソール用の CLI、08 の AUTO-36。`desktop:Subsystem="console"`) と `hexeditor.exe` (GUI 本体)。どのフォルダからでもコマンドラインで呼べるようにする |
    | `uap:VisualElements` | アイコン、表示名 (言語ごとのリソース)、背景色は透明 |
@@ -239,9 +239,9 @@
 1. `vpk pack` で、アーキテクチャごとに `Setup.exe`、完全版パッケージ (`-full.nupkg`)、差分パッケージ (`-delta.nupkg`)、リリース情報ファイルを作る。パッケージ ID は `HexEditor`。
 2. インストール先は `%LocalAppData%\HexEditor\` (Velopack の既定)。アプリ本体は `current\` に置かれる。管理者権限を求めない。
 3. `Setup.exe` は選択肢を出さない。インストール後にアプリを起動する。
-4. ショートカットはスタートメニューにだけ作る (デスクトップには作らない)。
+4. ショートカットはスタートメニューにだけ作る (デスクトップには作らない)。ショートカットの名前は製品名の「TekuTeku Hex Editor」(`vpk pack` の `--packTitle`。00-overview の「製品名」)。
 5. インストール時のフック (PKG-08) で、右クリックメニュー・ファイル関連付け・App Paths を HKCU に登録し、コマンドライン (`hexed`、08 の AUTO-36) を使えるようにユーザーの PATH にアプリのフォルダを追加する。
-6. Windows の「アプリ」設定 (インストールされているアプリ) に、アプリ名・発行元・版・アイコンを表示し、ここからアンインストールできる (Velopack が HKCU の Uninstall キーに登録する)。発行元は `Hiroyura` (`vpk pack` の作者の指定で渡す)。
+6. Windows の「アプリ」設定 (インストールされているアプリ) に、アプリ名 (「TekuTeku Hex Editor」)・発行元・版・アイコンを表示し、ここからアンインストールできる (Velopack が HKCU の Uninstall キーに登録する)。発行元は `Hiroyura` (`vpk pack` の作者の指定で渡す)。
 7. データフォルダは `%LocalAppData%\HexEditorData\` とし、インストール先とは分ける (Velopack がアンインストール時にインストール先を丸ごと消すため。PKG-09)。
 8. 同じ利用者に対してインストールできるのは 1 つのアーキテクチャだけ。別のアーキテクチャの `Setup.exe` を実行した場合は、既存のものを置き換える。
 9. サイレントインストールは Velopack の `Setup.exe` の引数で行う (winget で使う。PKG-27)。
@@ -255,7 +255,7 @@
 **受け入れ基準**:
 
 - [ ] 一般ユーザーの権限だけで、UAC の確認なしにインストールできる。
-- [ ] インストール後、スタートメニューに HexEditor があり、デスクトップにショートカットがない。
+- [ ] インストール後、スタートメニューに TekuTeku Hex Editor があり、デスクトップにショートカットがない。
 - [ ] Windows の「アプリ」設定に表示され、そこからアンインストールできる。
 - [ ] Win+R で `HexEditor` と入力すると起動する (App Paths)。
 - [ ] インストール後に開いた新しいコマンドプロンプトで `hexed --version` が動く。
@@ -1071,7 +1071,7 @@
 **仕様**:
 
 1. winget に登録するのはインストーラ版 (`Setup.exe`、x64 と arm64) とする。インストーラの種類は `exe`、サイレントインストールの引数は Velopack の `Setup.exe` のもの、スコープは `user`。
-2. パッケージの識別子は `Hiroyura.HexEditor`。マニフェストの発行者 (`Publisher`) は `Hiroyura`。
+2. パッケージの識別子は `Hiroyura.HexEditor`。マニフェストの発行者 (`Publisher`) は `Hiroyura`、パッケージ名 (`PackageName`) は製品名の「TekuTeku Hex Editor」。
 3. 最初の版は手動で提出し、2 回目以降は `wingetcreate update --submit` (または同等の GitHub Action) で `microsoft/winget-pkgs` に PR を作る。GitHub のトークンは Secrets の `WINGET_TOKEN`。
 4. プレビュー版は提出しない。
 5. マニフェストの説明 (`ShortDescription`) は英語と日本語を書く。
@@ -1190,7 +1190,7 @@
    2. クラッシュ情報を `crash\<日時>.txt` に書く: 版、配布形態、アーキテクチャ、OS の版、例外の型・メッセージ・スタックトレース、直近のログ 200 行。ファイルの内容は書かない。ファイルのパスは `log.level = debug` のときだけ書く (09 の UI-57)。
    3. プロセスを終了する。
 
-2. 次の起動時に、`crash\` に未確認のクラッシュ情報があれば InfoBar で「前回、HexEditor が異常終了しました」と「クラッシュ情報を開く」「問題を報告」(09 の UI-40。クラッシュ情報の内容を本文に入れる案内付き) を表示する。復旧用データがあれば復旧の提案 (01) を先に出す。
+2. 次の起動時に、`crash\` に未確認のクラッシュ情報があれば InfoBar で「前回、TekuTeku Hex Editor が異常終了しました」と「クラッシュ情報を開く」「問題を報告」(09 の UI-40。クラッシュ情報の内容を本文に入れる案内付き) を表示する。復旧用データがあれば復旧の提案 (01) を先に出す。
 3. クラッシュ情報は最新の 10 件を残し、古いものは消す。
 4. ダンプファイルは既定で作らない。設定 `diagnostics.writeMiniDump` (既定 `false`) を `true` にすると、`crash\` にミニダンプ (メモリの内容を含まないもの、`MiniDumpNormal`) を書く。
 5. 復旧用データとクラッシュ情報は外部に送信しない。

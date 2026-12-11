@@ -280,7 +280,7 @@ Invoke-TestCase 'TC-PKG-30-02' 'crash info and recovery data of each distributio
 if ($Setup) {
     Invoke-TestCase 'TC-PKG-12-03' 'installer: taskbar group of the Start menu shortcut' {
         $t = $targets | Where-Object Name -eq 'Installer'
-        $lnk = Get-ChildItem (Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs') -Recurse -Filter 'HexEditor*.lnk' | Select-Object -First 1
+        $lnk = Get-ChildItem (Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs') -Recurse -Filter 'TekuTeku Hex Editor*.lnk' | Select-Object -First 1
         Assert-True ($null -ne $lnk) 'no Start menu shortcut'
         $shortcutId = [HexTests.Dist]::FileAppUserModelId($lnk.FullName)
         Write-Host "Shortcut: $shortcutId"

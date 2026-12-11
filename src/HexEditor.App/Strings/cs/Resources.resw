@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>Kopírovat</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>Vložit</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>Vložit s přepsáním</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor: {0} B. Lze vložit jen v aplikaci HexEditor.]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor: {0} B. Lze vložit jen v aplikaci TekuTeku Hex Editor.]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>Nevložené bajty za koncem tohoto dokumentu s pevnou délkou: {0}.</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>Textová podoba výběru přesahuje limit schránky, proto byla zkopírována jen binární data.</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>Obnovení neuložených změn</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>HexEditor se minule neukončil správně. Níže uvedené neuložené změny můžete obnovit.</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>TekuTeku Hex Editor se minule neukončil správně. Níže uvedené neuložené změny můžete obnovit.</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>Obnovit</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>Zahodit</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>Později</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>Zatím neuloženo do souboru</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>Původní soubor se od té doby změnil, takže obnovený obsah nemusí být správný. Byl otevřen jen pro čtení.</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>Obnovení se nezdařilo: {0} Data pro obnovení zůstala zachována.</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Data pro obnovení nelze uložit ({0}). Pokud se HexEditor neočekávaně ukončí, neuložené změny budou ztraceny.</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Data pro obnovení nelze uložit ({0}). Pokud se TekuTeku Hex Editor neočekávaně ukončí, neuložené změny budou ztraceny.</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>Ukládání bylo přerušeno. Soubor můžete vrátit do stavu před uložením.</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>Vrátit</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>HexEditor se minule neočekávaně ukončil.</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>TekuTeku Hex Editor se minule neočekávaně ukončil.</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>Otevřít informace o chybě</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>Nahlásit problém</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>HexEditor se neočekávaně ukončil. Vložte níže obsah souboru s informacemi o chybě. Neobsahuje obsah vašich souborů.</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>TekuTeku Hex Editor se neočekávaně ukončil. Vložte níže obsah souboru s informacemi o chybě. Neobsahuje obsah vašich souborů.</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>Prohlížeč se nepodařilo otevřít, proto byl odkaz zkopírován do schránky.</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>Další: {0}</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>Oznámení</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>Historie oznámení</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>(Správce)</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>(Nouzový režim)</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>Soubor nastavení nelze přečíst, proto se HexEditor spustil s výchozím nastavením. Poškozený soubor byl zachován.</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>Soubor nastavení nelze přečíst, proto se TekuTeku Hex Editor spustil s výchozím nastavením. Poškozený soubor byl zachován.</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>Otevřít složku</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>Soubor nastavení byl zapsán novější verzí HexEditoru, proto se změny nastavení nebudou ukládat.</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>Soubor nastavení byl zapsán novější verzí TekuTeku Hex Editoru, proto se změny nastavení nebudou ukládat.</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>Upravený soubor nastavení obsahuje chybu ({0}). Nadále se používá předchozí nastavení.</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>Zobrazení</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>Motiv</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>Nápověda</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>Dokumentace</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>Nahlásit problém...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>O aplikaci HexEditor</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>O aplikaci TekuTeku Hex Editor</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>S</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>N</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>O</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>Spuštěno jako správce</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>Otevřít složku dat</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>HexEditor neodesílá telemetrii. Nikam neodesílá údaje o používání, zprávy o chybách, nastavení ani informace o souborech. Žádná funkce v této verzi nepoužívá síť (odkazy nápovědy se otevírají v prohlížeči).</value></data>
-  <data name="About_License" xml:space="preserve"><value>HexEditor je open-source software s licencí MIT.</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>TekuTeku Hex Editor neodesílá telemetrii. Nikam neodesílá údaje o používání, zprávy o chybách, nastavení ani informace o souborech. Žádná funkce v této verzi nepoužívá síť (odkazy nápovědy se otevírají v prohlížeči).</value></data>
+  <data name="About_License" xml:space="preserve"><value>TekuTeku Hex Editor je open-source software s licencí MIT.</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>Kopírovat informace</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>Licence třetích stran</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>Soubor s licencí nebyl nalezen.</value></data>
@@ -315,8 +315,8 @@ Délka: {2} (bajty: {3})</value></data>
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Nastavení se nebude ukládat, protože do složky dat nelze zapisovat.</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>Exportovat nastavení</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>Odstraněno položek pro obnovení starších než 30 dní: {0}.</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>HexEditor se nepodařilo spustit.
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>TekuTeku Hex Editor se nepodařilo spustit.
 
 {0}
 
@@ -351,7 +351,7 @@ Podrobnosti byly zapsány do:
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>Zapsat bez ochrany</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>Tento dokument je jen pro čtení, proto ho nelze přepsat. Použijte Uložit jako.</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>Uložení se nezdařilo, proto byl soubor vrácen do stavu před uložením.</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>Uložení se nezdařilo a přepsána byla jen část souboru. Obnovit ho můžete při příštím spuštění HexEditoru.</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>Uložení se nezdařilo a přepsána byla jen část souboru. Obnovit ho můžete při příštím spuštění TekuTeku Hex Editoru.</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0} (bajty: {1})</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>Bajty: {0}</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>Text není posloupnost šestnáctkových bajtů, proto byl vložen jako text.</value></data>
@@ -359,11 +359,11 @@ Podrobnosti byly zapsány do:
   <data name="PasteTruncate_Title" xml:space="preserve"><value>Vložit až po konec?</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>Délku tohoto dokumentu nelze změnit. Bajty vkládaných dat za koncem ({0}) nebudou vloženy.</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>Vložit až po konec</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>Do tohoto souboru může stále zapisovat jiná aplikace. Pokud se změní mimo HexEditor, neuložené změny se nemusí uložit správně.</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>Do tohoto souboru může stále zapisovat jiná aplikace. Pokud se změní mimo TekuTeku Hex Editor, neuložené změny se nemusí uložit správně.</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>Úprav je tolik, že byl překročen limit paměti ({0}). Uložení sníží využití paměti.</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>Uchovávání zkopírovaných dat z {0}</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>Uchovat zkopírovaná data?</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>Aby zkopírovaná data ({0}) zůstala k dispozici i po zavření, HexEditor je zapíše do dočasného úložiště.</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>Aby zkopírovaná data ({0}) zůstala k dispozici i po zavření, TekuTeku Hex Editor je zapíše do dočasného úložiště.</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>Zapsat a zavřít</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>Vymazat schránku a zavřít</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>Zkopírovaná data nebylo možné uchovat, proto byla schránka vymazána.</value></data>
@@ -502,13 +502,13 @@ Podrobnosti byly zapsány do:
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>Začínáme</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>Zavřít</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>Jazyk zobrazení</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Nový jazyk zobrazení se použije při příštím spuštění aplikace HexEditor.</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Nový jazyk zobrazení se použije při příštím spuštění aplikace TekuTeku Hex Editor.</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>Motiv</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>Použít nastavení systému</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>Světlý</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>Tmavý</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>Klávesové zkratky</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>HexEditor používá internet jen ke kontrole aktualizací, ke stahování šablon, modulů plug-in a komponent na vaši žádost a k otevírání stránek nápovědy a hlášení v prohlížeči. Tyto funkce můžete vypnout v Nastavení &gt; Ochrana osobních údajů.</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>TekuTeku Hex Editor používá internet jen ke kontrole aktualizací, ke stahování šablon, modulů plug-in a komponent na vaši žádost a k otevírání stránek nápovědy a hlášení v prohlížeči. Tyto funkce můžete vypnout v Nastavení &gt; Ochrana osobních údajů.</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>Obnovit předchozí relaci</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>Poslední soubory</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>Zobrazit vše...</value></data>
@@ -517,7 +517,7 @@ Podrobnosti byly zapsány do:
   <data name="Session_Missing" xml:space="preserve"><value>Soubor nebyl nalezen: {0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>Zavřít</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>Vyhledat...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>Soubor se od posledního ukončení aplikace HexEditor změnil.</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>Soubor se od posledního ukončení aplikace TekuTeku Hex Editor změnil.</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>Soubor byl změněn jinou aplikací, proto byl znovu načten.</value></data>
   <data name="External_Changed" xml:space="preserve"><value>{0} byl změněn jinou aplikací.</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>{0} byl změněn jinou aplikací. Vaše neuložené změny a změny jiné aplikace jsou nyní smíšené.</value></data>
@@ -760,7 +760,7 @@ Podrobnosti byly zapsány do:
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>Hledat v nastavení</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>Hledat v nastavení</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>Je nutný restart</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Některé změny se projeví po restartu aplikace HexEditor.</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Některé změny se projeví po restartu aplikace TekuTeku Hex Editor.</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>Restartovat</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>Další možnosti</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>Obnovit výchozí nastavení této kategorie</value></data>
@@ -802,7 +802,7 @@ Podrobnosti byly zapsány do:
   <data name="Settings_ImportTitle" xml:space="preserve"><value>Importovat nastavení</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>Importovat</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>Soubor je příliš velký.</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Soubor byl vytvořen novější verzí aplikace HexEditor a nelze ho importovat: {0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Soubor byl vytvořen novější verzí aplikace TekuTeku Hex Editor a nelze ho importovat: {0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>Soubor nelze importovat: {0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>Přeskočené neplatné hodnoty: {0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>Importováno.</value></data>
@@ -932,7 +932,7 @@ Podrobnosti byly zapsány do:
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>Normální</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>Ladění</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>Při chybě uložit výpis paměti</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Při pádu aplikace HexEditor uloží malý výpis paměti pro řešení potíží.</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>Při pádu aplikace TekuTeku Hex Editor uloží malý výpis paměti pro řešení potíží.</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>Otevřít jen pro čtení</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>jen pro čtení cteni ochrana zobrazit view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>Otevřít disk...</value></data>
@@ -979,7 +979,7 @@ Podrobnosti byly zapsány do:
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>H</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>Hash</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>Při spuštění</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Zda se mají při spuštění aplikace HexEditor znovu otevřít karty předchozí relace.</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Zda se mají při spuštění aplikace TekuTeku Hex Editor znovu otevřít karty předchozí relace.</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>Obnovit předchozí relaci</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>Nabídnout obnovení na úvodní stránce</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>Spustit bez souborů</value></data>
@@ -1317,7 +1317,7 @@ Podrobnosti byly zapsány do:
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>Stahování verze {0}</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>Je zapnutý režim offline</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>Otevřít tuto stránku?</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>Je zapnutý režim offline. HexEditor otevře v prohlížeči tuto adresu:</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>Je zapnutý režim offline. TekuTeku Hex Editor otevře v prohlížeči tuto adresu:</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>Adresa</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>Otevřít v prohlížeči</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>Kopírovat adresu</value></data>
@@ -1331,21 +1331,21 @@ Podrobnosti byly zapsány do:
   <data name="Language_Item" xml:space="preserve"><value>{0} ({1}, zkontrolováno {2} %)</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>Jazyk zobrazení se změní po restartu.</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>Restartovat</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>HexEditor se nepodařilo restartovat. Restartujte ho prosím ručně.</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>TekuTeku Hex Editor se nepodařilo restartovat. Restartujte ho prosím ručně.</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>Připnuté</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>Poslední</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>Nové okno</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>Otevřít disk</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>Nový soubor</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>Otevřít v aplikaci HexEditor</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>Projekt HexEditor</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Pracovní prostor HexEditor</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>Otevřít v aplikaci TekuTeku Hex Editor</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>Projekt TekuTeku Hex Editor</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Pracovní prostor TekuTeku Hex Editor</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>Binární soubor</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Místní nabídka Průzkumníka odkazuje na staré umístění aplikace HexEditor.</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Místní nabídka Průzkumníka odkazuje na staré umístění aplikace TekuTeku Hex Editor.</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>Aktualizovat</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>Zrušit registraci</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>Integraci s Průzkumníkem nelze změnit: {0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>Importovat nastavení aplikace HexEditor ({0})</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>Importovat nastavení aplikace TekuTeku Hex Editor ({0})</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>Nastavení byla importována.</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>Některá nastavení nelze importovat: {0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>instalační verze</value></data>
@@ -1387,17 +1387,17 @@ Podrobnosti byly zapsány do:
   <data name="SetSection_Network" xml:space="preserve"><value>Funkce využívající síť</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>síť sit internet připojení pripojeni offline soukromí soukromi network internet connection offline privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>Registrovat</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>Příkaz „Otevřít v aplikaci HexEditor“ je registrován.</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>Příkaz „Otevřít v aplikaci HexEditor“ není registrován.</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>Příkaz „Otevřít v aplikaci TekuTeku Hex Editor“ je registrován.</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>Příkaz „Otevřít v aplikaci TekuTeku Hex Editor“ není registrován.</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>Spravováno nastavením Windows.</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>V tomto sestavení není k dispozici.</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>Stav registrace nelze přečíst.</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Je registrována i jiná edice aplikace HexEditor. Nabídka může zobrazit dvě položky.</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Je registrována i jiná edice aplikace TekuTeku Hex Editor. Nabídka může zobrazit dvě položky.</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>Zrušit registraci v tomto počítači</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>odinstalovat odebrat registr přenosná prenosna uninstall remove registry portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Odebere vše, co tato kopie aplikace HexEditor zaregistrovala v tomto počítači: místní nabídku, přidružení souborů, seznam odkazů, registraci oznámení a dočasné soubory.</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Odebere vše, co tato kopie aplikace TekuTeku Hex Editor zaregistrovala v tomto počítači: místní nabídku, přidružení souborů, seznam odkazů, registraci oznámení a dočasné soubory.</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>Zrušit registraci v tomto počítači</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Registrace aplikace HexEditor v tomto počítači byla zrušena. Odinstalaci dokončíte odstraněním složky HexEditor.</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Registrace aplikace TekuTeku Hex Editor v tomto počítači byla zrušena. Odinstalaci dokončíte odstraněním složky HexEditor.</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>Některé položky nelze odebrat: {0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>Vyhledávání a stahování aktualizací</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>Stahování šablon a modulů plug-in</value></data>
@@ -2156,7 +2156,7 @@ Podrobnosti byly zapsány do:
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>Naposledy aktivním okně</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>Novém okně</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Spuštění bez souboru otevře nové okno</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Pokud HexEditor už běží, jeho opětovné spuštění bez souboru otevře nové okno, místo aby jen přeneslo existující okno do popředí.</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Pokud TekuTeku Hex Editor už běží, jeho opětovné spuštění bez souboru otevře nové okno, místo aby jen přeneslo existující okno do popředí.</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>Žádné jiné okno neexistuje.</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>Toto je jediná karta v okně.</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>Kartu nelze přesunout dál.</value></data>
@@ -2478,12 +2478,12 @@ Podrobnosti byly zapsány do:
   <data name="Recovery_TempDetails" xml:space="preserve"><value>Po nedokončeném uložení zůstal dočasný soubor. Samotný soubor nebyl změněn.</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>Odstranit</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>Odstranění se nezdařilo: {0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Tuto kopii aplikace HexEditor spravuje Windows. Chcete-li ji odebrat, odinstalujte ji v Nastavení &gt; Aplikace.</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Tato kopie aplikace HexEditor v tomto počítači nic neregistruje.</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>Registrace aplikace HexEditor v tomto počítači byly odebrány.</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Tuto kopii aplikace TekuTeku Hex Editor spravuje Windows. Chcete-li ji odebrat, odinstalujte ji v Nastavení &gt; Aplikace.</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Tato kopie aplikace TekuTeku Hex Editor v tomto počítači nic neregistruje.</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>Registrace aplikace TekuTeku Hex Editor v tomto počítači byly odebrány.</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>; </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Místní nabídka „Otevřít v aplikaci HexEditor“</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Místní nabídka „Otevřít v aplikaci TekuTeku Hex Editor“</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>Přidružení souborů</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths (dialog Spustit)</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>Příkazový řádek (PATH)</value></data>
@@ -2497,7 +2497,7 @@ Podrobnosti byly zapsány do:
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>Registrováno.</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>Neregistrováno.</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>Registrováno, ale odkazuje na staré umístění: {0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>Registrováno jinou kopií aplikace HexEditor: {0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>Registrováno jinou kopií aplikace TekuTeku Hex Editor: {0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>Jiná přípona (například .hex)</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>Přidat</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>Změny se projeví při příští registraci přidružení souborů.</value></data>
@@ -2512,23 +2512,23 @@ Podrobnosti byly zapsány do:
   <data name="Update_ReturnToStable" xml:space="preserve"><value>Vrátit se nyní na nejnovější stabilní verzi</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>Používáte verzi Preview na stabilním kanálu. Nebude aktualizována, dokud nevyjde stabilní verze novější než tato.</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>Vrátit se na stabilní verzi?</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>HexEditor přejde na nejnovější stabilní verzi, která je starší než verze, kterou používáte. Nastavení novějších funkcí mohou být ignorována.</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>TekuTeku Hex Editor přejde na nejnovější stabilní verzi, která je starší než verze, kterou používáte. Nastavení novějších funkcí mohou být ignorována.</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>Importovat nastavení z jiné edice</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>import importovat migrace migrovat instalační instalacni program obchod přenosná prenosna edice installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>V tomto počítači byla nalezena nastavení jiné edice aplikace HexEditor. Složka jiné edice se nezmění.</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>V tomto počítači nebyla nalezena žádná nastavení jiné edice aplikace HexEditor.</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>V tomto počítači byla nalezena nastavení jiné edice aplikace TekuTeku Hex Editor. Složka jiné edice se nezmění.</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>V tomto počítači nebyla nalezena žádná nastavení jiné edice aplikace TekuTeku Hex Editor.</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>Importovat nastavení</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>Zvolte, co chcete importovat z edice {0} aplikace HexEditor.</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>Zvolte, co chcete importovat z edice {0} aplikace TekuTeku Hex Editor.</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>Importovat</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>Odinstalace</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>odinstalovat odinstalace odebrat export exportovat záloha zaloha uninstall remove backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>Odinstalováním aplikace HexEditor se odstraní i její nastavení. Pokud nastavení potřebujete, exportujte je.</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>Odinstalováním aplikace TekuTeku Hex Editor se odstraní i její nastavení. Pokud nastavení potřebujete, exportujte je.</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>Při odinstalaci odstranit moje data</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Při odinstalaci aplikace HexEditor odstranit nastavení, protokoly a data pro obnovení. Zachovaná data se použijí při příští instalaci aplikace HexEditor.</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>Soubor nastavení nelze přečíst ({0}). HexEditor se spustil s výchozím nastavením a změny nastavení se v této relaci neukládají.</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Při odinstalaci aplikace TekuTeku Hex Editor odstranit nastavení, protokoly a data pro obnovení. Zachovaná data se použijí při příští instalaci aplikace TekuTeku Hex Editor.</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>Soubor nastavení nelze přečíst ({0}). TekuTeku Hex Editor se spustil s výchozím nastavením a změny nastavení se v této relaci neukládají.</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>Upravený soubor nastavení obsahuje chybu (řádek {0}). Nadále se používá předchozí nastavení.</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>Nastavení nelze uložit: {0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>Soubor klávesových zkratek byl zapsán novější verzí aplikace HexEditor, proto se změny zkratek neukládají.</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>Soubor klávesových zkratek byl zapsán novější verzí aplikace TekuTeku Hex Editor, proto se změny zkratek neukládají.</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>Soubor není platný JSON.</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>Chybí "command".</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>Neplatná hodnota "key": {0}</value></data>
@@ -2536,7 +2536,7 @@ Podrobnosti byly zapsány do:
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>Předvolba {0} neexistuje.</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>Předvolba {0} obsahuje chybu (řádek {1}).</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>Soubor není platný JSON (řádek {0}).</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Toto není soubor nastavení aplikace HexEditor.</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Toto není soubor nastavení aplikace TekuTeku Hex Editor.</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>Chybí $schemaVersion.</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>Zkratka {0} nebyla obnovena, protože je přiřazena k „{1}“.</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>Anglický název</value></data>
@@ -2797,14 +2797,14 @@ Podrobnosti byly zapsány do:
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Přizpůsobit vložení s přepsáním výběru</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Pokud existuje výběr, Ctrl+B nezapíše víc, než je délka výběru.</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>Maximální velikost schránky (MiB)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Větší výběry lze vložit jen v aplikaci HexEditor (1 až 2048 MiB).</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Větší výběry lze vložit jen v aplikaci TekuTeku Hex Editor (1 až 2048 MiB).</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>Oddělovač v kopírovaném Hex</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>Text mezi bajty při kopírování ze sloupce Hex, například mezera nebo čárka.</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>Velká písmena v kopírovaném Hex</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>Kopíruje DE AD místo de ad.</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Bajtů na řádek v kopírovaném Hex</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Vloží konec řádku po tomto počtu bajtů. 0 konce řádků nepřidává.</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Výběr ({0}) je příliš velký na předání jiným aplikacím. Můžete ho vložit v aplikaci HexEditor.</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Výběr ({0}) je příliš velký na předání jiným aplikacím. Můžete ho vložit v aplikaci TekuTeku Hex Editor.</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>Maximum rozsahů ve vícenásobném výběru</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>Přidání rozsahů nad tento počet se odmítne. 1 000 až 10 000 000.</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>Maximum řádků pro úpravy obdélníku, které mění délku</value></data>
@@ -3646,10 +3646,10 @@ Podrobnosti byly zapsány do:
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>Řídicí znaky</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>Nastavený horní bit</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Záložky HexEditor</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Záložky TekuTeku Hex Editor</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV (UTF-8)</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>Značky wxHexEditor</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>Projekt HexEditor</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>Projekt TekuTeku Hex Editor</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>Legenda</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>Počítat v celém dokumentu</value></data>
@@ -3997,7 +3997,7 @@ Podrobnosti byly zapsány do:
   <data name="Export_LineLength" xml:space="preserve"><value>Znaků na řádek (0: bez zalomení)</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>Bezpečné pro URL</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>Doplnění (=)</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>Pracovní prostor HexEditor</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>Pracovní prostor TekuTeku Hex Editor</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>Pracovní prostor {0} byl uložen.</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>Pracovní prostor nelze uložit: {0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>Pracovní prostor {0} nelze otevřít: {1}</value></data>
@@ -4619,7 +4619,7 @@ Podrobnosti byly zapsány do:
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>Interval obnovení mapy paměti (sekundy)</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>Výchozí stav možnosti „Otevřít jen pro čtení“ v dialogu Otevřít proces.</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>Ve výchozím nastavení otevírat procesy jen pro čtení</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Pomocný proces se ukončí po této době od zavření posledního disku nebo procesu, který se přes něj otevřel. 0 ho ponechá do ukončení aplikace HexEditor. Až bude znovu potřeba, Windows znovu požádá o oprávnění správce.</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Pomocný proces se ukončí po této době od zavření posledního disku nebo procesu, který se přes něj otevřel. 0 ho ponechá do ukončení aplikace TekuTeku Hex Editor. Až bude znovu potřeba, Windows znovu požádá o oprávnění správce.</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>Ukončit pomocný proces správce po (minuty)</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>Požadavek na pomocný proces správce, který trvá déle, selže; čtená data budou označena jako nečitelná.</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>Časový limit požadavku pomocného procesu správce (sekundy)</value></data>
@@ -5333,8 +5333,8 @@ Podrobnosti byly zapsány do:
   <data name="Helper_Tampered" xml:space="preserve"><value>Pomocný proces správce mohl být neoprávněně změněn, proto nebyl spuštěn.</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>Stáhnout instalační nebo přenosnou verzi</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>Při spuštění jako správce nelze přetahovat soubory z Průzkumníka souborů.</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Spuštění aplikace HexEditor jako správce: 1. Zavřete HexEditor. 2. V Průzkumníku souborů klikněte pravým tlačítkem na HexEditor.exe. 3. Zvolte „Spustit jako správce“.</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Spuštění aplikace HexEditor jako správce: 1. Zavřete HexEditor. 2. V nabídce Start klikněte pravým tlačítkem na HexEditor. 3. Zvolte „Další“ &gt; „Spustit jako správce“.</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Spuštění aplikace TekuTeku Hex Editor jako správce: 1. Zavřete TekuTeku Hex Editor. 2. V Průzkumníku souborů klikněte pravým tlačítkem na HexEditor.exe. 3. Zvolte „Spustit jako správce“.</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Spuštění aplikace TekuTeku Hex Editor jako správce: 1. Zavřete TekuTeku Hex Editor. 2. V nabídce Start klikněte pravým tlačítkem na TekuTeku Hex Editor. 3. Zvolte „Další“ &gt; „Spustit jako správce“.</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>Proces nelze otevřít, protože nebyla udělena oprávnění správce.</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>Okamžitý zápis</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>Pomocný proces správce je spuštěný</value></data>
@@ -5913,7 +5913,7 @@ Přesto uložit?</value></data>
   <data name="Script_TimeLimit" xml:space="preserve"><value>Skript „{0}“ běží déle než {1} s.</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>Pokračovat (dalších {0} s)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>Spustit skript „{0}“?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>HexEditor běží jako správce. Tento skript poběží s právy správce a může provádět akce ovlivňující celý počítač.</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor běží jako správce. Tento skript poběží s právy správce a může provádět akce ovlivňující celý počítač.</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>Název: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>Autor: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>Tento kód může na vašem počítači provádět cokoli s vašimi právy (včetně čtení a zápisu souborů a síťové komunikace). Spouštějte pouze kód od autorů, kterým důvěřujete.</value></data>
@@ -6044,9 +6044,9 @@ Stahuje se z: {2}</value></data>
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>Vždy důvěřovat pluginům od {0}</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>Povolit</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>Nepovolovat</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>HexEditor běží jako správce. Tento plugin poběží s právy správce a může ovlivnit celý počítač.</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor běží jako správce. Tento plugin poběží s právy správce a může ovlivnit celý počítač.</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>Načíst pluginy jako správce?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>HexEditor běží jako správce. Tyto pluginy poběží s právy správce a mohou ovlivnit celý počítač:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>TekuTeku Hex Editor běží jako správce. Tyto pluginy poběží s právy správce a mohou ovlivnit celý počítač:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>– zatím není důvěryhodný</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>Načíst</value></data>
@@ -6056,7 +6056,7 @@ Stahuje se z: {2}</value></data>
   <data name="Plugin_RetryButton" xml:space="preserve"><value>Zkusit znovu při restartu</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>Plugin „{0}“ se po restartu nenačte.</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>Zakázat plugin?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>HexEditor se minule neočekávaně ukončil, možná kvůli pluginu „{0}“. Zakázat ho?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>TekuTeku Hex Editor se minule neočekávaně ukončil, možná kvůli pluginu „{0}“. Zakázat ho?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>Ponechat povoleno</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>Tento příkaz pluginu nelze nyní spustit.</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>Příkaz „{0}“ pluginu „{1}“ selhal. Viz panel výstupu.</value></data>
@@ -6592,7 +6592,7 @@ Typ: {4}</value></data>
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>Komponenta skriptů C#</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn komponenta mezipaměť verze odebrat</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>Nainstalovaná verze: {0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Je nainstalována jiná verze ({0}). Přidejte komponentu pro tuto verzi HexEditoru.</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Je nainstalována jiná verze ({0}). Přidejte komponentu pro tuto verzi TekuTeku Hex Editoru.</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>Není nainstalováno. Skripty C# tuto komponentu potřebují.</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>Přidat...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>Odebrat</value></data>
@@ -7294,7 +7294,7 @@ Typ: {4}</value></data>
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>Šablony online</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>Externí automatizace</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>Povolit externí automatizaci (JSON-RPC přes pojmenovanou rouru)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Jiné programy vašeho účtu (PowerShell, Python, testovací nástroje) mohou ovládat HexEditor. Při prvním připojení každého programu se zeptáme na vaše svolení. Ve výchozím stavu vypnuto.</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Jiné programy vašeho účtu (PowerShell, Python, testovací nástroje) mohou ovládat TekuTeku Hex Editor. Při prvním připojení každého programu se zeptáme na vaše svolení. Ve výchozím stavu vypnuto.</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>Externí automatizace: zapnuta</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>(připojeno: {0})</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>Ovládáno externím programem: {0}</value></data>
@@ -7302,7 +7302,7 @@ Typ: {4}</value></data>
   <data name="RpcTrust_Title" xml:space="preserve"><value>Povolit připojení od {0}?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>Program: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>Podepsáno: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>Tento program chce ovládat HexEditor prostřednictvím externí automatizace. Může číst a upravovat otevřené dokumenty, otevírat a ukládat soubory a používat další funkce automatizace. Povolte jen programy, kterým důvěřujete.</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>Tento program chce ovládat TekuTeku Hex Editor prostřednictvím externí automatizace. Může číst a upravovat otevřené dokumenty, otevírat a ukládat soubory a používat další funkce automatizace. Povolte jen programy, kterým důvěřujete.</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>Program nemá platný digitální podpis.</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>Povolit tentokrát</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>Nepovolit</value></data>
@@ -7314,7 +7314,7 @@ Typ: {4}</value></data>
   <data name="RpcClients_Module" xml:space="preserve"><value>Modul PowerShellu: {0} (Import-Module). Seznam metod: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>Žádnému programu nebylo uděleno trvalé povolení.</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>Povoleno: {0}</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Vyžaduje HexEditor {0} nebo novější</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Vyžaduje TekuTeku Hex Editor {0} nebo novější</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>Vytvořit záplatu...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>záplata ips ups bps hexpatch diff rozdíl</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>Použít záplatu...</value></data>
@@ -7372,7 +7372,7 @@ Typ: {4}</value></data>
   <data name="HistorySave_FullHash" xml:space="preserve"><value>Zahrnout SHA-256 celého původního souboru (u velkých souborů pomalé)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>Odhadovaná velikost: {0} (uzlů: {1})</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>Uložit</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>Historie HexEditoru</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>Historie TekuTeku Hex Editoru</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>Pro uložení historie není dost volného místa: je potřeba {0}, volných je jen {1}.</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>Ukládání historie</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>Historie byla uložena do {0}.</value></data>
@@ -7466,12 +7466,12 @@ Zobrazené: {2}</value></data>
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Záplata HexEditoru (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Záplata TekuTeku Hex Editoru (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>Samoaplikující (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>IPS nemůže vyjádřit změny na posunech od 16 MiB (0x1000000) výše.</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>IPS32 nemůže vyjádřit změny na posunech od 4 GiB výše.</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>Toto sestavení neobsahuje program pro aplikaci záplat.</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Použijte IPS32, UPS, BPS nebo formát záplat HexEditoru.</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Použijte IPS32, UPS, BPS nebo formát záplat TekuTeku Hex Editoru.</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>Vytvořte záplatu na původní kartě tohoto propojeného zobrazení.</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>Vytvořit záplatu</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>Porovnat</value></data>
@@ -7495,7 +7495,7 @@ Zobrazené: {2}</value></data>
   <data name="PatchCreate_Computing" xml:space="preserve"><value>Počítají se rozdíly...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>Žádné rozdíly.</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>Záznamů: {0}, odhadovaná velikost: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Tento formát neumí efektivně vyjádřit vložení a odstranění. Použijte BPS nebo formát záplat HexEditoru.</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Tento formát neumí efektivně vyjádřit vložení a odstranění. Použijte BPS nebo formát záplat TekuTeku Hex Editoru.</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>Rozdíly se nepodařilo vypočítat: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>Vytvořit</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>Vytváří se záplata {0}</value></data>
@@ -10285,5 +10285,5 @@ Spojení se nenaváže, pokud se nerozhodnete klíč nahradit.</value></data>
   <data name="Cmd_help_support" xml:space="preserve"><value>Podpořit vývoj</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>dar sponzor donate sponsor</value></data>
   <data name="Support_Title" xml:space="preserve"><value>Podpořit vývoj</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>HexEditor je zdarma. Pokud vám pomáhá, můžete podpořit jeho vývoj prostřednictvím jedné z těchto služeb. Stránka se otevře v prohlížeči. HexEditor nezpracovává žádné platební údaje.</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>TekuTeku Hex Editor je zdarma. Pokud vám pomáhá, můžete podpořit jeho vývoj prostřednictvím jedné z těchto služeb. Stránka se otevře v prohlížeči. TekuTeku Hex Editor nezpracovává žádné platební údaje.</value></data>
 </root>

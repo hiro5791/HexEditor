@@ -104,11 +104,11 @@
   <data name="Menu_Edit_Copy.Text" xml:space="preserve"><value>Копировать</value></data>
   <data name="Menu_Edit_Paste.Text" xml:space="preserve"><value>Вставить</value></data>
   <data name="Menu_Edit_PasteOverwrite.Text" xml:space="preserve"><value>Вставить с заменой</value></data>
-  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[HexEditor: {0} байт. Можно вставить только в HexEditor.]</value></data>
+  <data name="Clipboard_TooLarge" xml:space="preserve"><value>[TekuTeku Hex Editor: {0} байт. Можно вставить только в TekuTeku Hex Editor.]</value></data>
   <data name="Clipboard_Truncated" xml:space="preserve"><value>Не вставлено байт за концом этого документа фиксированной длины: {0}.</value></data>
   <data name="Clipboard_TextOmitted" xml:space="preserve"><value>Текстовое представление выделения превышает ограничение буфера обмена, поэтому скопированы только двоичные данные.</value></data>
   <data name="Recovery_Title" xml:space="preserve"><value>Восстановление несохраненных изменений</value></data>
-  <data name="Recovery_Body" xml:space="preserve"><value>Прошлый сеанс HexEditor завершился некорректно. Вы можете восстановить несохраненные изменения, указанные ниже.</value></data>
+  <data name="Recovery_Body" xml:space="preserve"><value>Прошлый сеанс TekuTeku Hex Editor завершился некорректно. Вы можете восстановить несохраненные изменения, указанные ниже.</value></data>
   <data name="Recovery_Restore" xml:space="preserve"><value>Восстановить</value></data>
   <data name="Recovery_Discard" xml:space="preserve"><value>Удалить</value></data>
   <data name="Recovery_Later" xml:space="preserve"><value>Позже</value></data>
@@ -116,13 +116,13 @@
   <data name="Recovery_Untitled" xml:space="preserve"><value>Еще не сохранено в файл</value></data>
   <data name="Recovery_SourceChanged" xml:space="preserve"><value>С тех пор исходный файл изменился, поэтому восстановленное содержимое может быть неверным. Он открыт только для чтения.</value></data>
   <data name="Recovery_Failed" xml:space="preserve"><value>Не удалось восстановить: {0} Данные для восстановления сохранены.</value></data>
-  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Не удается сохранить данные для восстановления ({0}). Если HexEditor неожиданно закроется, несохраненные изменения будут потеряны.</value></data>
+  <data name="Recovery_WriteFailed" xml:space="preserve"><value>Не удается сохранить данные для восстановления ({0}). Если TekuTeku Hex Editor неожиданно закроется, несохраненные изменения будут потеряны.</value></data>
   <data name="Recovery_JournalDetails" xml:space="preserve"><value>Сохранение было прервано. Вы можете вернуть файл в состояние до сохранения.</value></data>
   <data name="Recovery_JournalRestore" xml:space="preserve"><value>Вернуть</value></data>
-  <data name="Crash_Message" xml:space="preserve"><value>В прошлый раз HexEditor неожиданно закрылся.</value></data>
+  <data name="Crash_Message" xml:space="preserve"><value>В прошлый раз TekuTeku Hex Editor неожиданно закрылся.</value></data>
   <data name="Crash_Open" xml:space="preserve"><value>Открыть сведения о сбое</value></data>
   <data name="Crash_Report" xml:space="preserve"><value>Сообщить о проблеме</value></data>
-  <data name="Crash_ReportNote" xml:space="preserve"><value>HexEditor неожиданно закрылся. Вставьте ниже содержимое файла со сведениями о сбое. Он не содержит содержимого ваших файлов.</value></data>
+  <data name="Crash_ReportNote" xml:space="preserve"><value>TekuTeku Hex Editor неожиданно закрылся. Вставьте ниже содержимое файла со сведениями о сбое. Он не содержит содержимого ваших файлов.</value></data>
   <data name="Notice_UrlCopied" xml:space="preserve"><value>Не удалось открыть браузер, поэтому ссылка скопирована в буфер обмена.</value></data>
   <data name="Notifications_More" xml:space="preserve"><value>Еще {0}</value></data>
   <data name="Notifications_HistoryTitle.Text" xml:space="preserve"><value>Уведомления</value></data>
@@ -130,9 +130,9 @@
   <data name="Status_Notifications.AutomationProperties.Name" xml:space="preserve"><value>Журнал уведомлений</value></data>
   <data name="Title_Administrator" xml:space="preserve"><value>(Администратор)</value></data>
   <data name="Title_SafeMode" xml:space="preserve"><value>(Безопасный режим)</value></data>
-  <data name="Settings_Broken" xml:space="preserve"><value>Не удалось прочитать файл параметров, поэтому HexEditor запущен с параметрами по умолчанию. Поврежденный файл сохранен.</value></data>
+  <data name="Settings_Broken" xml:space="preserve"><value>Не удалось прочитать файл параметров, поэтому TekuTeku Hex Editor запущен с параметрами по умолчанию. Поврежденный файл сохранен.</value></data>
   <data name="Settings_OpenFolder" xml:space="preserve"><value>Открыть папку</value></data>
-  <data name="Settings_TooNew" xml:space="preserve"><value>Файл параметров создан более новой версией HexEditor, поэтому изменения параметров не будут сохранены.</value></data>
+  <data name="Settings_TooNew" xml:space="preserve"><value>Файл параметров создан более новой версией TekuTeku Hex Editor, поэтому изменения параметров не будут сохранены.</value></data>
   <data name="Settings_ExternalError" xml:space="preserve"><value>В измененном файле параметров есть ошибка ({0}). По-прежнему используются предыдущие параметры.</value></data>
   <data name="Menu_View.Title" xml:space="preserve"><value>Вид</value></data>
   <data name="Menu_View_Theme.Text" xml:space="preserve"><value>Тема</value></data>
@@ -143,7 +143,7 @@
   <data name="Menu_Help.Title" xml:space="preserve"><value>Справка</value></data>
   <data name="Menu_Help_Documentation.Text" xml:space="preserve"><value>Документация</value></data>
   <data name="Menu_Help_Report.Text" xml:space="preserve"><value>Сообщить о проблеме...</value></data>
-  <data name="Menu_Help_About.Text" xml:space="preserve"><value>О программе HexEditor</value></data>
+  <data name="Menu_Help_About.Text" xml:space="preserve"><value>О программе TekuTeku Hex Editor</value></data>
   <data name="Menu_File.AccessKey" xml:space="preserve"><value>Ф</value></data>
   <data name="Menu_File_New.AccessKey" xml:space="preserve"><value>С</value></data>
   <data name="Menu_File_Open.AccessKey" xml:space="preserve"><value>О</value></data>
@@ -193,8 +193,8 @@
   <data name="About_OS" xml:space="preserve"><value>OS</value></data>
   <data name="About_Administrator" xml:space="preserve"><value>Запущено от имени администратора</value></data>
   <data name="About_OpenDataFolder" xml:space="preserve"><value>Открыть папку данных</value></data>
-  <data name="About_NoTelemetry" xml:space="preserve"><value>HexEditor не отправляет телеметрию. Он никуда не отправляет данные об использовании, отчеты о сбоях, параметры или сведения о файлах. В этой версии нет функций, использующих сеть (ссылки справки открываются в браузере).</value></data>
-  <data name="About_License" xml:space="preserve"><value>HexEditor — программное обеспечение с открытым исходным кодом, распространяемое по лицензии MIT.</value></data>
+  <data name="About_NoTelemetry" xml:space="preserve"><value>TekuTeku Hex Editor не отправляет телеметрию. Он никуда не отправляет данные об использовании, отчеты о сбоях, параметры или сведения о файлах. В этой версии нет функций, использующих сеть (ссылки справки открываются в браузере).</value></data>
+  <data name="About_License" xml:space="preserve"><value>TekuTeku Hex Editor — программное обеспечение с открытым исходным кодом, распространяемое по лицензии MIT.</value></data>
   <data name="About_CopyInfo" xml:space="preserve"><value>Копировать сведения</value></data>
   <data name="About_ThirdParty" xml:space="preserve"><value>Лицензии сторонних компонентов</value></data>
   <data name="About_ThirdPartyMissing" xml:space="preserve"><value>Файл лицензии не найден.</value></data>
@@ -315,8 +315,8 @@
   <data name="Startup_DataFolderReadOnly" xml:space="preserve"><value>Параметры не будут сохранены, так как запись в папку данных невозможна.</value></data>
   <data name="Startup_ExportSettings" xml:space="preserve"><value>Экспортировать параметры</value></data>
   <data name="Startup_OldRecoveryDeleted" xml:space="preserve"><value>Удалено элементов восстановления старше 30 дней: {0}.</value></data>
-  <data name="StartupError_Title" xml:space="preserve"><value>HexEditor</value></data>
-  <data name="StartupError_Message" xml:space="preserve"><value>Не удалось запустить HexEditor.
+  <data name="StartupError_Title" xml:space="preserve"><value>TekuTeku Hex Editor</value></data>
+  <data name="StartupError_Message" xml:space="preserve"><value>Не удалось запустить TekuTeku Hex Editor.
 
 {0}
 
@@ -351,7 +351,7 @@
   <data name="SaveJournal_Unprotected" xml:space="preserve"><value>Записать без защиты</value></data>
   <data name="Error_SaveReadOnly" xml:space="preserve"><value>Этот документ доступен только для чтения, поэтому его нельзя перезаписать. Используйте команду «Сохранить как».</value></data>
   <data name="Error_SaveRolledBack" xml:space="preserve"><value>Не удалось сохранить, поэтому файл возвращен в состояние до сохранения.</value></data>
-  <data name="Error_SavePartial" xml:space="preserve"><value>Не удалось сохранить, и файл был перезаписан только частично. Его можно будет восстановить при следующем запуске HexEditor.</value></data>
+  <data name="Error_SavePartial" xml:space="preserve"><value>Не удалось сохранить, и файл был перезаписан только частично. Его можно будет восстановить при следующем запуске TekuTeku Hex Editor.</value></data>
   <data name="Size_WithBytes" xml:space="preserve"><value>{0} ({1} байт)</value></data>
   <data name="Size_Bytes" xml:space="preserve"><value>{0} байт</value></data>
   <data name="Clipboard_PastedAsText" xml:space="preserve"><value>Текст не является последовательностью шестнадцатеричных байтов, поэтому он вставлен как текст.</value></data>
@@ -359,11 +359,11 @@
   <data name="PasteTruncate_Title" xml:space="preserve"><value>Вставить до конца?</value></data>
   <data name="PasteTruncate_Body" xml:space="preserve"><value>Длину этого документа изменить нельзя. Байты вставляемых данных, выходящие за конец ({0}), не будут вставлены.</value></data>
   <data name="PasteTruncate_Paste" xml:space="preserve"><value>Вставить до конца</value></data>
-  <data name="Notice_LockFailed" xml:space="preserve"><value>Другое приложение по-прежнему может записывать в этот файл. Если он будет изменен вне HexEditor, несохраненные изменения могут сохраниться неправильно.</value></data>
+  <data name="Notice_LockFailed" xml:space="preserve"><value>Другое приложение по-прежнему может записывать в этот файл. Если он будет изменен вне TekuTeku Hex Editor, несохраненные изменения могут сохраниться неправильно.</value></data>
   <data name="Notice_MemoryOverLimit" xml:space="preserve"><value>Изменений так много, что превышено ограничение памяти ({0}). Сохранение уменьшит использование памяти.</value></data>
   <data name="Operation_Materialize" xml:space="preserve"><value>Сохранение скопированных данных из {0}</value></data>
   <data name="Materialize_Title" xml:space="preserve"><value>Сохранить скопированные данные?</value></data>
-  <data name="Materialize_Body" xml:space="preserve"><value>Чтобы скопированные данные ({0}) оставались доступны после закрытия, HexEditor запишет их во временное хранилище.</value></data>
+  <data name="Materialize_Body" xml:space="preserve"><value>Чтобы скопированные данные ({0}) оставались доступны после закрытия, TekuTeku Hex Editor запишет их во временное хранилище.</value></data>
   <data name="Materialize_Write" xml:space="preserve"><value>Записать и закрыть</value></data>
   <data name="Materialize_ClearClipboard" xml:space="preserve"><value>Очистить буфер обмена и закрыть</value></data>
   <data name="Materialize_Failed" xml:space="preserve"><value>Не удалось сохранить скопированные данные, поэтому буфер обмена очищен.</value></data>
@@ -502,13 +502,13 @@
   <data name="Start_WelcomeTitle.Text" xml:space="preserve"><value>Начало работы</value></data>
   <data name="Start_WelcomeClose.Content" xml:space="preserve"><value>Закрыть</value></data>
   <data name="Start_Language.Header" xml:space="preserve"><value>Язык интерфейса</value></data>
-  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Новый язык интерфейса будет применен при следующем запуске HexEditor.</value></data>
+  <data name="Start_LanguageRestart.Text" xml:space="preserve"><value>Новый язык интерфейса будет применен при следующем запуске TekuTeku Hex Editor.</value></data>
   <data name="Start_Theme.Header" xml:space="preserve"><value>Тема</value></data>
   <data name="Start_ThemeSystem" xml:space="preserve"><value>Использовать системный параметр</value></data>
   <data name="Start_ThemeLight" xml:space="preserve"><value>Светлая</value></data>
   <data name="Start_ThemeDark" xml:space="preserve"><value>Темная</value></data>
   <data name="Start_Preset.Header" xml:space="preserve"><value>Сочетания клавиш</value></data>
-  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>HexEditor использует Интернет только для проверки обновлений, загрузки шаблонов, подключаемых модулей и компонентов по вашему запросу, а также для открытия страниц справки и отчетов в браузере. Это можно отключить в разделе «Параметры &gt; Конфиденциальность».</value></data>
+  <data name="Start_NetworkInfo.Text" xml:space="preserve"><value>TekuTeku Hex Editor использует Интернет только для проверки обновлений, загрузки шаблонов, подключаемых модулей и компонентов по вашему запросу, а также для открытия страниц справки и отчетов в браузере. Это можно отключить в разделе «Параметры &gt; Конфиденциальность».</value></data>
   <data name="Start_RestoreSession.Content" xml:space="preserve"><value>Восстановить предыдущий сеанс</value></data>
   <data name="Start_RecentTitle.Text" xml:space="preserve"><value>Последние файлы</value></data>
   <data name="Start_ShowAll.Content" xml:space="preserve"><value>Показать все...</value></data>
@@ -517,7 +517,7 @@
   <data name="Session_Missing" xml:space="preserve"><value>Файл не найден: {0}</value></data>
   <data name="Session_Close.Content" xml:space="preserve"><value>Закрыть</value></data>
   <data name="Session_Locate.Content" xml:space="preserve"><value>Найти...</value></data>
-  <data name="Session_FileChanged" xml:space="preserve"><value>Файл изменился после последнего закрытия HexEditor.</value></data>
+  <data name="Session_FileChanged" xml:space="preserve"><value>Файл изменился после последнего закрытия TekuTeku Hex Editor.</value></data>
   <data name="External_Reloaded" xml:space="preserve"><value>Файл был изменен другим приложением, поэтому он перезагружен.</value></data>
   <data name="External_Changed" xml:space="preserve"><value>{0} изменен другим приложением.</value></data>
   <data name="External_Mixed" xml:space="preserve"><value>{0} изменен другим приложением. Ваши несохраненные изменения и изменения другого приложения теперь смешаны.</value></data>
@@ -760,7 +760,7 @@
   <data name="Settings_Search.PlaceholderText" xml:space="preserve"><value>Поиск параметров</value></data>
   <data name="Settings_Search.AutomationProperties.Name" xml:space="preserve"><value>Поиск параметров</value></data>
   <data name="Settings_RestartBar.Title" xml:space="preserve"><value>Требуется перезапуск</value></data>
-  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Некоторые изменения вступят в силу после перезапуска HexEditor.</value></data>
+  <data name="Settings_RestartBar.Message" xml:space="preserve"><value>Некоторые изменения вступят в силу после перезапуска TekuTeku Hex Editor.</value></data>
   <data name="Settings_RestartNow.Content" xml:space="preserve"><value>Перезапустить</value></data>
   <data name="Settings_CategoryMore" xml:space="preserve"><value>Другие параметры</value></data>
   <data name="Settings_ResetCategory" xml:space="preserve"><value>Сбросить эту категорию</value></data>
@@ -802,7 +802,7 @@
   <data name="Settings_ImportTitle" xml:space="preserve"><value>Импорт параметров</value></data>
   <data name="Settings_ImportConfirm" xml:space="preserve"><value>Импортировать</value></data>
   <data name="Settings_ImportTooLarge" xml:space="preserve"><value>Файл слишком велик.</value></data>
-  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Файл создан более новой версией HexEditor, и его нельзя импортировать: {0}</value></data>
+  <data name="Settings_ImportTooNew" xml:space="preserve"><value>Файл создан более новой версией TekuTeku Hex Editor, и его нельзя импортировать: {0}</value></data>
   <data name="Settings_ImportInvalid" xml:space="preserve"><value>Не удается импортировать файл: {0}</value></data>
   <data name="Settings_ImportSkipped" xml:space="preserve"><value>Пропущены недопустимые значения: {0}</value></data>
   <data name="Settings_Imported" xml:space="preserve"><value>Импортировано.</value></data>
@@ -932,7 +932,7 @@
   <data name="SetOpt_log_level_info" xml:space="preserve"><value>Обычный</value></data>
   <data name="SetOpt_log_level_debug" xml:space="preserve"><value>Отладка</value></data>
   <data name="Set_diagnostics_writeMiniDump" xml:space="preserve"><value>Сохранять дамп памяти при сбое</value></data>
-  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>При сбое HexEditor сохраняется небольшой дамп памяти для устранения неполадок.</value></data>
+  <data name="SetDesc_diagnostics_writeMiniDump" xml:space="preserve"><value>При сбое TekuTeku Hex Editor сохраняется небольшой дамп памяти для устранения неполадок.</value></data>
   <data name="Cmd_file_openReadOnly" xml:space="preserve"><value>Открыть только для чтения</value></data>
   <data name="CmdAlias_file_openReadOnly" xml:space="preserve"><value>только просмотр защита view only protect</value></data>
   <data name="Cmd_file_openDisk" xml:space="preserve"><value>Открыть диск...</value></data>
@@ -979,7 +979,7 @@
   <data name="Menu_View_Hash.AccessKey" xml:space="preserve"><value>Х</value></data>
   <data name="Panel_Hash_Title" xml:space="preserve"><value>Хэш</value></data>
   <data name="Set_session_restoreOnStartup" xml:space="preserve"><value>При запуске</value></data>
-  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Открывать ли снова вкладки предыдущего сеанса при запуске HexEditor.</value></data>
+  <data name="SetDesc_session_restoreOnStartup" xml:space="preserve"><value>Открывать ли снова вкладки предыдущего сеанса при запуске TekuTeku Hex Editor.</value></data>
   <data name="SetOpt_session_restoreOnStartup_always" xml:space="preserve"><value>Восстанавливать предыдущий сеанс</value></data>
   <data name="SetOpt_session_restoreOnStartup_ask" xml:space="preserve"><value>Предлагать восстановление на начальной странице</value></data>
   <data name="SetOpt_session_restoreOnStartup_never" xml:space="preserve"><value>Запускать без файлов</value></data>
@@ -1317,7 +1317,7 @@
   <data name="Operation_UpdateDownload" xml:space="preserve"><value>Скачивание версии {0}</value></data>
   <data name="Network_OfflineReason" xml:space="preserve"><value>Включен автономный режим</value></data>
   <data name="OpenUrl_Title" xml:space="preserve"><value>Открыть эту страницу?</value></data>
-  <data name="OpenUrl_Body" xml:space="preserve"><value>Включен автономный режим. HexEditor откроет этот адрес в браузере:</value></data>
+  <data name="OpenUrl_Body" xml:space="preserve"><value>Включен автономный режим. TekuTeku Hex Editor откроет этот адрес в браузере:</value></data>
   <data name="OpenUrl_UrlLabel" xml:space="preserve"><value>Адрес</value></data>
   <data name="OpenUrl_Open" xml:space="preserve"><value>Открыть в браузере</value></data>
   <data name="OpenUrl_Copy" xml:space="preserve"><value>Копировать адрес</value></data>
@@ -1331,21 +1331,21 @@
   <data name="Language_Item" xml:space="preserve"><value>{0} ({1}, проверено {2}%)</value></data>
   <data name="Language_RestartNotice" xml:space="preserve"><value>Язык интерфейса изменится после перезапуска.</value></data>
   <data name="Language_RestartNow" xml:space="preserve"><value>Перезапустить</value></data>
-  <data name="Language_RestartFailed" xml:space="preserve"><value>Не удалось перезапустить HexEditor. Перезапустите его вручную.</value></data>
+  <data name="Language_RestartFailed" xml:space="preserve"><value>Не удалось перезапустить TekuTeku Hex Editor. Перезапустите его вручную.</value></data>
   <data name="JumpList_Pinned" xml:space="preserve"><value>Закрепленные</value></data>
   <data name="JumpList_Recent" xml:space="preserve"><value>Последние</value></data>
   <data name="JumpList_Task_NewWindow" xml:space="preserve"><value>Новое окно</value></data>
   <data name="JumpList_Task_OpenDisk" xml:space="preserve"><value>Открыть диск</value></data>
   <data name="JumpList_Task_NewDocument" xml:space="preserve"><value>Новый файл</value></data>
-  <data name="Shell_OpenWith" xml:space="preserve"><value>Открыть с помощью HexEditor</value></data>
-  <data name="Shell_ProjectType" xml:space="preserve"><value>Проект HexEditor</value></data>
-  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Рабочая область HexEditor</value></data>
+  <data name="Shell_OpenWith" xml:space="preserve"><value>Открыть с помощью TekuTeku Hex Editor</value></data>
+  <data name="Shell_ProjectType" xml:space="preserve"><value>Проект TekuTeku Hex Editor</value></data>
+  <data name="Shell_WorkspaceType" xml:space="preserve"><value>Рабочая область TekuTeku Hex Editor</value></data>
   <data name="Shell_BinaryType" xml:space="preserve"><value>Двоичный файл</value></data>
-  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Контекстное меню проводника указывает на старое расположение HexEditor.</value></data>
+  <data name="Shell_StaleRegistration" xml:space="preserve"><value>Контекстное меню проводника указывает на старое расположение TekuTeku Hex Editor.</value></data>
   <data name="Shell_UpdateRegistration" xml:space="preserve"><value>Обновить</value></data>
   <data name="Shell_Unregister" xml:space="preserve"><value>Отменить регистрацию</value></data>
   <data name="Shell_RegistrationFailed" xml:space="preserve"><value>Не удалось изменить интеграцию с проводником: {0}</value></data>
-  <data name="Migration_Import" xml:space="preserve"><value>Импортировать параметры из другой версии HexEditor ({0})</value></data>
+  <data name="Migration_Import" xml:space="preserve"><value>Импортировать параметры из другой версии TekuTeku Hex Editor ({0})</value></data>
   <data name="Migration_Done" xml:space="preserve"><value>Параметры импортированы.</value></data>
   <data name="Migration_Failed" xml:space="preserve"><value>Не удалось импортировать некоторые параметры: {0}</value></data>
   <data name="Distribution_Installer" xml:space="preserve"><value>версия с установщиком</value></data>
@@ -1387,17 +1387,17 @@
   <data name="SetSection_Network" xml:space="preserve"><value>Функции, использующие сеть</value></data>
   <data name="SetSearch_Network" xml:space="preserve"><value>сеть интернет подключение автономный конфиденциальность network internet connection offline privacy</value></data>
   <data name="Shell_Register" xml:space="preserve"><value>Зарегистрировать</value></data>
-  <data name="Shell_Registered" xml:space="preserve"><value>Команда «Открыть с помощью HexEditor» зарегистрирована.</value></data>
-  <data name="Shell_NotRegistered" xml:space="preserve"><value>Команда «Открыть с помощью HexEditor» не зарегистрирована.</value></data>
+  <data name="Shell_Registered" xml:space="preserve"><value>Команда «Открыть с помощью TekuTeku Hex Editor» зарегистрирована.</value></data>
+  <data name="Shell_NotRegistered" xml:space="preserve"><value>Команда «Открыть с помощью TekuTeku Hex Editor» не зарегистрирована.</value></data>
   <data name="Shell_ManagedByWindows" xml:space="preserve"><value>Управляется параметрами Windows.</value></data>
   <data name="Shell_NotAvailable" xml:space="preserve"><value>Недоступно в этой сборке.</value></data>
   <data name="Shell_StateUnavailable" xml:space="preserve"><value>Не удалось прочитать состояние регистрации.</value></data>
-  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Другой выпуск HexEditor также зарегистрирован. В меню может отображаться два пункта.</value></data>
+  <data name="Shell_OtherDistribution" xml:space="preserve"><value>Другой выпуск TekuTeku Hex Editor также зарегистрирован. В меню может отображаться два пункта.</value></data>
   <data name="SetSection_UnregisterPc" xml:space="preserve"><value>Отменить регистрацию на этом компьютере</value></data>
   <data name="SetSearch_UnregisterPc" xml:space="preserve"><value>удалить реестр портативная uninstall remove registry portable</value></data>
-  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Удаляет то, что эта копия HexEditor зарегистрировала на этом компьютере: контекстное меню, сопоставления файлов, список переходов, регистрацию уведомлений и временные файлы.</value></data>
+  <data name="Shell_UnregisterPcDescription" xml:space="preserve"><value>Удаляет то, что эта копия TekuTeku Hex Editor зарегистрировала на этом компьютере: контекстное меню, сопоставления файлов, список переходов, регистрацию уведомлений и временные файлы.</value></data>
   <data name="Shell_UnregisterPcButton" xml:space="preserve"><value>Отменить регистрацию на этом компьютере</value></data>
-  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Регистрация HexEditor на этом компьютере отменена. Удалите папку HexEditor, чтобы завершить удаление.</value></data>
+  <data name="Shell_UnregisterPcDone" xml:space="preserve"><value>Регистрация TekuTeku Hex Editor на этом компьютере отменена. Удалите папку HexEditor, чтобы завершить удаление.</value></data>
   <data name="Shell_UnregisterPcFailed" xml:space="preserve"><value>Не удалось удалить некоторые элементы: {0}</value></data>
   <data name="Network_Feature_Updates" xml:space="preserve"><value>Проверка и скачивание обновлений</value></data>
   <data name="Network_Feature_Downloads" xml:space="preserve"><value>Скачивание шаблонов и подключаемых модулей</value></data>
@@ -2156,7 +2156,7 @@
   <data name="SetOpt_window_openExternalIn_lastActiveWindow" xml:space="preserve"><value>Последнем активном окне</value></data>
   <data name="SetOpt_window_openExternalIn_newWindow" xml:space="preserve"><value>Новом окне</value></data>
   <data name="Set_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Запуск без файла открывает новое окно</value></data>
-  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Если HexEditor уже запущен, повторный запуск без файла открывает новое окно, а не только выводит существующее окно на передний план.</value></data>
+  <data name="SetDesc_window_launchWithoutFileOpensNewWindow" xml:space="preserve"><value>Если TekuTeku Hex Editor уже запущен, повторный запуск без файла открывает новое окно, а не только выводит существующее окно на передний план.</value></data>
   <data name="Command_NoOtherWindow" xml:space="preserve"><value>Других окон нет.</value></data>
   <data name="Command_OnlyTab" xml:space="preserve"><value>Это единственная вкладка в окне.</value></data>
   <data name="Command_TabAtEdge" xml:space="preserve"><value>Вкладку нельзя переместить дальше.</value></data>
@@ -2478,12 +2478,12 @@
   <data name="Recovery_TempDetails" xml:space="preserve"><value>После незавершенного сохранения остался временный файл. Сам файл не изменен.</value></data>
   <data name="Recovery_TempDelete" xml:space="preserve"><value>Удалить</value></data>
   <data name="Recovery_DeleteFailed" xml:space="preserve"><value>Не удалось удалить: {0}</value></data>
-  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Эта копия HexEditor управляется Windows. Чтобы удалить ее, используйте раздел «Параметры &gt; Приложения».</value></data>
-  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Эта копия HexEditor ничего не регистрирует на этом компьютере.</value></data>
-  <data name="Unregister_Done" xml:space="preserve"><value>Регистрации HexEditor на этом компьютере удалены.</value></data>
+  <data name="Unregister_ManagedByWindows" xml:space="preserve"><value>Эта копия TekuTeku Hex Editor управляется Windows. Чтобы удалить ее, используйте раздел «Параметры &gt; Приложения».</value></data>
+  <data name="Unregister_NothingRegistered" xml:space="preserve"><value>Эта копия TekuTeku Hex Editor ничего не регистрирует на этом компьютере.</value></data>
+  <data name="Unregister_Done" xml:space="preserve"><value>Регистрации TekuTeku Hex Editor на этом компьютере удалены.</value></data>
   <data name="Shell_FailureSeparator" xml:space="preserve"><value>; </value></data>
   <data name="Shell_FailureItem" xml:space="preserve"><value>{0}: {1}</value></data>
-  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Контекстное меню «Открыть с помощью HexEditor»</value></data>
+  <data name="Shell_Item_ContextMenu" xml:space="preserve"><value>Контекстное меню «Открыть с помощью TekuTeku Hex Editor»</value></data>
   <data name="Shell_Item_FileAssociations" xml:space="preserve"><value>Сопоставления файлов</value></data>
   <data name="Shell_Item_AppPaths" xml:space="preserve"><value>App Paths (окно «Выполнить»)</value></data>
   <data name="Shell_Item_CommandLine" xml:space="preserve"><value>Командная строка (PATH)</value></data>
@@ -2497,7 +2497,7 @@
   <data name="Shell_ItemRegistered" xml:space="preserve"><value>Зарегистрировано.</value></data>
   <data name="Shell_ItemNotRegistered" xml:space="preserve"><value>Не зарегистрировано.</value></data>
   <data name="Shell_ItemStale" xml:space="preserve"><value>Зарегистрировано, но указывает на старое расположение: {0}</value></data>
-  <data name="Shell_ItemOther" xml:space="preserve"><value>Зарегистрировано другой копией HexEditor: {0}</value></data>
+  <data name="Shell_ItemOther" xml:space="preserve"><value>Зарегистрировано другой копией TekuTeku Hex Editor: {0}</value></data>
   <data name="Shell_OpenWithAddPlaceholder" xml:space="preserve"><value>Другое расширение (например, .hex)</value></data>
   <data name="Shell_OpenWithAdd" xml:space="preserve"><value>Добавить</value></data>
   <data name="Shell_OpenWithNote" xml:space="preserve"><value>Изменения вступят в силу при следующей регистрации сопоставлений файлов.</value></data>
@@ -2512,23 +2512,23 @@
   <data name="Update_ReturnToStable" xml:space="preserve"><value>Вернуться к последней стабильной версии</value></data>
   <data name="Update_ReturnToStableNote" xml:space="preserve"><value>Вы используете предварительную версию на стабильном канале. Она не будет обновляться, пока не выйдет стабильная версия новее этой.</value></data>
   <data name="Update_ReturnToStableTitle" xml:space="preserve"><value>Вернуться к стабильной версии?</value></data>
-  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>HexEditor перейдет на последнюю стабильную версию, которая старше используемой. Параметры более новых функций могут быть проигнорированы.</value></data>
+  <data name="Update_ReturnToStableBody" xml:space="preserve"><value>TekuTeku Hex Editor перейдет на последнюю стабильную версию, которая старше используемой. Параметры более новых функций могут быть проигнорированы.</value></data>
   <data name="SetSection_ImportOther" xml:space="preserve"><value>Импорт параметров из другого выпуска</value></data>
   <data name="SetSearch_ImportOther" xml:space="preserve"><value>импорт перенос установщик магазин портативная выпуск import migrate installer store portable edition</value></data>
-  <data name="Migration_Description" xml:space="preserve"><value>На этом компьютере найдены параметры другого выпуска HexEditor. Папка другого выпуска не изменяется.</value></data>
-  <data name="Migration_NoneFound" xml:space="preserve"><value>На этом компьютере не найдены параметры другого выпуска HexEditor.</value></data>
+  <data name="Migration_Description" xml:space="preserve"><value>На этом компьютере найдены параметры другого выпуска TekuTeku Hex Editor. Папка другого выпуска не изменяется.</value></data>
+  <data name="Migration_NoneFound" xml:space="preserve"><value>На этом компьютере не найдены параметры другого выпуска TekuTeku Hex Editor.</value></data>
   <data name="Migration_Title" xml:space="preserve"><value>Импорт параметров</value></data>
-  <data name="Migration_Body" xml:space="preserve"><value>Выберите, что импортировать из другой версии HexEditor ({0}).</value></data>
+  <data name="Migration_Body" xml:space="preserve"><value>Выберите, что импортировать из другой версии TekuTeku Hex Editor ({0}).</value></data>
   <data name="Migration_ImportButton" xml:space="preserve"><value>Импортировать</value></data>
   <data name="SetSection_MsixUninstall" xml:space="preserve"><value>Удаление</value></data>
   <data name="SetSearch_MsixUninstall" xml:space="preserve"><value>удалить экспорт резервная копия uninstall remove export backup</value></data>
-  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>При удалении HexEditor также удаляются его параметры. Экспортируйте параметры, если они вам нужны.</value></data>
+  <data name="Settings_MsixUninstallNote" xml:space="preserve"><value>При удалении TekuTeku Hex Editor также удаляются его параметры. Экспортируйте параметры, если они вам нужны.</value></data>
   <data name="Set_uninstall_removeUserData" xml:space="preserve"><value>Удалять мои данные при удалении программы</value></data>
-  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Удалять параметры, журналы и данные восстановления при удалении HexEditor. Сохраненные данные будут использованы при следующей установке HexEditor.</value></data>
-  <data name="Settings_Unreadable" xml:space="preserve"><value>Не удалось прочитать файл параметров ({0}). HexEditor запущен с параметрами по умолчанию, и изменения параметров в этом сеансе не сохраняются.</value></data>
+  <data name="SetDesc_uninstall_removeUserData" xml:space="preserve"><value>Удалять параметры, журналы и данные восстановления при удалении TekuTeku Hex Editor. Сохраненные данные будут использованы при следующей установке TekuTeku Hex Editor.</value></data>
+  <data name="Settings_Unreadable" xml:space="preserve"><value>Не удалось прочитать файл параметров ({0}). TekuTeku Hex Editor запущен с параметрами по умолчанию, и изменения параметров в этом сеансе не сохраняются.</value></data>
   <data name="Settings_ExternalErrorLine" xml:space="preserve"><value>В измененном файле параметров есть ошибка (строка {0}). По-прежнему используются предыдущие параметры.</value></data>
   <data name="Settings_SaveFailed" xml:space="preserve"><value>Не удалось сохранить параметры: {0}</value></data>
-  <data name="Keys_FileTooNew" xml:space="preserve"><value>Файл сочетаний клавиш создан более новой версией HexEditor, поэтому изменения сочетаний клавиш не сохраняются.</value></data>
+  <data name="Keys_FileTooNew" xml:space="preserve"><value>Файл сочетаний клавиш создан более новой версией TekuTeku Hex Editor, поэтому изменения сочетаний клавиш не сохраняются.</value></data>
   <data name="Keys_InvalidJson" xml:space="preserve"><value>Файл не является допустимым JSON.</value></data>
   <data name="KeysError_MissingCommand" xml:space="preserve"><value>Отсутствует "command".</value></data>
   <data name="KeysError_InvalidKey" xml:space="preserve"><value>Недопустимое значение "key": {0}</value></data>
@@ -2536,7 +2536,7 @@
   <data name="KeyPresetError_NotFound" xml:space="preserve"><value>Набор {0} не существует.</value></data>
   <data name="KeyPresetError_Invalid" xml:space="preserve"><value>В наборе {0} есть ошибка (строка {1}).</value></data>
   <data name="ImportError_InvalidJson" xml:space="preserve"><value>Файл не является допустимым JSON (строка {0}).</value></data>
-  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Это не файл параметров HexEditor.</value></data>
+  <data name="ImportError_NotSettingsFile" xml:space="preserve"><value>Это не файл параметров TekuTeku Hex Editor.</value></data>
   <data name="ImportError_MissingVersion" xml:space="preserve"><value>Отсутствует $schemaVersion.</value></data>
   <data name="Keys_ResetSkipped" xml:space="preserve"><value>{0} не восстановлено, так как назначено для «{1}».</value></data>
   <data name="Keys_ColEnglish" xml:space="preserve"><value>Английское имя</value></data>
@@ -2797,14 +2797,14 @@
   <data name="Set_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>Ограничивать вставку с заменой выделением</value></data>
   <data name="SetDesc_edit_pasteOverwrite_fitSelection" xml:space="preserve"><value>При наличии выделения Ctrl+B записывает не больше выделенной длины.</value></data>
   <data name="Set_clipboard_maxSizeMiB" xml:space="preserve"><value>Максимальный размер буфера обмена (МиБ)</value></data>
-  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Выделения большего размера можно вставлять только внутри HexEditor (от 1 до 2048 МиБ).</value></data>
+  <data name="SetDesc_clipboard_maxSizeMiB" xml:space="preserve"><value>Выделения большего размера можно вставлять только внутри TekuTeku Hex Editor (от 1 до 2048 МиБ).</value></data>
   <data name="Set_clipboard_hex_separator" xml:space="preserve"><value>Разделитель в копируемом Hex</value></data>
   <data name="SetDesc_clipboard_hex_separator" xml:space="preserve"><value>Текст между байтами при копировании из столбца Hex, например пробел или запятая.</value></data>
   <data name="Set_clipboard_hex_upperCase" xml:space="preserve"><value>Прописные буквы в копируемом Hex</value></data>
   <data name="SetDesc_clipboard_hex_upperCase" xml:space="preserve"><value>Копирует DE AD вместо de ad.</value></data>
   <data name="Set_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Байт в строке в копируемом Hex</value></data>
   <data name="SetDesc_clipboard_hex_bytesPerLine" xml:space="preserve"><value>Вставляет разрыв строки после указанного числа байтов. 0 — без разрывов строк.</value></data>
-  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Выделение ({0}) слишком велико для передачи другим приложениям. Его можно вставить внутри HexEditor.</value></data>
+  <data name="Clipboard_InAppOnlySize" xml:space="preserve"><value>Выделение ({0}) слишком велико для передачи другим приложениям. Его можно вставить внутри TekuTeku Hex Editor.</value></data>
   <data name="Set_edit_multiSelection_maxElements" xml:space="preserve"><value>Максимум диапазонов во множественном выделении</value></data>
   <data name="SetDesc_edit_multiSelection_maxElements" xml:space="preserve"><value>Добавление диапазонов сверх этого числа отклоняется. От 1 000 до 10 000 000.</value></data>
   <data name="Set_edit_rectangle_maxRows" xml:space="preserve"><value>Максимум строк для изменений прямоугольника, меняющих длину</value></data>
@@ -3646,10 +3646,10 @@
   <data name="Coloring_Preset_controlCharacters" xml:space="preserve"><value>Управляющие символы</value></data>
   <data name="Coloring_Preset_ff" xml:space="preserve"><value>FF</value></data>
   <data name="Coloring_Preset_highBit" xml:space="preserve"><value>Установлен старший бит</value></data>
-  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Закладки HexEditor</value></data>
+  <data name="FileType_BookmarksJson" xml:space="preserve"><value>Закладки TekuTeku Hex Editor</value></data>
   <data name="FileType_Csv" xml:space="preserve"><value>CSV (UTF-8)</value></data>
   <data name="FileType_WxTags" xml:space="preserve"><value>Теги wxHexEditor</value></data>
-  <data name="FileType_HexProject" xml:space="preserve"><value>Проект HexEditor</value></data>
+  <data name="FileType_HexProject" xml:space="preserve"><value>Проект TekuTeku Hex Editor</value></data>
   <data name="FileType_Markdown" xml:space="preserve"><value>Markdown</value></data>
   <data name="Legend_PanelName" xml:space="preserve"><value>Легенда</value></data>
   <data name="Legend_CountAll.Content" xml:space="preserve"><value>Подсчитать во всем документе</value></data>
@@ -3997,7 +3997,7 @@
   <data name="Export_LineLength" xml:space="preserve"><value>Символов в строке (0: без разрывов строк)</value></data>
   <data name="Export_UrlSafe" xml:space="preserve"><value>Безопасно для URL</value></data>
   <data name="Export_Padding" xml:space="preserve"><value>Заполнение (=)</value></data>
-  <data name="Workspace_FileType" xml:space="preserve"><value>Рабочая область HexEditor</value></data>
+  <data name="Workspace_FileType" xml:space="preserve"><value>Рабочая область TekuTeku Hex Editor</value></data>
   <data name="Workspace_Saved" xml:space="preserve"><value>Рабочая область {0} сохранена.</value></data>
   <data name="Workspace_SaveFailed" xml:space="preserve"><value>Не удалось сохранить рабочую область: {0}</value></data>
   <data name="Workspace_OpenFailed" xml:space="preserve"><value>Не удалось открыть рабочую область {0}: {1}</value></data>
@@ -4619,7 +4619,7 @@
   <data name="Set_memoryMap_refreshSeconds" xml:space="preserve"><value>Интервал обновления карты памяти (секунды)</value></data>
   <data name="SetDesc_process_openReadOnly" xml:space="preserve"><value>Значение по умолчанию для «Открыть только для чтения» в диалоговом окне открытия процесса.</value></data>
   <data name="Set_process_openReadOnly" xml:space="preserve"><value>Открывать процессы только для чтения по умолчанию</value></data>
-  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Вспомогательный процесс завершается через это время после закрытия последнего открытого через него диска или процесса. 0 — сохранять до выхода из HexEditor. Когда он снова понадобится, Windows снова запросит права администратора.</value></data>
+  <data name="SetDesc_devices_helperIdleMinutes" xml:space="preserve"><value>Вспомогательный процесс завершается через это время после закрытия последнего открытого через него диска или процесса. 0 — сохранять до выхода из TekuTeku Hex Editor. Когда он снова понадобится, Windows снова запросит права администратора.</value></data>
   <data name="Set_devices_helperIdleMinutes" xml:space="preserve"><value>Закрывать вспомогательный процесс администратора через (минуты)</value></data>
   <data name="SetDesc_devices_helperTimeoutSeconds" xml:space="preserve"><value>Запрос к вспомогательному процессу администратора, длящийся дольше, завершается ошибкой; данные становятся нечитаемыми.</value></data>
   <data name="Set_devices_helperTimeoutSeconds" xml:space="preserve"><value>Ограничение времени запроса к вспомогательному процессу администратора (секунды)</value></data>
@@ -5333,8 +5333,8 @@
   <data name="Helper_Tampered" xml:space="preserve"><value>Вспомогательный процесс администратора, возможно, был изменен, поэтому он не запущен.</value></data>
   <data name="AdminGuide_DownloadLink" xml:space="preserve"><value>Скачать версию с установщиком или портативную версию</value></data>
   <data name="AdminGuide_DragDropLimit" xml:space="preserve"><value>При запуске от имени администратора нельзя перетаскивать файлы из проводника.</value></data>
-  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Чтобы запустить HexEditor от имени администратора: 1. Закройте HexEditor. 2. Щелкните HexEditor.exe правой кнопкой мыши в проводнике. 3. Выберите «Запуск от имени администратора».</value></data>
-  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Чтобы запустить HexEditor от имени администратора: 1. Закройте HexEditor. 2. Щелкните HexEditor правой кнопкой мыши в меню «Пуск». 3. Выберите «Дополнительно» &gt; «Запуск от имени администратора».</value></data>
+  <data name="AdminGuide_StepsPortable" xml:space="preserve"><value>Чтобы запустить TekuTeku Hex Editor от имени администратора: 1. Закройте TekuTeku Hex Editor. 2. Щелкните HexEditor.exe правой кнопкой мыши в проводнике. 3. Выберите «Запуск от имени администратора».</value></data>
+  <data name="AdminGuide_StepsStart" xml:space="preserve"><value>Чтобы запустить TekuTeku Hex Editor от имени администратора: 1. Закройте TekuTeku Hex Editor. 2. Щелкните TekuTeku Hex Editor правой кнопкой мыши в меню «Пуск». 3. Выберите «Дополнительно» &gt; «Запуск от имени администратора».</value></data>
   <data name="AdminGuide_DeclinedProcess" xml:space="preserve"><value>Не удалось открыть процесс, так как права администратора не предоставлены.</value></data>
   <data name="Status_ImmediateWrite" xml:space="preserve"><value>Немедленная запись</value></data>
   <data name="Status_HelperRunning" xml:space="preserve"><value>Вспомогательный процесс администратора запущен</value></data>
@@ -5913,7 +5913,7 @@
   <data name="Script_TimeLimit" xml:space="preserve"><value>Скрипт «{0}» выполняется более {1} с.</value></data>
   <data name="Script_Continue" xml:space="preserve"><value>Продолжить (ещё {0} с)</value></data>
   <data name="ScriptTrust_Title" xml:space="preserve"><value>Выполнить скрипт «{0}»?</value></data>
-  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>HexEditor работает от имени администратора. Этот скрипт будет выполняться с правами администратора и может выполнять действия, влияющие на весь компьютер.</value></data>
+  <data name="ScriptTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor работает от имени администратора. Этот скрипт будет выполняться с правами администратора и может выполнять действия, влияющие на весь компьютер.</value></data>
   <data name="ScriptTrust_Name" xml:space="preserve"><value>Имя: {0}</value></data>
   <data name="ScriptTrust_Author" xml:space="preserve"><value>Автор: {0}</value></data>
   <data name="ScriptTrust_FullTrust" xml:space="preserve"><value>Этот код может выполнять на компьютере любые действия с вашими правами (включая чтение и запись файлов и сетевое взаимодействие). Запускайте только код авторов, которым вы доверяете.</value></data>
@@ -6044,9 +6044,9 @@
   <data name="PluginTrust_AlwaysTrustPublisher" xml:space="preserve"><value>Всегда доверять плагинам от {0}</value></data>
   <data name="PluginTrust_Enable" xml:space="preserve"><value>Включить</value></data>
   <data name="PluginTrust_DontEnable" xml:space="preserve"><value>Не включать</value></data>
-  <data name="PluginTrust_Elevated" xml:space="preserve"><value>HexEditor работает от имени администратора. Этот плагин будет выполняться с правами администратора и может влиять на весь компьютер.</value></data>
+  <data name="PluginTrust_Elevated" xml:space="preserve"><value>TekuTeku Hex Editor работает от имени администратора. Этот плагин будет выполняться с правами администратора и может влиять на весь компьютер.</value></data>
   <data name="PluginTrust_ElevatedTitle" xml:space="preserve"><value>Загрузить плагины от имени администратора?</value></data>
-  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>HexEditor работает от имени администратора. Эти плагины будут выполняться с правами администратора и могут влиять на весь компьютер:</value></data>
+  <data name="PluginTrust_ElevatedBatch" xml:space="preserve"><value>TekuTeku Hex Editor работает от имени администратора. Эти плагины будут выполняться с правами администратора и могут влиять на весь компьютер:</value></data>
   <data name="PluginTrust_ElevatedItem" xml:space="preserve"><value>{0} {1} ({2})</value></data>
   <data name="PluginTrust_ElevatedUntrusted" xml:space="preserve"><value>— пока не доверенный</value></data>
   <data name="PluginTrust_Load" xml:space="preserve"><value>Загрузить</value></data>
@@ -6056,7 +6056,7 @@
   <data name="Plugin_RetryButton" xml:space="preserve"><value>Повторить при перезапуске</value></data>
   <data name="Plugin_DisabledRestart" xml:space="preserve"><value>Плагин «{0}» не будет загружен после перезапуска.</value></data>
   <data name="Plugin_CrashTitle" xml:space="preserve"><value>Отключить плагин?</value></data>
-  <data name="Plugin_CrashBody" xml:space="preserve"><value>В прошлый раз HexEditor завершился неожиданно, возможно, из-за плагина «{0}». Отключить его?</value></data>
+  <data name="Plugin_CrashBody" xml:space="preserve"><value>В прошлый раз TekuTeku Hex Editor завершился неожиданно, возможно, из-за плагина «{0}». Отключить его?</value></data>
   <data name="Plugin_KeepEnabled" xml:space="preserve"><value>Оставить включённым</value></data>
   <data name="Plugin_CommandUnavailable" xml:space="preserve"><value>Эту команду плагина сейчас нельзя выполнить.</value></data>
   <data name="Plugin_CommandFailed" xml:space="preserve"><value>Команда «{0}» плагина «{1}» завершилась с ошибкой. См. панель вывода.</value></data>
@@ -6592,7 +6592,7 @@
   <data name="SetSection_CSharpComponent" xml:space="preserve"><value>Компонент скриптов C#</value></data>
   <data name="SetSearch_CSharpComponent" xml:space="preserve"><value>C# Roslyn компонент кэш версия удалить</value></data>
   <data name="CSharpComponent_InstalledVersion" xml:space="preserve"><value>Установленная версия: {0}</value></data>
-  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Установлена другая версия ({0}). Добавьте компонент для этой версии HexEditor.</value></data>
+  <data name="CSharpComponent_OtherVersion" xml:space="preserve"><value>Установлена другая версия ({0}). Добавьте компонент для этой версии TekuTeku Hex Editor.</value></data>
   <data name="CSharpComponent_NotInstalled" xml:space="preserve"><value>Не установлен. Этот компонент нужен для скриптов C#.</value></data>
   <data name="CSharpComponent_AddButton" xml:space="preserve"><value>Добавить...</value></data>
   <data name="CSharpComponent_Remove" xml:space="preserve"><value>Удалить</value></data>
@@ -7294,7 +7294,7 @@
   <data name="SetGroup_templatesOnline" xml:space="preserve"><value>Шаблоны из сети</value></data>
   <data name="SetGroup_rpc" xml:space="preserve"><value>Внешняя автоматизация</value></data>
   <data name="Set_automation_rpc_enabled" xml:space="preserve"><value>Разрешить внешнюю автоматизацию (JSON-RPC через именованный канал)</value></data>
-  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Другие программы вашей учётной записи (PowerShell, Python, средства тестирования) смогут управлять HexEditor. При первом подключении каждой программы запрашивается ваше разрешение. По умолчанию отключено.</value></data>
+  <data name="SetDesc_automation_rpc_enabled" xml:space="preserve"><value>Другие программы вашей учётной записи (PowerShell, Python, средства тестирования) смогут управлять TekuTeku Hex Editor. При первом подключении каждой программы запрашивается ваше разрешение. По умолчанию отключено.</value></data>
   <data name="Status_AutomationOn" xml:space="preserve"><value>Внешняя автоматизация: включена</value></data>
   <data name="Status_AutomationConnections" xml:space="preserve"><value>(подключено: {0})</value></data>
   <data name="Rpc_Writing" xml:space="preserve"><value>Управляется внешней программой: {0}</value></data>
@@ -7302,7 +7302,7 @@
   <data name="RpcTrust_Title" xml:space="preserve"><value>Разрешить подключение от {0}?</value></data>
   <data name="RpcTrust_Program" xml:space="preserve"><value>Программа: {0}</value></data>
   <data name="RpcTrust_Signer" xml:space="preserve"><value>Подписано: {0}</value></data>
-  <data name="RpcTrust_Description" xml:space="preserve"><value>Эта программа хочет управлять HexEditor через внешнюю автоматизацию. Она сможет читать и изменять открытые документы, открывать и сохранять файлы и использовать другие функции автоматизации. Разрешайте только программы, которым доверяете.</value></data>
+  <data name="RpcTrust_Description" xml:space="preserve"><value>Эта программа хочет управлять TekuTeku Hex Editor через внешнюю автоматизацию. Она сможет читать и изменять открытые документы, открывать и сохранять файлы и использовать другие функции автоматизации. Разрешайте только программы, которым доверяете.</value></data>
   <data name="RpcTrust_Unsigned" xml:space="preserve"><value>У программы нет действительной цифровой подписи.</value></data>
   <data name="RpcTrust_AllowOnce" xml:space="preserve"><value>Разрешить на этот раз</value></data>
   <data name="RpcTrust_Deny" xml:space="preserve"><value>Не разрешать</value></data>
@@ -7314,7 +7314,7 @@
   <data name="RpcClients_Module" xml:space="preserve"><value>Модуль PowerShell: {0} (Import-Module). Список методов: {1}</value></data>
   <data name="RpcClients_None" xml:space="preserve"><value>Ни одной программе не выдано постоянное разрешение.</value></data>
   <data name="RpcClients_Allowed" xml:space="preserve"><value>Разрешено: {0}</value></data>
-  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Требуется HexEditor {0} или новее</value></data>
+  <data name="TplOnline_NeedsNewerApp" xml:space="preserve"><value>Требуется TekuTeku Hex Editor {0} или новее</value></data>
   <data name="Cmd_data_patch_create" xml:space="preserve"><value>Создать патч...</value></data>
   <data name="CmdAlias_data_patch_create" xml:space="preserve"><value>патч ips ups bps hexpatch diff разница</value></data>
   <data name="Cmd_data_patch_apply" xml:space="preserve"><value>Применить патч...</value></data>
@@ -7372,7 +7372,7 @@
   <data name="HistorySave_FullHash" xml:space="preserve"><value>Включить SHA-256 всего исходного файла (медленно для больших файлов)</value></data>
   <data name="HistorySave_EstimateText" xml:space="preserve"><value>Ориентировочный размер: {0} (узлов: {1})</value></data>
   <data name="HistorySave_Save" xml:space="preserve"><value>Сохранить</value></data>
-  <data name="HistorySave_FileType" xml:space="preserve"><value>Журнал HexEditor</value></data>
+  <data name="HistorySave_FileType" xml:space="preserve"><value>Журнал TekuTeku Hex Editor</value></data>
   <data name="HistorySave_NoSpace" xml:space="preserve"><value>Недостаточно свободного места для сохранения журнала: нужно {0}, свободно только {1}.</value></data>
   <data name="HistorySave_Operation" xml:space="preserve"><value>Сохранение журнала</value></data>
   <data name="HistorySave_Done" xml:space="preserve"><value>Журнал сохранён в {0}.</value></data>
@@ -7466,12 +7466,12 @@
   <data name="Patch_Format_Ips32" xml:space="preserve"><value>IPS32</value></data>
   <data name="Patch_Format_Ups" xml:space="preserve"><value>UPS</value></data>
   <data name="Patch_Format_Bps" xml:space="preserve"><value>BPS</value></data>
-  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Патч HexEditor (.hexpatch)</value></data>
+  <data name="Patch_Format_HexPatch" xml:space="preserve"><value>Патч TekuTeku Hex Editor (.hexpatch)</value></data>
   <data name="Patch_Format_SelfApplying" xml:space="preserve"><value>Самоприменяющийся (EXE)</value></data>
   <data name="Patch_Unavailable_IpsOffsetLimit" xml:space="preserve"><value>IPS не может представить изменения по смещениям от 16 МиБ (0x1000000) и больше.</value></data>
   <data name="Patch_Unavailable_Ips32OffsetLimit" xml:space="preserve"><value>IPS32 не может представить изменения по смещениям от 4 ГиБ и больше.</value></data>
   <data name="Patch_Unavailable_StubMissing" xml:space="preserve"><value>В этой сборке нет программы применения патчей.</value></data>
-  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Используйте IPS32, UPS, BPS или формат патчей HexEditor.</value></data>
+  <data name="Patch_UseOtherFormats" xml:space="preserve"><value>Используйте IPS32, UPS, BPS или формат патчей TekuTeku Hex Editor.</value></data>
   <data name="Patch_LinkedView" xml:space="preserve"><value>Создайте патч на исходной вкладке этого связанного представления.</value></data>
   <data name="PatchCreate_Title" xml:space="preserve"><value>Создание патча</value></data>
   <data name="PatchCreate_Source" xml:space="preserve"><value>Что сравнивать</value></data>
@@ -7495,7 +7495,7 @@
   <data name="PatchCreate_Computing" xml:space="preserve"><value>Вычисление различий...</value></data>
   <data name="PatchCreate_NoChanges" xml:space="preserve"><value>Различий нет.</value></data>
   <data name="PatchCreate_SummaryText" xml:space="preserve"><value>Записей: {0}, ориентировочный размер: {1}</value></data>
-  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Этот формат неэффективно представляет вставки и удаления. Используйте BPS или формат патчей HexEditor.</value></data>
+  <data name="PatchCreate_Inefficient" xml:space="preserve"><value>Этот формат неэффективно представляет вставки и удаления. Используйте BPS или формат патчей TekuTeku Hex Editor.</value></data>
   <data name="PatchCreate_Failed" xml:space="preserve"><value>Не удалось вычислить различия: {0}</value></data>
   <data name="PatchCreate_Create" xml:space="preserve"><value>Создать</value></data>
   <data name="Patch_Operation_Create" xml:space="preserve"><value>Создание патча {0}</value></data>
@@ -10285,5 +10285,5 @@
   <data name="Cmd_help_support" xml:space="preserve"><value>Поддержать разработку</value></data>
   <data name="CmdAlias_help_support" xml:space="preserve"><value>пожертвование спонсор donate sponsor</value></data>
   <data name="Support_Title" xml:space="preserve"><value>Поддержать разработку</value></data>
-  <data name="Support_Body" xml:space="preserve"><value>HexEditor бесплатен. Если он вам полезен, вы можете поддержать его разработку через один из этих сервисов. Страница откроется в браузере. HexEditor не обрабатывает платёжные данные.</value></data>
+  <data name="Support_Body" xml:space="preserve"><value>TekuTeku Hex Editor бесплатен. Если он вам полезен, вы можете поддержать его разработку через один из этих сервисов. Страница откроется в браузере. TekuTeku Hex Editor не обрабатывает платёжные данные.</value></data>
 </root>

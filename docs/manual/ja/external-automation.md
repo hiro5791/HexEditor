@@ -1,6 +1,6 @@
 # 外部からの自動操作
 
-PC のほかのプログラム (PowerShell、Python、テストツールなど) から、実行中の HexEditor を操作できます。スクリプトと同じ機能を、名前付きパイプの JSON-RPC 2.0 のメッセージで呼びます。
+PC のほかのプログラム (PowerShell、Python、テストツールなど) から、実行中の TekuTeku Hex Editor を操作できます。スクリプトと同じ機能を、名前付きパイプの JSON-RPC 2.0 のメッセージで呼びます。
 
 ## オンにする {#turn-on}
 
@@ -21,13 +21,13 @@ PC のほかのプログラム (PowerShell、Python、テストツールなど) 
 - **常に許可する**: プログラムを覚えます。プログラムのファイルが変わったら、また確認します。
 - **許可しない**: 接続を切ります。
 
-許可したプログラムは、開いているドキュメントの読み書き、ファイルを開く・保存するなど、自動化のほかの機能も使えます。ディスクやプロセスのメモリを開くときは、そのたびに確認します。HexEditor を管理者として実行しているときは、接続のたびに確認します。
+許可したプログラムは、開いているドキュメントの読み書き、ファイルを開く・保存するなど、自動化のほかの機能も使えます。ディスクやプロセスのメモリを開くときは、そのたびに確認します。TekuTeku Hex Editor を管理者として実行しているときは、接続のたびに確認します。
 
 許可を取り消すときは、**設定 > 自動化 > 外部からの自動操作** で、そのプログラムの **取り消す** を選びます。
 
 ## PowerShell モジュールを使う {#powershell}
 
-HexEditor には PowerShell モジュール **HexEditor.Automation** が入っています。Windows PowerShell 5.1 と PowerShell 7 で使えます。フォルダの場所は **設定 > 自動化 > 外部からの自動操作** に出ます。
+TekuTeku Hex Editor には PowerShell モジュール **HexEditor.Automation** が入っています。Windows PowerShell 5.1 と PowerShell 7 で使えます。フォルダの場所は **設定 > 自動化 > 外部からの自動操作** に出ます。
 
 ```powershell
 Import-Module 'C:\Program Files\HexEditor\Automation\HexEditor.Automation'

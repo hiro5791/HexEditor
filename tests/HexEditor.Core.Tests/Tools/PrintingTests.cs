@@ -67,7 +67,7 @@ public sealed class PrintingTests : IDisposable
         }
 
         Assert.Equal("TD-BYTES-256", pdf.Information.Title);
-        Assert.Equal("HexEditor", pdf.Information.Creator);
+        Assert.Equal("TekuTeku Hex Editor", pdf.Information.Creator);
         Assert.NotNull(pdf.Information.CreationDate);
 
         // フォントはすべて埋め込み (サブセット: 名前に ABCDEF+ の印がある) で、しおりが 1 つ (0x0-0xFF)。

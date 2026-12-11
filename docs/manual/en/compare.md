@@ -20,12 +20,12 @@ You can set a **Start offset** and a **Length** for each side. At first the star
 
 If something is wrong, the reason appears under the box and **Compare** is disabled. For example: the file does not exist, access is denied, or the start offset is beyond the data. If both sides are the same range of the same document, a warning appears, but you can still run it.
 
-The comparison opens in a new tab named "left name ↔ right name". If a tab for the same pair already exists, HexEditor switches to it and compares again. You can keep editing both documents during a comparison. The comparison uses the content as it was when you started.
+The comparison opens in a new tab named "left name ↔ right name". If a tab for the same pair already exists, TekuTeku Hex Editor switches to it and compares again. You can keep editing both documents during a comparison. The comparison uses the content as it was when you started.
 
 There are other ways to start.
 
 - **Tab right-click menu**: on the first tab select **Select as left side for comparison**, then on the second tab select **Compare with selected left side** (or "Compare with" followed by the name of the left tab).
-- **Analysis > Compare > Compare with saved content**: compares what you are editing with the same file as saved on disk. The saved content is on the left and your edits are on the right. If you have no unsaved edits, HexEditor says "Same as the saved content." and stops. It does not work for a new document that has never been saved.
+- **Analysis > Compare > Compare with saved content**: compares what you are editing with the same file as saved on disk. The saved content is on the left and your edits are on the right. If you have no unsaved edits, TekuTeku Hex Editor says "Same as the saved content." and stops. It does not work for a new document that has never been saved.
 - Drop two files from Explorer onto the window while holding <kbd>Shift</kbd> to open the compare dialog with those two files.
 
 The comparison tab has buttons at the top for compare again, method, previous difference, next difference, synchronized scrolling, layout and copying differences. In the middle are the left and right hex views, and below is the list of differences. To switch between side by side and stacked, use **View > Stack comparison views**.

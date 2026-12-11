@@ -64,7 +64,7 @@ internal static class UnregisterCommand
         // テスト用の起動ではメッセージボックスを出さない (前面に出て作業の邪魔になるため。終了コードとログで確かめる)。
         if (!TestHooks.Active && commandLine.TestProfile is null)
         {
-            StartupError.ShowInformation("HexEditor", message);
+            StartupError.ShowInformation("TekuTeku Hex Editor", message);
         }
 
         return result.ExitCode;

@@ -14,14 +14,14 @@ Cut a large file into pieces, put pieces back together, or spread the bytes of o
 5. Optionally create a command file that joins the pieces with `copy /b`, and a checksum file with the hash of the original and of every piece.
 6. Check the summary under the options: the number of files, the first and last file name and the total size. Then select **Split**.
 
-If files with the same names exist in the output folder, you are asked before they are replaced. HexEditor checks the free space of the output volume first and does not start if it is not enough.
+If files with the same names exist in the output folder, you are asked before they are replaced. TekuTeku Hex Editor checks the free space of the output volume first and does not start if it is not enough.
 
 The work appears in the processing center and you can cancel it. If you cancel or an error occurs, the unfinished file is deleted. You are asked whether to keep the files that were finished.
 
 ## Join files {#join}
 
 1. Select **Tools > File tools > Join files...**.
-2. Add the files with **Add...** or by dropping them on the list. If you add a numbered file such as `p.bin.001`, HexEditor asks whether to add the rest of the numbered files too (`.002`, `.003` and so on).
+2. Add the files with **Add...** or by dropping them on the list. If you add a numbered file such as `p.bin.001`, TekuTeku Hex Editor asks whether to add the rest of the numbered files too (`.002`, `.003` and so on).
 3. Put the files in order with **Move up**, **Move down** or by dragging. **Sort by name** and **Natural sort** (numbers compared as numbers, so `file10` comes after `file9`) sort the list.
 4. Choose whether to leave nothing between the files or to **start every file at a multiple of N bytes**, filled with a value (`00` by default).
 5. Choose **Open the result as a new document** (the default) or **Save the result to a file**, then select **Join**.

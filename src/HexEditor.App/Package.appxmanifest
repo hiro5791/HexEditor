@@ -106,7 +106,7 @@
           </uap:FileTypeAssociation>
         </uap:Extension>
         <!--
-          Windows 11 の新しい右クリックメニューの「HexEditor で開く」(09 の UI-55、PKG-03 の仕様 1)。すべてのファイルに 1 項目だけ出す。
+          Windows 11 の新しい右クリックメニューの「TekuTeku Hex Editor で開く」(09 の UI-55、PKG-03 の仕様 1)。すべてのファイルに 1 項目だけ出す。
           Clsid は HexEditor.ShellExtension の ExplorerCommand.ClsidText と同じ値。DLL は build/publish.ps1 が NativeAOT で作って入れる。
           Windows 10 では Explorer がこの宣言を使わない (従来のメニューは MSIX 版では出さない。UI-55 の仕様 4)。
         -->

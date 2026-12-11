@@ -1,6 +1,6 @@
 # Write protection
 
-Stop HexEditor from changing the evidence you examine. This page explains write-protect mode and the Windows setting that blocks writing to USB storage.
+Stop TekuTeku Hex Editor from changing the evidence you examine. This page explains write-protect mode and the Windows setting that blocks writing to USB storage.
 
 ## Write-protect mode {#mode}
 
@@ -17,11 +17,11 @@ While the mode is on:
 - Secure delete and creating or deleting alternate data streams are not available, and their tooltip says that write-protect mode is on. Wiping, cloning, restoring sectors and writing partition tables are not available either.
 - The elevated helper that reads disks also refuses every write, lock and dismount, even if a request reached it by mistake.
 
-HexEditor still writes its own data: settings, recovery data, temporary files, the audit log, and the images and reports you create. Those outputs cannot be placed on the evidence.
+TekuTeku Hex Editor still writes its own data: settings, recovery data, temporary files, the audit log, and the images and reports you create. Those outputs cannot be placed on the evidence.
 
 Write-protect mode stops only this app. Windows and other apps can still write, for example when Windows mounts a volume. The first time you turn the mode on, a notice reminds you of this. Use a hardware write blocker, or [OS USB write protection](#usb) as well.
 
-The mode stays on after you restart HexEditor. To turn it on every time HexEditor starts, turn on **Always turn on write protection mode at startup** in **Settings > Forensics**. You can also start HexEditor with `--write-block`; the mode is on before the first document opens.
+The mode stays on after you restart TekuTeku Hex Editor. To turn it on every time TekuTeku Hex Editor starts, turn on **Always turn on write protection mode at startup** in **Settings > Forensics**. You can also start TekuTeku Hex Editor with `--write-block`; the mode is on before the first document opens.
 
 ## Turn the mode off {#turn-off}
 
@@ -46,13 +46,13 @@ The tab shows an open lock, and you can edit and save that file until you close 
 Windows can refuse to write to USB storage devices. This also stops other apps and Windows itself, which write-protect mode cannot do.
 
 1. Select **Forensics > OS USB write protection**, or run **Forensics: Toggle OS USB write protection**.
-2. Read the dialog and select **Change the setting**. Administrator rights are required: Windows asks for permission, unless HexEditor is already running as administrator.
+2. Read the dialog and select **Change the setting**. Administrator rights are required: Windows asks for permission, unless TekuTeku Hex Editor is already running as administrator.
 3. Connect the USB storage device after you change the setting. Devices that are already connected are not affected until you reconnect them.
 
 The setting protects only USB storage. Internal SATA and NVMe disks are not protected.
 
 The menu item is ticked while the setting is on. To turn it off, select the item again. The setting returns to the state it had before you turned it on. If the value did not exist before, it is removed.
 
-If you exit HexEditor while the setting is on, HexEditor asks you to choose **Turn off and exit** or **Exit and keep it on**. Each change is recorded in the audit log.
+If you exit TekuTeku Hex Editor while the setting is on, TekuTeku Hex Editor asks you to choose **Turn off and exit** or **Exit and keep it on**. Each change is recorded in the audit log.
 
 If the setting cannot be changed, for example because it is managed by Group Policy, the reason is shown and nothing is changed.

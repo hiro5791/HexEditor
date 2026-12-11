@@ -66,7 +66,7 @@ Choose the order with **Byte order** on the panel.
 - **Little endian**
 - **Big endian**
 
-If you choose little or big endian, the choice applies only inside the inspector. The status bar and the hex view keep their own endianness. HexEditor remembers the choice for each document.
+If you choose little or big endian, the choice applies only inside the inspector. The status bar and the hex view keep their own endianness. TekuTeku Hex Editor remembers the choice for each document.
 
 You can also run **Inspector: Toggle endianness** from the command palette to switch to the opposite order.
 
@@ -158,7 +158,7 @@ Some numbers in a file point to another place. You can treat the value of an int
 | **Relative to the end of the value** | Start position + type size + value |
 | **Relative to a base...** | Base you type + value. Type the base as an expression such as `0x400000` or `bm.header`, then select **Go** |
 
-A negative value in a signed row moves backward. If the target is outside the document, HexEditor does not move and tells you. The jump is saved in the jump history, so <kbd>Alt</kbd>+<kbd>←</kbd> takes you back.
+A negative value in a signed row moves backward. If the target is outside the document, TekuTeku Hex Editor does not move and tells you. The jump is saved in the jump history, so <kbd>Alt</kbd>+<kbd>←</kbd> takes you back.
 
 You can also run **Inspector: Follow as pointer** from the command palette.
 

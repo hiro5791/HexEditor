@@ -1,10 +1,10 @@
 # Command line (hexed)
 
-This page shows how to use HexEditor from the command line. You can open a file at a given position, compute hashes, compare two files, run scripts without a window, and more. It is handy for batch files, PowerShell and build steps.
+This page shows how to use TekuTeku Hex Editor from the command line. You can open a file at a given position, compute hashes, compare two files, run scripts without a window, and more. It is handy for batch files, PowerShell and build steps.
 
 ## Opening files from the command line {#open-from-the-command-line}
 
-HexEditor has two executable files:
+TekuTeku Hex Editor has two executable files:
 
 - `HexEditor.exe`: the app with a window. It accepts only the arguments for opening files.
 - `hexed.exe`: a small console program. It accepts every command and prints the results to the console (standard output).
@@ -16,7 +16,7 @@ hexed data.bin
 hexed open data.bin --offset 0x1000
 ```
 
-`hexed filename` is the same as `hexed open filename`. If HexEditor is already running, the file opens as a tab in that window. Relative paths are resolved from the folder where you run the command.
+`hexed filename` is the same as `hexed open filename`. If TekuTeku Hex Editor is already running, the file opens as a tab in that window. Relative paths are resolved from the folder where you run the command.
 
 ### How to call hexed {#how-to-call-hexed}
 
@@ -54,7 +54,7 @@ How you call `hexed` depends on the edition:
 
 Disks and processes opened from the command line are read-only. If you need to write, allow writing after opening. If administrator rights are needed, the usual steps and confirmations apply. See [Administrator rights](opening-files.md#administrator).
 
-`--wait` is useful when another tool calls HexEditor as its "editor". `hexed` does not end until you close the tab.
+`--wait` is useful when another tool calls TekuTeku Hex Editor as its "editor". `hexed` does not end until you close the tab.
 
 If you give a path that does not exist, `hexed` ends with exit code 3. If an `--offset` expression is not valid, it ends with exit code 2.
 
@@ -80,7 +80,7 @@ The commands are:
 | `convert` | Converts between formats |
 | `find` | Searches and prints the positions of matches |
 
-Every command except `open` works on its own, without showing a window. HexEditor does not need to be running. Even huge files are handled a little at a time, so memory does not keep growing.
+Every command except `open` works on its own, without showing a window. TekuTeku Hex Editor does not need to be running. Even huge files are handled a little at a time, so memory does not keep growing.
 
 ### Common options {#common-options}
 
@@ -241,14 +241,14 @@ hexed patch app.bin fix.ips -o app-fixed.bin
 hexed patch app.bin fix.ips --in-place --verify-before sha256:ab12...
 ```
 
-This applies a patch file to a file. It can apply IPS, IPS32, UPS, BPS and HexEditor patches (`.hexpatch`). The format is detected from the file; `--format ips|ips32|ups|bps|hexpatch` requires that format.
+This applies a patch file to a file. It can apply IPS, IPS32, UPS, BPS and TekuTeku Hex Editor patches (`.hexpatch`). The format is detected from the file; `--format ips|ips32|ups|bps|hexpatch` requires that format.
 
 - You must give either `-o path` (the original is not changed) or `--in-place` (the original is replaced). If you give neither, the exit code is 2.
 - `--in-place` writes a temporary file first and then replaces the original, just like saving in the app.
 - `--verify-before algorithm:value` checks the hash of the target before applying. If it differs, nothing is written and the exit code is 1. `--verify-after` checks the hash of the result.
 - `--dry-run` applies nothing and prints the number of patch records and the number of bytes that would change.
 
-For UPS, BPS and HexEditor patches, the original recorded in the patch is checked first (CRC-32, or the length and SHA-256 of parts of the file). If it does not match, nothing is written and the exit code is 1. The result is checked in the same way after applying.
+For UPS, BPS and TekuTeku Hex Editor patches, the original recorded in the patch is checked first (CRC-32, or the length and SHA-256 of parts of the file). If it does not match, nothing is written and the exit code is 1. The result is checked in the same way after applying.
 
 A broken patch gives exit code 8.
 
