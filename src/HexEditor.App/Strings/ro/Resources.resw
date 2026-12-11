@@ -4635,6 +4635,8 @@ Detaliile au fost scrise în:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Sfârșit (inclusiv)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Tip</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Dezactivat</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Activat</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Pas</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Dimensiune tip</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Clase</value></data>

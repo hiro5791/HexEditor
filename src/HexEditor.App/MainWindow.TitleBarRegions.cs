@@ -42,7 +42,21 @@ public sealed partial class MainWindow
         InputNonClientPointerSource.GetForWindowId(AppWindow.Id).RegionsChanged += (_, _) => QueueTitleBarRegions();
     }
 
-    private void UpdateTitleForeground() => WindowTitle.Foreground = AnnotationBrushes.Get("TextFillColorPrimaryBrush", Root, Appearance.IsHighContrast);
+    /// <summary>ウィンドウが前面にあるか (Activated で更新する)。</summary>
+    private bool _titleActive = true;
+
+    /// <summary>
+    /// タイトルの色。前面にないときは薄い色にする (UI-02 の仕様 6)。色はウィンドウのテーマ (設定のライト・ダーク) で取る
+    /// (Application.Current.Resources から取ると OS のテーマの色になり、OS がライトでアプリがダークのとき、ほとんど見えなくなる)。
+    /// </summary>
+    private void UpdateTitleForeground() => WindowTitle.Foreground = AnnotationBrushes.Get(
+        _titleActive ? "TextFillColorPrimaryBrush" : "TextFillColorDisabledBrush", Root, Appearance.IsHighContrast);
+
+    private void SetTitleActive(bool active)
+    {
+        _titleActive = active;
+        UpdateTitleForeground();
+    }
 
     /// <summary>タイトルの右 (入口のボタン) に残す幅 (DIP): アイコンだけの入口 (最大 48) と余白。</summary>
     private const double TitlePaletteReserve = 56;

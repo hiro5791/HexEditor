@@ -4635,6 +4635,8 @@ A részletek helye:
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>Vég (ezzel együtt)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>Típus</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>Big-endian</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>Ki</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>Be</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>Lépésköz</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>Típus mérete</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>Osztályok</value></data>

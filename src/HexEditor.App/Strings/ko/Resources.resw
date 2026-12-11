@@ -4635,6 +4635,8 @@
   <data name="Stats_CustomUsesEnd.Content" xml:space="preserve"><value>끝(이 바이트 포함)</value></data>
   <data name="Stats_Type.Header" xml:space="preserve"><value>형식</value></data>
   <data name="Stats_BigEndian.Header" xml:space="preserve"><value>빅 엔디언</value></data>
+  <data name="Stats_BigEndian.OffContent" xml:space="preserve"><value>끔</value></data>
+  <data name="Stats_BigEndian.OnContent" xml:space="preserve"><value>켬</value></data>
   <data name="Stats_Stride.Header" xml:space="preserve"><value>간격</value></data>
   <data name="Stats_Stride.PlaceholderText" xml:space="preserve"><value>형식 크기</value></data>
   <data name="Stats_BinCount.Header" xml:space="preserve"><value>구간 수</value></data>

@@ -342,7 +342,7 @@ public static class PackagingSections
             row.Children.Add(Heading(Loc.Get("Network_Feature_" + feature)));
             row.Children.Add(Secondary(Loc.Format("Network_FeatureDetail", Loc.Get("Network_Destination_" + feature),
                 Loc.Get("Set_" + Core.Commands.CommandDefinition.KeyPart(key)))));
-            var toggle = new ToggleSwitch { IsOn = App.Settings.GetBool(key, defaultValue) };
+            var toggle = new ToggleSwitch { IsOn = App.Settings.GetBool(key, defaultValue), OnContent = Loc.Get("Settings_On"), OffContent = Loc.Get("Settings_Off") };
             AutomationProperties.SetAutomationId(toggle, "Settings_NetworkSwitch_" + feature);
             AutomationProperties.SetName(toggle, Loc.Get("Network_Feature_" + feature));
             toggle.Toggled += (_, _) =>
