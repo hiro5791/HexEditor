@@ -59,8 +59,13 @@ $appPathsKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\App Paths\HexEdi
 
 function Stop-HexEditor { Get-Process HexEditor -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep -Milliseconds 500 }
 
-function Install-HexEditor {
-    $p = Start-Process $Setup -ArgumentList '--silent' -PassThru -Wait
+# -Interactive runs Setup.exe as a person does (it asks nothing); only then it starts the app after the installation
+# (PKG-07 spec 3). --silent installs without the start.
+function Install-HexEditor([switch]$Interactive) {
+    $arguments = if ($Interactive) { @() } else { @('--silent') }
+    $p = if ($arguments) { Start-Process $Setup -ArgumentList $arguments -PassThru } else { Start-Process $Setup -PassThru }
+    # WaitForExit, not -Wait: -Wait can also wait for the app that Setup.exe starts.
+    $p.WaitForExit()
     if ($p.ExitCode -ne 0) { throw "Setup.exe exit code $($p.ExitCode)" }
     Start-Sleep -Seconds 3
 }
@@ -87,6 +92,9 @@ function Get-DefaultApp([string]$Extension) {
     $sb = New-Object System.Text.StringBuilder $length
     $hr = [HexTest.Assoc]::AssocQueryStringW(0, 2, $Extension, 'open', $sb, [ref]$length)
     if ($hr -ne 0) { return '' }
+    # No default app: "Open with" (OpenWith.exe) is reported once the extension key exists (for example after
+    # HexEditor is added to its OpenWithProgids). Both mean the same and are returned as ''.
+    if ((Split-Path -Leaf $sb.ToString()) -ieq 'OpenWith.exe') { return '' }
     $sb.ToString()
 }
 $isoDefaultBefore = Get-DefaultApp '.iso'
@@ -126,10 +134,16 @@ function Wait-HexEditorFor([string]$FileName, [int]$Seconds = 30) {
 }
 
 Invoke-TestCase 'TC-PKG-07-01' 'install as a normal user' {
-    Install-HexEditor
+    Install-HexEditor -Interactive
     Assert-True (Test-Path $exe) "$exe missing"
-    $running = Get-Process HexEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -ieq $exe }
+    $deadline = (Get-Date).AddSeconds(30)
+    $running = $null
+    while (-not $running -and (Get-Date) -lt $deadline) {
+        $running = Get-Process HexEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -ieq $exe } | Select-Object -First 1
+        if (-not $running) { Start-Sleep -Milliseconds 500 }
+    }
     Assert-True ($null -ne $running) 'the app did not start after installation'
+    Assert-True (Wait-MainWindow $running) 'the app started after installation has no window'
     Stop-HexEditor
 }
 
@@ -162,6 +176,18 @@ Invoke-TestCase 'TC-PKG-08-01' 'registration and PATH after the installation' {
 
 Invoke-TestCase 'TC-PKG-07-04' 'App Paths' {
     Assert-True ((Get-ItemProperty $appPathsKey).'(default)' -ieq $exe) 'App Paths does not point to current\HexEditor.exe'
+    # A control entry first: on the GitHub runners (an elevated administrator session) ShellExecute does not find
+    # App Paths in HKCU even for an entry to whoami.exe. Then only the registration above can be checked.
+    $control = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\App Paths\hexeditor-apppaths-control.exe'
+    New-Item -Force $control -Value (Join-Path $env:SystemRoot 'System32\whoami.exe') | Out-Null
+    try {
+        $shellFindsAppPaths = $true
+        try { Start-Process 'hexeditor-apppaths-control' -WindowStyle Hidden -ErrorAction Stop } catch { $shellFindsAppPaths = $false }
+    } finally { Remove-Item $control -Force }
+    if (-not $shellFindsAppPaths) {
+        Add-TestNote 'TC-PKG-07-04: ShellExecute on this runner does not use App Paths in HKCU (even for a control entry); only the App Paths value was checked.'
+        return
+    }
     $p = Start-Process 'HexEditor' -PassThru
     try {
         Assert-True (Wait-MainWindow $p) 'no window'
@@ -361,6 +387,11 @@ Invoke-TestCase 'TC-PKG-08-04' 'no writes to HKLM' {
     Assert-True ($null -ne $procmon) "Process Monitor did not start: $procmonError"
     # Setup.exe (HexEditor-<ver>-<arch>-Setup.exe), Update.exe and HexEditor.exe (child processes have these names too).
     $recorded = Stop-ProcessMonitor $procmon $backing '(?i)^(HexEditor.*Setup\.exe|Setup\.exe|Update\.exe|HexEditor\.exe)$'
+    # The start probe saw not even its own reg.exe reads and the recording has no registry event of any process:
+    # Process Monitor does not work on this runner. That is not a result about HexEditor.
+    if ($recorded.Total -eq 0 -and -not $script:ProcmonRecording) {
+        Skip-TestCase 'Process Monitor recorded no event on this runner (not even the reg.exe reads of its start probe).'
+    }
     Assert-True ($recorded.Processes.Count -gt 0) 'no registry events of the installer processes were recorded'
     $writes = @($recorded.Writes | Where-Object { $_.Path -like 'HKLM\*' })
     Assert-True ($writes.Count -eq 0) ("writes to HKLM: " + (($writes | Select-Object -First 20 | ForEach-Object { "$($_.Process) $($_.Operation) $($_.Path) $($_.Result)" }) -join '; '))
