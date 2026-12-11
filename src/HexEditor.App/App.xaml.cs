@@ -15,6 +15,10 @@ public partial class App : Application
     {
         InitializeComponent();
 
+        // 設定のテーマをアプリ全体にも付ける (UI-26 の仕様 6)。アプリ全体のテーマは App を作るときにしか変えられないので、
+        // 設定 (OnLaunched で読む) より先に、テーマだけをここで読む。
+        Appearance.ApplyApplicationTheme(this, Program.Environment.Locations.Settings);
+
         // Shift_JIS・EBCDIC など、.NET が標準で持たないコードページを使えるようにする (VIEW-21)。
         Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
 

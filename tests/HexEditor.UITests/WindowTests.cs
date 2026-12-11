@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
 using HexEditor.UITests.Infrastructure;
@@ -471,6 +471,44 @@ public sealed partial class WindowTests
 
         title = await app.SendAsync("titleActive", new JsonObject { ["active"] = true });
         Assert.Equal(active, title["foreground"]?.GetValue<string>());
+    });
+
+    /// <summary>
+    /// コードの中で Application.Current.Resources から取る色も、設定のテーマの色になる (不具合: Windows のアプリモードの色になり、
+    /// Windows がライトで設定がダークのとき、構造体パネルの見出しなど約 120 か所の文字が読めなかった)。ダークとライトの両方を
+    /// 起動するので、Windows のアプリモードがどちらでも、設定と違う場合を必ず含む。
+    /// </summary>
+    [Theory]
+    [Trait(UiTest.TC, "TC-UI-26-06")]
+    [InlineData("dark", "Dark", "#FFFFFFFF")]
+    [InlineData("light", "Light", "#E4000000")]
+    public Task Theme_colors_taken_in_code_follow_the_theme_setting(string theme, string expectedTheme, string primary) => UiTestContext.RunAsync(async ctx =>
+    {
+        string profile = ctx.NewProfile();
+        await File.WriteAllTextAsync(Path.Combine(profile, "settings.json"), $"{{\"$schemaVersion\": 1, \"ui.theme\": \"{theme}\"}}");
+        AppSession app = await ctx.StartAsync(new AppOptions { Profile = profile });
+        await app.WaitForAsync("WindowTitle");
+
+        JsonObject r = await app.SendAsync("themeResources");
+        Assert.Equal(expectedTheme, r["rootTheme"]?.GetValue<string>());
+        Assert.Equal(expectedTheme, r["applicationTheme"]?.GetValue<string>());
+        Assert.Equal(primary, r["textPrimary"]?.GetValue<string>());
+    });
+
+    [Fact]
+    [Trait(UiTest.TC, "TC-UI-26-06")]
+    public Task System_theme_still_follows_Windows_app_mode() => UiTestContext.RunAsync(async ctx =>
+    {
+        // 「システム」では、アプリ全体のテーマを付けない (Windows のアプリモードに従い、再起動なしで切り替わる。UI-26 の仕様 3)。
+        string profile = ctx.NewProfile();
+        await File.WriteAllTextAsync(Path.Combine(profile, "settings.json"), "{\"$schemaVersion\": 1, \"ui.theme\": \"system\"}");
+        AppSession app = await ctx.StartAsync(new AppOptions { Profile = profile });
+        await app.WaitForAsync("WindowTitle");
+
+        JsonObject r = await app.SendAsync("themeResources");
+        string expected = r["applicationTheme"]!.GetValue<string>();
+        Assert.Equal(expected, r["rootTheme"]?.GetValue<string>());
+        Assert.Equal(expected == "Dark" ? "#FFFFFFFF" : "#E4000000", r["textPrimary"]?.GetValue<string>());
     });
 
     [Fact]

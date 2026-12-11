@@ -195,6 +195,14 @@ public sealed partial class MainWindow
             "element" => TestElement(request["id"]!.GetValue<string>()),
             // ウィンドウが前面にあるかないかのタイトルの色 (UI-02 の仕様 6)。テストではウィンドウを前面に出さないので、状態を与える。
             "titleActive" => TestTitleActive(request["active"]!.GetValue<bool>()),
+            // コードの中で Application.Current.Resources から取るテーマの色 (UI-26 の仕様 6)。
+            "themeResources" => new JsonObject
+            {
+                ["rootTheme"] = Root.ActualTheme.ToString(),
+                ["applicationTheme"] = Application.Current.RequestedTheme.ToString(),
+                ["textPrimary"] = (Application.Current.Resources["TextFillColorPrimaryBrush"] as SolidColorBrush)?.Color.ToString(),
+                ["textSecondary"] = (Application.Current.Resources["TextFillColorSecondaryBrush"] as SolidColorBrush)?.Color.ToString(),
+            },
             "setSelectedIndex" => TestSetSelectedIndex(request["id"]!.GetValue<string>(), (int)TestHookSettings.ReadLong(request["index"], 0),
                 request["text"]?.GetValue<string>()),
             "open" => TestOpen(request),

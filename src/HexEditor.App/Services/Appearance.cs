@@ -1,3 +1,5 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
 using HexEditor.Core.Settings;
 using Microsoft.UI.Composition.SystemBackdrops;
 using Microsoft.UI.Windowing;
@@ -33,10 +35,76 @@ public static class Appearance
         _ => ElementTheme.Default,
     };
 
+    /// <summary>起動時にアプリ全体に付けたテーマ。Default なら付けていない (Windows のアプリモードに従う)。</summary>
+    public static ElementTheme ApplicationTheme { get; private set; } = ElementTheme.Default;
+
+    /// <summary>
+    /// 設定のテーマ (ライト・ダーク) をアプリ全体 (Application.RequestedTheme) にも付ける (UI-26 の仕様 6)。コードの中で
+    /// Application.Current.Resources から取るテーマの色は、ウィンドウのテーマではなくアプリ全体のテーマで決まるため、付けないと
+    /// Windows のアプリモードの色になる (Windows がライトで設定がダークのとき、文字が背景に溶けて読めなかった)。
+    /// アプリ全体のテーマは App のコンストラクターでしか変えられないので、そこで設定のフォルダーから設定を読んで呼ぶ。
+    /// </summary>
+    public static void ApplyApplicationTheme(Application app, string settingsFolder)
+    {
+        ElementTheme theme = ThemeInFile(Path.Combine(settingsFolder, SettingsStore.FileName));
+        if (theme == ElementTheme.Default)
+        {
+            return;
+        }
+
+        try
+        {
+            app.RequestedTheme = theme == ElementTheme.Dark ? Microsoft.UI.Xaml.ApplicationTheme.Dark : Microsoft.UI.Xaml.ApplicationTheme.Light;
+            ApplicationTheme = theme;
+        }
+        catch (Exception ex) when (ex is NotSupportedException or InvalidOperationException or System.Runtime.InteropServices.COMException)
+        {
+            AppLog.Warning($"The application theme was not set: {ex.Message}");
+        }
+    }
+
+    /// <summary>
+    /// 設定ファイルの ui.theme だけを読む。SettingsStore.Load は壊れたファイルを退避するなどの処理をするので、ここでは使わない
+    /// (その処理と知らせは OnLaunched の読み込みで行う)。読めなければ Default。
+    /// </summary>
+    internal static ElementTheme ThemeInFile(string path)
+    {
+        try
+        {
+            if (!File.Exists(path))
+            {
+                return ElementTheme.Default;
+            }
+
+            JsonNode? root = JsonNode.Parse(File.ReadAllText(path), documentOptions: new JsonDocumentOptions { CommentHandling = JsonCommentHandling.Skip, AllowTrailingCommas = true });
+            return root is JsonObject o && o[ThemeKey] is JsonValue v && v.TryGetValue(out string? value) ? value switch
+            {
+                "light" => ElementTheme.Light,
+                "dark" => ElementTheme.Dark,
+                _ => ElementTheme.Default,
+            } : ElementTheme.Default;
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException)
+        {
+            return ElementTheme.Default;
+        }
+    }
+
+    /// <summary>Windows のアプリモード (ライト・ダーク)。</summary>
+    private static ElementTheme SystemAppMode() =>
+        UiSettings.GetColorValue(UIColorType.Background) is { R: < 128 } ? ElementTheme.Dark : ElementTheme.Light;
+
     /// <summary>ウィンドウにテーマと背景素材を反映する。設定が変わったとき・コントラストテーマが変わったときにも呼ぶ。</summary>
     public static void Apply(Window window, FrameworkElement root, SettingsStore settings)
     {
         ElementTheme theme = ThemeOf(settings);
+
+        // アプリ全体にテーマを付けたあとは、Default (親に従う) がそのテーマになる。「システム」は Windows のアプリモードをはっきり指定する。
+        if (theme == ElementTheme.Default && ApplicationTheme != ElementTheme.Default)
+        {
+            theme = SystemAppMode();
+        }
+
         root.RequestedTheme = theme;
 
         // 背景素材 (Mica) はウィンドウの中身の一番外側の要素のテーマに従う。画面全体のズームの入れ物 (ZoomHost) にも同じテーマを付ける。
