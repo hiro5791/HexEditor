@@ -13,6 +13,7 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | SourceForge | <https://sourceforge.net/projects/tekuteku-hex/> | 2026-12-12 | GitHub のリリースを自動で取り込む (GitHub Integration の webhook)。説明は英語、画像は 3 枚。ロゴは未登録。 |
 | GitHub のプロフィール | <https://github.com/hiro5791> | 2026-12-12 | `hiro5791/hiro5791` の README の表 (英語・日本語) に載せた。Microsoft Store で公開されたら、Store のリンクを足す。 |
 | tekuteku.online | [日本語](https://tekuteku.online/2026/09/19/%e8%87%aa%e4%bd%9c%e3%82%a2%e3%83%97%e3%83%aa%e3%81%a8%e3%83%84%e3%83%bc%e3%83%ab/)、[英語](https://tekuteku.online/en/2026/09/20/my-apps-and-tools/) | 2026-12-12 | 「自作アプリとツール」のページに載せた。Microsoft Store で公開されたら、「審査中です」(英語は under review) を Store のリンクに直す。 |
+| Portable Freeware Collection | <https://www.portablefreeware.com/forums/viewtopic.php?t=26982> | 2026-12-12 | 掲示板「Portable Freeware Submission」への投稿 (利用者名 Hiroyura)。一覧への掲載はまだ。質問や指摘が来たら、このトピックで答える。 |
 
 ## 申請済み (結果待ち)
 
@@ -26,12 +27,6 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | MajorGeeks | 2026-12-12 | 開発者用のアドレスから、紹介のメールを送った (英語) | 返信や掲載があれば記録する。掲載されるかは先方が決める。 |
 | FileHorse | 2026-12-12 | [問い合わせフォーム](https://www.filehorse.com/contact/)から、[申請の案内](https://www.filehorse.com/submit/)にある項目を書いて送った (0.1.0 のインストーラ版とポータブル版のリンク) | 担当者の試用と VirusTotal の検査がある。時期は示されていない。 |
 | Uptodown | 2026-12-12 | 開発者用のページ (組織 Hiroyura)、アプリ ID 1001012861。GitHub の x64 インストーラ版 0.1.0 の URL、英語の説明、画像 3 枚。分類は Disc/Files | 「Pending revision」(編集部の確認待ち)。数日かかる。[掲載の基準](https://support.uptodown.com/hc/en-us/articles/360052792972)で断られた場合、同じ内容での再審査はない。 |
-
-## まだ申請していない
-
-| 場所 | 方法 |
-| --- | --- |
-| Portable Freeware Collection | 掲示板の投稿で紹介する。 |
 
 ## 候補から外した場所
 
