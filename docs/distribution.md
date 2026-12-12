@@ -16,12 +16,12 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | 場所 | 申請日 | 方法 | 次に起きること |
 | --- | --- | --- | --- |
 | Microsoft Store | 2026-12-11 | パートナー センターから 0.1.0 を提出 (23 言語) | 審査に通るとすぐ公開される。URL は <https://apps.microsoft.com/detail/9NF82B7DTVZC>。 |
+| winget | 2026-12-12 | `microsoft/winget-pkgs` への PR <https://github.com/microsoft/winget-pkgs/pull/504091> (識別子 `hiro5791.HexEditor`、0.1.0)。最初の版なので手動 ([PKG-27](spec/10-packaging.md)) | 自動の検査のあと、担当者が確認する。取り込まれると `winget install hiro5791.HexEditor` で入る。質問や指摘が来たら PR で答える。 |
 
 ## まだ申請していない
 
 | 場所 | 方法 |
 | --- | --- |
-| winget | `microsoft/winget-pkgs` への PR。最初の版は手動 ([PKG-27](spec/10-packaging.md))。識別子は `hiro5791.HexEditor`。 |
 | SourceForge | プロジェクトを作り、GitHub のリリースを取り込む。 |
 | AlternativeTo | サイトのフォームから登録する。 |
 | Vector | 作者のページから x64 のポータブル版 (zip) を登録する。 |
