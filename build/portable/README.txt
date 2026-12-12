@@ -7,6 +7,18 @@ TekuTeku Hex Editor is a hex editor for files and disks of any size.
 This portable version needs no installation and leaves nothing in the
 registry or your user folders unless you register it yourself.
 
+Price and license
+-----------------
+Freeware, open source (MIT License). There are no limits and no trial
+period. Donations are welcome but optional, and unlock nothing. See
+LICENSE.txt and THIRD-PARTY-NOTICES.txt for the full texts.
+
+System requirements
+-------------------
+- Windows 10 version 1809 or later, or Windows 11 (64-bit)
+- Use the x64 zip on ordinary PCs and the arm64 zip on ARM PCs.
+- No other software is needed. The .NET runtime is included.
+
 How to use
 ----------
 1. Extract the whole "HexEditor" folder from the zip file to any place
@@ -82,6 +94,8 @@ In PowerShell:
 
     Get-FileHash .\HexEditor-<version>-x64-portable.zip -Algorithm SHA256
 
+The value is for the zip from the GitHub release page.
+
 If you prefer to install without the warning, use the Microsoft Store
 version. Note that in the Store version, features that need administrator
 rights (physical disks, internal disk volumes, memory of elevated
@@ -90,7 +104,13 @@ administrator". The installer and portable versions ask for permission
 (UAC) only when needed. Memory of your own processes and USB storage
 volumes work in every version without administrator rights.
 
-Licenses: see LICENSE and THIRD-PARTY-NOTICES.txt.
+Contact
+-------
+Author: Hiroyura
+Bug reports and requests (GitHub Issues):
+https://github.com/hiro5791/HexEditor/issues
+Source code, installer version and the latest version:
+https://github.com/hiro5791/HexEditor
 
 
 TekuTeku Hex Editor ポータブル版
@@ -99,6 +119,18 @@ TekuTeku Hex Editor ポータブル版
 TekuTeku Hex Editor は、どんな大きさのファイルやディスクも扱えるバイナリエディタです。
 ポータブル版はインストール不要で、自分で登録しない限り、レジストリや
 ユーザーフォルダに何も残しません。
+
+取り扱い種別とライセンス
+------------------------
+フリーソフト (寄付歓迎) です。オープンソース (MIT ライセンス) で、機能の制限や
+試用期限はありません。寄付は任意で、寄付によって使える機能が増えることは
+ありません。全文は LICENSE.txt と THIRD-PARTY-NOTICES.txt を見てください。
+
+動作環境
+--------
+- Windows 10 バージョン 1809 以降、または Windows 11 (64 ビット版)
+- ふつうの PC では x64 の zip、ARM の PC では arm64 の zip を使います。
+- ほかに必要なソフトはありません。.NET のランタイムは同梱しています。
 
 使い方
 ------
@@ -172,6 +204,8 @@ PowerShell では次のとおりです。
 
     Get-FileHash .\HexEditor-<版>-x64-portable.zip -Algorithm SHA256
 
+この値は、GitHub のリリースのページから入手した zip のものです。
+
 警告なしにインストールしたい場合は、Microsoft Store 版を使ってください。
 ただし Store 版では、管理者権限が必要な機能 (物理ディスク、内蔵ディスクの
 ボリューム、昇格したプロセスのメモリ) は、アプリ全体を「管理者として実行」で
@@ -179,4 +213,10 @@ PowerShell では次のとおりです。
 UAC で確認します。自分のプロセスのメモリと USB ストレージのボリュームは、
 どの版でも管理者権限なしで使えます。
 
-ライセンス: LICENSE と THIRD-PARTY-NOTICES.txt を見てください。
+連絡先
+------
+作者: Hiroyura
+不具合の報告やご要望 (GitHub の Issues):
+https://github.com/hiro5791/HexEditor/issues
+ソースコード、インストーラ版、最新版:
+https://github.com/hiro5791/HexEditor

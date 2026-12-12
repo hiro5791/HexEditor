@@ -170,7 +170,7 @@
 
 **仕様**:
 
-1. zip の中身は 1 つのフォルダ `HexEditor\` にまとめる: `HexEditor.exe`、`hexed.exe` (コマンドライン。08 の AUTO-36)、.NET と Windows App SDK のランタイム一式、`HexEditor.Elevated.exe` (PKG-14)、`portable.marker`、`THIRD-PARTY-NOTICES.txt`、`README.txt` (使い方、登録を解除してから削除する手順 (`hexed --unregister` を含む)、コマンドラインの呼び方)。
+1. zip の中身は 1 つのフォルダ `HexEditor\` にまとめる: `HexEditor.exe`、`hexed.exe` (コマンドライン。08 の AUTO-36)、.NET と Windows App SDK のランタイム一式、`HexEditor.Elevated.exe` (PKG-14)、`portable.marker`、`THIRD-PARTY-NOTICES.txt`、`README.txt` (取り扱い種別とライセンス、動作環境、連絡先、使い方、登録を解除してから削除する手順 (`hexed --unregister` を含む)、コマンドラインの呼び方)。
    - ポータブル版は PATH を変えない (PKG-06)。`README.txt` には、`<展開したフォルダ>\hexed.exe` をフルパスで呼ぶ方法と、必要なら利用者が自分でユーザーの PATH にフォルダを追加する方法を書く。
 2. `portable.marker` が exe と同じフォルダにあるときにポータブルとして動く。中身は空でよい。1 行目に `DataDirectory=<パス>` を書くと、データフォルダの場所を変えられる (相対パスは exe のフォルダから。既定は `Data`)。
 3. データフォルダ (既定 `<exe のフォルダ>\Data\`) に、設定・状態・付随データ・復旧用データ・ログを置く (PKG-13)。初回起動時に作る。
