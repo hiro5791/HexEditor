@@ -10,6 +10,7 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | 場所 | URL | 公開日 | メモ |
 | --- | --- | --- | --- |
 | GitHub Releases | <https://github.com/hiro5791/HexEditor/releases/tag/v0.1.0> | 2026-12-12 | 0.1.0。インストーラ版とポータブル版 (x64・arm64)。ほかの配布先がこのファイルにリンクするので、リリースとタグを消さない。 |
+| SourceForge | <https://sourceforge.net/projects/tekuteku-hex/> | 2026-12-12 | GitHub のリリースを自動で取り込む (GitHub Integration の webhook)。説明は英語、画像は 3 枚。ロゴは未登録。 |
 
 ## 申請済み (結果待ち)
 
@@ -17,13 +18,12 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | --- | --- | --- | --- |
 | Microsoft Store | 2026-12-11 | パートナー センターから 0.1.0 を提出 (23 言語) | 審査に通るとすぐ公開される。URL は <https://apps.microsoft.com/detail/9NF82B7DTVZC>。 |
 | winget | 2026-12-12 | `microsoft/winget-pkgs` への PR <https://github.com/microsoft/winget-pkgs/pull/504091> (識別子 `hiro5791.HexEditor`、0.1.0)。最初の版なので手動 ([PKG-27](spec/10-packaging.md)) | 自動の検査のあと、担当者が確認する。取り込まれると `winget install hiro5791.HexEditor` で入る。質問や指摘が来たら PR で答える。 |
+| AlternativeTo | 2026-12-12 | サイトのフォームから申請 (無料の審査)。似たアプリは HxD、ImHex、010 Editor、WinHex | 審査待ち。承認されるまで、ページは申請した本人にしか見えない。無料の審査は数千件待ちで、時期は約束されていない (有料の優先審査は使っていない)。URL は <https://alternativeto.net/software/tekuteku-hex-editor/>。 |
 
 ## まだ申請していない
 
 | 場所 | 方法 |
 | --- | --- |
-| SourceForge | プロジェクトを作り、GitHub のリリースを取り込む。 |
-| AlternativeTo | サイトのフォームから登録する。 |
 | Vector | 作者のページから x64 のポータブル版 (zip) を登録する。 |
 | 窓の杜 | メールで紹介する。 |
 | MajorGeeks | メールで紹介する。 |
