@@ -12,6 +12,7 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | GitHub Releases | <https://github.com/hiro5791/HexEditor/releases/tag/v0.1.0> | 2026-12-12 | 0.1.0。インストーラ版とポータブル版 (x64・arm64)。ほかの配布先がこのファイルにリンクするので、リリースとタグを消さない。 |
 | SourceForge | <https://sourceforge.net/projects/tekuteku-hex/> | 2026-12-12 | GitHub のリリースを自動で取り込む (GitHub Integration の webhook)。説明は英語、画像は 3 枚。ロゴは未登録。 |
 | GitHub のプロフィール | <https://github.com/hiro5791> | 2026-12-12 | `hiro5791/hiro5791` の README の表 (英語・日本語) に載せた。Microsoft Store で公開されたら、Store のリンクを足す。 |
+| tekuteku.online | [日本語](https://tekuteku.online/2026/09/19/%e8%87%aa%e4%bd%9c%e3%82%a2%e3%83%97%e3%83%aa%e3%81%a8%e3%83%84%e3%83%bc%e3%83%ab/)、[英語](https://tekuteku.online/en/2026/09/20/my-apps-and-tools/) | 2026-12-12 | 「自作アプリとツール」のページに載せた。Microsoft Store で公開されたら、「審査中です」(英語は under review) を Store のリンクに直す。 |
 
 ## 申請済み (結果待ち)
 
@@ -31,7 +32,6 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | 場所 | 方法 |
 | --- | --- |
 | Portable Freeware Collection | 掲示板の投稿で紹介する。 |
-| tekuteku.online | 「自作アプリとツール」のページ (日本語・英語) に追加する。 |
 
 ## 候補から外した場所
 
