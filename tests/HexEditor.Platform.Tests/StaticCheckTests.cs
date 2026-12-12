@@ -141,6 +141,11 @@ public sealed partial class StaticCheckTests
         Assert.Contains("hexed.exe", text);
         Assert.Contains("PATH", text);
         Assert.Contains("DataDirectory=", text);
+
+        // 取り扱い種別・動作環境・連絡先 (PKG-05 の仕様 1)。ないと Vector などの配布先で断られる。
+        Assert.Contains("フリーソフト", text);
+        Assert.Contains("Windows 10 バージョン 1809 以降", text);
+        Assert.Contains("https://github.com/hiro5791/HexEditor/issues", text);
     }
 
     [Fact]

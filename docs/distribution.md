@@ -41,5 +41,6 @@ Ninite、Neowin、gHacks (File Merge でも外した)。
 ## 申請するときの注意
 
 - 説明書のない zip は Vector などで断られる。ポータブル版の zip には `README.txt` (英語と日本語) と `LICENSE.txt` が入っている。
+- Vector の[ファイル掲載基準](https://www.vector.co.jp/for_authors/upload/standard.html)は、説明書に概要・連絡先・取り扱い種別・動作環境・インストールとアンインストールの方法を求める。0.1.0 の `README.txt` には連絡先・取り扱い種別・動作環境がなかったので、足した。
 - ファイルを選ぶときは、ファイル名を最後まで確かめる (x64 と arm64、版の番号)。
 - 断られたときは、推測で直さず、先にその配布先の公式の説明を読む。
