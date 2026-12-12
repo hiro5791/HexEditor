@@ -19,14 +19,14 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | Microsoft Store | 2026-12-11 | パートナー センターから 0.1.0 を提出 (23 言語) | 審査に通るとすぐ公開される。URL は <https://apps.microsoft.com/detail/9NF82B7DTVZC>。 |
 | winget | 2026-12-12 | `microsoft/winget-pkgs` への PR <https://github.com/microsoft/winget-pkgs/pull/504091> (識別子 `hiro5791.HexEditor`、0.1.0)。最初の版なので手動 ([PKG-27](spec/10-packaging.md)) | 自動の検査のあと、担当者が確認する。取り込まれると `winget install hiro5791.HexEditor` で入る。質問や指摘が来たら PR で答える。 |
 | AlternativeTo | 2026-12-12 | サイトのフォームから申請 (無料の審査)。似たアプリは HxD、ImHex、010 Editor、WinHex | 審査待ち。承認されるまで、ページは申請した本人にしか見えない。無料の審査は数千件待ちで、時期は約束されていない (有料の優先審査は使っていない)。URL は <https://alternativeto.net/software/tekuteku-hex-editor/>。 |
+| Vector | 2026-12-12 | 作者 PA051551、ソフト SE530296、ファイル PS793755 = `HexEditor-0.1.0-x64.zip` (121,080,055 バイト、MD5 0e69b5d1a0bb44cb0785cfee2793e73a)。GitHub の x64 ポータブル版 0.1.0 の `README.txt` だけを、取り扱い種別・動作環境・連絡先を足したものに替えた | 「公開依頼中」。確認に 5 営業日ほどかかる。 |
+| 窓の杜 | 2026-12-12 | 開発者用のアドレスから、編集部に紹介のメールを送った (日本語) | 返信や掲載があれば記録する。掲載されるかは編集部が決める。 |
+| MajorGeeks | 2026-12-12 | 開発者用のアドレスから、紹介のメールを送った (英語) | 返信や掲載があれば記録する。掲載されるかは先方が決める。 |
 
 ## まだ申請していない
 
 | 場所 | 方法 |
 | --- | --- |
-| Vector | 作者のページから x64 のポータブル版 (zip) を登録する。 |
-| 窓の杜 | メールで紹介する。 |
-| MajorGeeks | メールで紹介する。 |
 | Softpedia | サイトのフォームから申請する。 |
 | Uptodown | 開発者用のページから申請する。 |
 | FileHorse | 問い合わせフォームから申請する。 |
