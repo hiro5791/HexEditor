@@ -2478,7 +2478,7 @@ Windows 自身が管理する次の HKLM の値への書き込みは数えない
 **手順**:
 
 1. ブラウザで `microsoft/winget-pkgs` の PR の一覧を開く。
-2. 検索欄に `Hiroyura.HexEditor` と入力する。
+2. 検索欄に `hiro5791.HexEditor` と入力する。
 3. 最新の PR を開き、変更されたマニフェストのファイルを見る。
 
 **期待結果**:
@@ -2504,7 +2504,7 @@ Windows 自身が管理する次の HKLM の値への書き込みは数えない
 **手順**:
 
 1. スタートメニューから「ターミナル」を起動する。
-2. `winget install Hiroyura.HexEditor` を入力して Enter を押す。
+2. `winget install hiro5791.HexEditor` を入力して Enter を押す。
 3. 完了のメッセージを見る。
 4. スタートメニューを開き、「すべてのアプリ」で HexEditor を探す。
 
@@ -2531,7 +2531,7 @@ Windows 自身が管理する次の HKLM の値への書き込みは数えない
 **手順**:
 
 1. スタートメニューから「ターミナル」を起動する。
-2. `winget install Hiroyura.HexEditor` を入力して Enter を押す。
+2. `winget install hiro5791.HexEditor` を入力して Enter を押す。
 3. 完了したら、スタートメニューから HexEditor を起動する。
 4. `Ctrl+Shift+Esc` でタスクマネージャーを開き、「詳細」タブで `HexEditor.exe` の「アーキテクチャ」列を見る。
 

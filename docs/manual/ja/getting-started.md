@@ -40,7 +40,7 @@ TekuTeku Hex Editor には 3 つの版があります。機能は同じです。
 winget でもインストールできます。
 
 ```text
-winget install Hiroyura.HexEditor
+winget install hiro5791.HexEditor
 ```
 
 インストーラ版はスタートメニューに TekuTeku Hex Editor を追加します。デスクトップにショートカットは作りません。削除するときは、Windows の **設定 > アプリ > インストールされているアプリ** を使います。
