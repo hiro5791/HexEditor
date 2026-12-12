@@ -27,7 +27,6 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 
 | 場所 | 方法 |
 | --- | --- |
-| Softpedia | サイトのフォームから申請する。 |
 | Uptodown | 開発者用のページから申請する。 |
 | FileHorse | 問い合わせフォームから申請する。 |
 | Portable Freeware Collection | 掲示板の投稿で紹介する。 |
@@ -36,7 +35,8 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 
 ## 候補から外した場所
 
-Ninite、Neowin、gHacks (File Merge でも外した)。
+- Ninite、Neowin、gHacks (File Merge でも外した)。
+- Softpedia: [申請ページ](https://www.softpedia.com/user/submit.shtml)に、AI (LLM) が書いたコードを含むアプリは受け付けないと書かれ、「AI の書いたコードなし」の確認が必須 (2026-12-12 に確認)。このアプリは条件に合わないので申請しない。
 
 ## 申請するときの注意
 
