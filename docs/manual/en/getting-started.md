@@ -40,7 +40,7 @@ Some features need administrator rights, for example opening a physical disk. Th
 You can also install it with winget:
 
 ```text
-winget install Hiroyura.HexEditor
+winget install hiro5791.HexEditor
 ```
 
 The installer adds TekuTeku Hex Editor to the Start menu. It does not create a desktop shortcut. To remove TekuTeku Hex Editor, use **Settings > Apps > Installed apps** in Windows.

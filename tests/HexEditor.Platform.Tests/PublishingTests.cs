@@ -55,10 +55,10 @@ public sealed class PublishingTests : IDisposable
         string output = _temp.Sub("out");
         (int exit, string log) = RunScript("build/winget-manifests.ps1", "-Version", "v1.2.0", "-Sha256Sums", Sums("1.2.0"), "-OutDir", output, "-ReleaseDate", "2026-10-08");
         Assert.True(exit == 0, log);
-        Assert.Equal(["Hiroyura.HexEditor.installer.yaml", "Hiroyura.HexEditor.locale.en-US.yaml", "Hiroyura.HexEditor.locale.ja-JP.yaml", "Hiroyura.HexEditor.yaml"],
+        Assert.Equal(["hiro5791.HexEditor.installer.yaml", "hiro5791.HexEditor.locale.en-US.yaml", "hiro5791.HexEditor.locale.ja-JP.yaml", "hiro5791.HexEditor.yaml"],
             Directory.GetFiles(output).Select(Path.GetFileName).Order(StringComparer.Ordinal));
-        string installer = File.ReadAllText(Path.Combine(output, "Hiroyura.HexEditor.installer.yaml"));
-        Assert.Contains("PackageIdentifier: Hiroyura.HexEditor", installer);
+        string installer = File.ReadAllText(Path.Combine(output, "hiro5791.HexEditor.installer.yaml"));
+        Assert.Contains("PackageIdentifier: hiro5791.HexEditor", installer);
         Assert.Contains("PackageVersion: 1.2.0", installer);
         Assert.Contains("InstallerType: exe", installer);
         Assert.Contains("Scope: user", installer);
@@ -70,10 +70,10 @@ public sealed class PublishingTests : IDisposable
         Assert.DoesNotContain("{{", installer);
         Assert.DoesNotContain("PKG-27", installer);
 
-        string en = File.ReadAllText(Path.Combine(output, "Hiroyura.HexEditor.locale.en-US.yaml"));
+        string en = File.ReadAllText(Path.Combine(output, "hiro5791.HexEditor.locale.en-US.yaml"));
         Assert.Contains("Publisher: Hiroyura", en);
         Assert.Contains("ShortDescription: A hex editor", en);
-        string ja = File.ReadAllText(Path.Combine(output, "Hiroyura.HexEditor.locale.ja-JP.yaml"), Encoding.UTF8);
+        string ja = File.ReadAllText(Path.Combine(output, "hiro5791.HexEditor.locale.ja-JP.yaml"), Encoding.UTF8);
         Assert.Contains("ShortDescription: どんな大きさの", ja);
     }
 
@@ -93,7 +93,7 @@ public sealed class PublishingTests : IDisposable
         string workflow = File.ReadAllText(RepoFile(".github/workflows/winget.yml"));
         Assert.Contains("types: [published]", workflow);
         Assert.Contains("github.event.release.prerelease == false", workflow);
-        Assert.Contains("wingetcreate.exe update Hiroyura.HexEditor", workflow);
+        Assert.Contains("wingetcreate.exe update hiro5791.HexEditor", workflow);
         Assert.Contains("--submit --token $env:WINGET_TOKEN", workflow);
         Assert.Contains("WINGET_TOKEN: ${{ secrets.WINGET_TOKEN }}", workflow);
         Assert.Contains("build/winget-manifests.ps1", workflow);

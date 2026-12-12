@@ -54,7 +54,7 @@ jobs:
           $v = '${{ steps.manifests.outputs.version }}'
           $base = '${{ github.server_url }}/${{ github.repository }}/releases/download/v' + $v
           Invoke-WebRequest https://aka.ms/wingetcreate/latest -OutFile wingetcreate.exe
-          ./wingetcreate.exe update Hiroyura.HexEditor --version $v --urls "$base/HexEditor-$v-x64-Setup.exe|x64" "$base/HexEditor-$v-arm64-Setup.exe|arm64" --submit --token $env:WINGET_TOKEN
+          ./wingetcreate.exe update hiro5791.HexEditor --version $v --urls "$base/HexEditor-$v-x64-Setup.exe|x64" "$base/HexEditor-$v-arm64-Setup.exe|arm64" --submit --token $env:WINGET_TOKEN
           if ($LASTEXITCODE -ne 0) { throw "wingetcreate update failed ($LASTEXITCODE)" }
 
   report-failure:

@@ -1,0 +1,45 @@
+# 配布先の記録
+
+TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や申請をしたら、その都度このファイルを更新する。
+配布先は、同じ作者の TekuTeku File Merge の記録 (`hiro5791/FileMerge` の `docs/DISTRIBUTION.md`) に合わせる。
+
+最終更新: 2026-12-12
+
+## 公開済み
+
+| 場所 | URL | 公開日 | メモ |
+| --- | --- | --- | --- |
+| GitHub Releases | <https://github.com/hiro5791/HexEditor/releases/tag/v0.1.0> | 2026-12-12 | 0.1.0。インストーラ版とポータブル版 (x64・arm64)。ほかの配布先がこのファイルにリンクするので、リリースとタグを消さない。 |
+
+## 申請済み (結果待ち)
+
+| 場所 | 申請日 | 方法 | 次に起きること |
+| --- | --- | --- | --- |
+| Microsoft Store | 2026-12-11 | パートナー センターから 0.1.0 を提出 (23 言語) | 審査に通るとすぐ公開される。URL は <https://apps.microsoft.com/detail/9NF82B7DTVZC>。 |
+
+## まだ申請していない
+
+| 場所 | 方法 |
+| --- | --- |
+| winget | `microsoft/winget-pkgs` への PR。最初の版は手動 ([PKG-27](spec/10-packaging.md))。識別子は `hiro5791.HexEditor`。 |
+| SourceForge | プロジェクトを作り、GitHub のリリースを取り込む。 |
+| AlternativeTo | サイトのフォームから登録する。 |
+| Vector | 作者のページから x64 のポータブル版 (zip) を登録する。 |
+| 窓の杜 | メールで紹介する。 |
+| MajorGeeks | メールで紹介する。 |
+| Softpedia | サイトのフォームから申請する。 |
+| Uptodown | 開発者用のページから申請する。 |
+| FileHorse | 問い合わせフォームから申請する。 |
+| Portable Freeware Collection | 掲示板の投稿で紹介する。 |
+| tekuteku.online | 「自作アプリとツール」のページ (日本語・英語) に追加する。 |
+| GitHub のプロフィール | `hiro5791/hiro5791` の README に追加する。 |
+
+## 候補から外した場所
+
+Ninite、Neowin、gHacks (File Merge でも外した)。
+
+## 申請するときの注意
+
+- 説明書のない zip は Vector などで断られる。ポータブル版の zip には `README.txt` (英語と日本語) と `LICENSE.txt` が入っている。
+- ファイルを選ぶときは、ファイル名を最後まで確かめる (x64 と arm64、版の番号)。
+- 断られたときは、推測で直さず、先にその配布先の公式の説明を読む。

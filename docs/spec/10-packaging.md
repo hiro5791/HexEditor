@@ -1074,7 +1074,7 @@
 **仕様**:
 
 1. winget に登録するのはインストーラ版 (`Setup.exe`、x64 と arm64) とする。インストーラの種類は `exe`、サイレントインストールの引数は Velopack の `Setup.exe` のもの、スコープは `user`。
-2. パッケージの識別子は `Hiroyura.HexEditor`。マニフェストの発行者 (`Publisher`) は `Hiroyura`、パッケージ名 (`PackageName`) は製品名の「TekuTeku Hex Editor」。
+2. パッケージの識別子は `hiro5791.HexEditor` (同じ作者の `hiro5791.FileMerge` と前半をそろえる)。マニフェストの発行者 (`Publisher`) は `Hiroyura`、パッケージ名 (`PackageName`) は製品名の「TekuTeku Hex Editor」。
 3. 最初の版は手動で提出し、2 回目以降は `wingetcreate update --submit` (または同等の GitHub Action) で `microsoft/winget-pkgs` に PR を作る。GitHub のトークンは Secrets の `WINGET_TOKEN`。
 4. プレビュー版は提出しない。
 5. マニフェストの説明 (`ShortDescription`) は英語と日本語を書く。
@@ -1088,7 +1088,7 @@
 **受け入れ基準**:
 
 - [ ] 安定版を公開すると、`microsoft/winget-pkgs` に PR が作られる。
-- [ ] `winget install Hiroyura.HexEditor` で、管理者権限なしにインストールできる。
+- [ ] `winget install hiro5791.HexEditor` で、管理者権限なしにインストールできる。
 - [ ] ARM64 の PC で `winget install` すると ARM64 版が入る。
 
 ## 5. 版とリリースノート

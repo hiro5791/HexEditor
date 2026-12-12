@@ -1,7 +1,7 @@
 # winget のインストーラのマニフェスト (10 の PKG-27 の仕様 1): インストーラ版 (Velopack の Setup.exe)、x64 と arm64、
 # 種類 exe、サイレントインストールは Velopack の --silent、スコープは user (管理者権限なし)。
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
-PackageIdentifier: Hiroyura.HexEditor
+PackageIdentifier: hiro5791.HexEditor
 PackageVersion: {{VERSION}}
 InstallerType: exe
 Scope: user
