@@ -10,16 +10,16 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | 場所 | URL | 公開日 | メモ |
 | --- | --- | --- | --- |
 | GitHub Releases | <https://github.com/hiro5791/HexEditor/releases/tag/v0.1.0> | 2026-12-12 | 0.1.0。インストーラ版とポータブル版 (x64・arm64)。ほかの配布先がこのファイルにリンクするので、リリースとタグを消さない。 |
+| Microsoft Store | <https://apps.microsoft.com/detail/9NF82B7DTVZC> | 2026-12-12 | 0.1.0。2026-12-11 にパートナー センターから提出 (23 言語) し、翌日に審査を通った。 |
 | SourceForge | <https://sourceforge.net/projects/tekuteku-hex/> | 2026-12-12 | GitHub のリリースを自動で取り込む (GitHub Integration の webhook)。説明は英語、画像は 3 枚。ロゴは未登録。 |
-| GitHub のプロフィール | <https://github.com/hiro5791> | 2026-12-12 | `hiro5791/hiro5791` の README の表 (英語・日本語) に載せた。Microsoft Store で公開されたら、Store のリンクを足す。 |
-| tekuteku.online | [日本語](https://tekuteku.online/2026/09/19/%e8%87%aa%e4%bd%9c%e3%82%a2%e3%83%97%e3%83%aa%e3%81%a8%e3%83%84%e3%83%bc%e3%83%ab/)、[英語](https://tekuteku.online/en/2026/09/20/my-apps-and-tools/) | 2026-12-12 | 「自作アプリとツール」のページに載せた。Microsoft Store で公開されたら、「審査中です」(英語は under review) を Store のリンクに直す。 |
+| GitHub のプロフィール | <https://github.com/hiro5791> | 2026-12-12 | `hiro5791/hiro5791` の README の表 (英語・日本語) に載せた。 |
+| tekuteku.online | [日本語](https://tekuteku.online/2026/09/19/%e8%87%aa%e4%bd%9c%e3%82%a2%e3%83%97%e3%83%aa%e3%81%a8%e3%83%84%e3%83%bc%e3%83%ab/)、[英語](https://tekuteku.online/en/2026/09/20/my-apps-and-tools/) | 2026-12-12 | 「自作アプリとツール」のページに載せた。 |
 | Portable Freeware Collection | <https://www.portablefreeware.com/forums/viewtopic.php?t=26982> | 2026-12-12 | 掲示板「Portable Freeware Submission」への投稿 (利用者名 Hiroyura)。一覧への掲載はまだ。質問や指摘が来たら、このトピックで答える。 |
 
 ## 申請済み (結果待ち)
 
 | 場所 | 申請日 | 方法 | 次に起きること |
 | --- | --- | --- | --- |
-| Microsoft Store | 2026-12-11 | パートナー センターから 0.1.0 を提出 (23 言語) | 審査に通るとすぐ公開される。URL は <https://apps.microsoft.com/detail/9NF82B7DTVZC>。 |
 | winget | 2026-12-12 | `microsoft/winget-pkgs` への PR <https://github.com/microsoft/winget-pkgs/pull/504091> (識別子 `hiro5791.HexEditor`、0.1.0)。最初の版なので手動 ([PKG-27](spec/10-packaging.md)) | 自動の検査は合格 (2026-12-12)。担当者 (ボランティア) の承認待ち。取り込まれると `winget install hiro5791.HexEditor` で入る。質問や指摘が来たら PR で答える。 |
 | AlternativeTo | 2026-12-12 | サイトのフォームから申請 (無料の審査)。似たアプリは HxD、ImHex、010 Editor、WinHex | 審査待ち。承認されるまで、ページは申請した本人にしか見えない。無料の審査は数千件待ちで、時期は約束されていない (有料の優先審査は使っていない)。URL は <https://alternativeto.net/software/tekuteku-hex-editor/>。 |
 | Vector | 2026-12-12 | 作者 PA051551、ソフト SE530296、ファイル PS793755 = `HexEditor-0.1.0-x64.zip` (121,080,055 バイト、MD5 0e69b5d1a0bb44cb0785cfee2793e73a)。GitHub の x64 ポータブル版 0.1.0 の `README.txt` だけを、取り扱い種別・動作環境・連絡先を足したものに替えた | 「公開依頼中」。確認に 5 営業日ほどかかる。 |

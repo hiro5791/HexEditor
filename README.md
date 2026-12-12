@@ -20,7 +20,7 @@ A hex editor for Windows. It opens, shows, edits, searches and saves files and d
 | --- | --- |
 | 普通にインストールしたい (おすすめ) | `HexEditor-<版>-x64-Setup.exe` |
 | インストールせずに使いたい (USB メモリなど) | `HexEditor-<版>-x64-portable.zip` |
-| SmartScreen の警告なしにインストールしたい | Microsoft Store 版 (公開の準備中) |
+| SmartScreen の警告なしにインストールしたい | [Microsoft Store 版](https://apps.microsoft.com/detail/9NF82B7DTVZC) |
 
 ARM の PC では `x64` の代わりに `arm64` を選んでください。32 bit の Windows には対応していません。動作環境は Windows 10 (1809) 以降です。
 
@@ -65,7 +65,7 @@ Choose a file from [GitHub Releases](https://github.com/hiro5791/HexEditor/relea
 | --- | --- |
 | Install it normally (recommended) | `HexEditor-<version>-x64-Setup.exe` |
 | Use it without installing (USB drive and so on) | `HexEditor-<version>-x64-portable.zip` |
-| Install without the SmartScreen warning | Microsoft Store version (coming soon) |
+| Install without the SmartScreen warning | [Microsoft Store version](https://apps.microsoft.com/detail/9NF82B7DTVZC) |
 
 On an ARM PC, choose `arm64` instead of `x64`. 32-bit Windows is not supported. Requires Windows 10 (1809) or later.
 
