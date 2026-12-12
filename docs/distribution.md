@@ -23,12 +23,12 @@ TekuTeku Hex Editor を公開・申請した場所と、その状況。公開や
 | 窓の杜 | 2026-12-12 | 開発者用のアドレスから、編集部に紹介のメールを送った (日本語) | 返信や掲載があれば記録する。掲載されるかは編集部が決める。 |
 | MajorGeeks | 2026-12-12 | 開発者用のアドレスから、紹介のメールを送った (英語) | 返信や掲載があれば記録する。掲載されるかは先方が決める。 |
 | FileHorse | 2026-12-12 | [問い合わせフォーム](https://www.filehorse.com/contact/)から、[申請の案内](https://www.filehorse.com/submit/)にある項目を書いて送った (0.1.0 のインストーラ版とポータブル版のリンク) | 担当者の試用と VirusTotal の検査がある。時期は示されていない。 |
+| Uptodown | 2026-12-12 | 開発者用のページ (組織 Hiroyura)、アプリ ID 1001012861。GitHub の x64 インストーラ版 0.1.0 の URL、英語の説明、画像 3 枚。分類は Disc/Files | 「Pending revision」(編集部の確認待ち)。数日かかる。[掲載の基準](https://support.uptodown.com/hc/en-us/articles/360052792972)で断られた場合、同じ内容での再審査はない。 |
 
 ## まだ申請していない
 
 | 場所 | 方法 |
 | --- | --- |
-| Uptodown | 開発者用のページから申請する。 |
 | Portable Freeware Collection | 掲示板の投稿で紹介する。 |
 | tekuteku.online | 「自作アプリとツール」のページ (日本語・英語) に追加する。 |
 | GitHub のプロフィール | `hiro5791/hiro5791` の README に追加する。 |
