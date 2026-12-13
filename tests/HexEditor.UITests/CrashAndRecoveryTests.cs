@@ -126,13 +126,13 @@ public sealed class CrashAndRecoveryTests
         AppSession app = await ctx.StartAsync(new AppOptions { Files = [path], Hooks = hooks });
 
         // 1. 0x10 に DE AD BE EF を挿入し、0x2000 を 77 に上書きして、カーソルを 0x2000 に置く。
-        await EditAsync(app);
+        DateTime edited = await EditAsync(app);
         byte[] expected = [.. original[..0x10], 0xDE, 0xAD, 0xBE, 0xEF, .. original[0x10..]];
         expected[0x2000] = 0x77;
         Assert.Equal(expected, await app.BytesAsync(0, expected.Length));
 
         // 2. 定期の書き出しを待って、強制終了する。
-        await WaitForRecoveryDataAsync(app);
+        await WaitForRecoveryDataAsync(app, edited);
         app.Kill();
 
         // 3. 同じ設定フォルダで起動すると、復旧の画面に表示名・パス・保存日時・変更の量と「復旧する」「破棄」「あとで」が出る。
@@ -172,8 +172,8 @@ public sealed class CrashAndRecoveryTests
         string path = ctx.CopyTestData("TD-SEQ-1M", "seq.bin");
         var hooks = new JsonObject { ["recoveryIntervalSeconds"] = 2 };
         AppSession app = await ctx.StartAsync(new AppOptions { Files = [path], Hooks = hooks });
-        await EditAsync(app);
-        await WaitForRecoveryDataAsync(app);
+        DateTime edited = await EditAsync(app);
+        await WaitForRecoveryDataAsync(app, edited);
         app.Kill();
 
         // 1. 起動する前に、元のファイルのオフセット 0x80000 を書き換える (更新日時が変わる)。
@@ -255,7 +255,13 @@ public sealed class CrashAndRecoveryTests
     });
 
     /// <summary>0x10 に DE AD BE EF を挿入し、0x2000 を 77 に上書きして、カーソルを 0x2000 に置く。</summary>
-    private static async Task EditAsync(AppSession app)
+    /// <summary>
+    /// 0x10 に DE AD BE EF を挿入し、0x2000 を 77 に上書きして、カーソルを 0x2000 に置く。最後の編集の直前の時刻を返す。
+    /// 復旧用データは内容が変わったときだけ書かれ、カーソルの移動だけでは書かれない (ENG-27 の仕様 1)。77 の入力の直後 (カーソルは 0x2001) に
+    /// 定期の書き出しが重なると、カーソルを戻しても記録は 0x2001 のまま残る (CI の run 48953340607)。そこで、カーソルが 0x2000 に
+    /// 来るのと内容が決まるのが同時になるように、最後に 1 バイト挿入して Backspace で消す。
+    /// </summary>
+    private static async Task<DateTime> EditAsync(AppSession app)
     {
         await app.GoToAsync(0x10);
         await app.KeyAsync("Insert");
@@ -264,32 +270,37 @@ public sealed class CrashAndRecoveryTests
         await app.GoToAsync(0x2000);
         await app.TypeAsync("77");
         await app.GoToAsync(0x2000);
-        Assert.False((await app.DocumentAsync())["insertMode"]!.GetValue<bool>());
+        await app.KeyAsync("Insert");
+        await app.TypeAsync("00");
+        DateTime lastEdit = DateTime.UtcNow;
+        await app.KeyAsync("Back");
+        await app.KeyAsync("Insert");
+        JsonObject doc = await app.DocumentAsync();
+        Assert.False(doc["insertMode"]!.GetValue<bool>());
+        Assert.Equal(0x2000, doc["cursor"]!.GetValue<long>());
+        return lastEdit;
     }
 
     /// <summary>
-    /// <see cref="EditAsync"/> の 2 つの編集 (4 バイトの挿入と 1 バイトの上書き) をすべて含む復旧用データが書かれるまで待つ。
-    /// 書き出しは 2 秒ごとなので、編集の途中 (挿入だけ) の書き出しがあっても、それでは待ち終えない (混んだランナーでは編集に数秒かかる)。
+    /// <see cref="EditAsync"/> の最後の編集より後に、その結果 (変更の量は 4 バイトの挿入と 1 バイトの上書きの 5) が書かれるまで待つ。
+    /// 書き出しは 2 秒ごとなので、編集の途中の書き出しがあっても、それでは待ち終えない (混んだランナーでは編集に数秒かかる)。
     /// </summary>
-    private static Task WaitForRecoveryDataAsync(AppSession app) =>
-        app.WaitUntilAsync(() => Task.FromResult(RecoveryStates(app.RecoveryFolder).Any(s => ChangedBytes(s) >= 5)), TimeSpan.FromSeconds(20), "the recovery data");
+    private static Task WaitForRecoveryDataAsync(AppSession app, DateTime lastEdit) =>
+        app.WaitUntilAsync(() => Task.FromResult(RecoveryStates(app.RecoveryFolder).Any(s => IsFinalState(s, lastEdit))), TimeSpan.FromSeconds(20), "the recovery data");
 
-    /// <summary>state.json の変更の量 (ChangedBytes。読めなければ -1。書き換えの途中のことがある)。</summary>
-    private static long ChangedBytes(string statePath)
+    /// <summary>state.json が最後の編集の後の状態か (読めなければ false。書き換えの途中のことがある)。</summary>
+    private static bool IsFinalState(string statePath, DateTime lastEdit)
     {
         try
         {
-            if (JsonNode.Parse(File.ReadAllText(statePath)) is JsonObject state
-                && state.FirstOrDefault(p => string.Equals(p.Key, "ChangedBytes", StringComparison.OrdinalIgnoreCase)).Value is { } value)
-            {
-                return value.GetValue<long>();
-            }
+            return JsonNode.Parse(File.ReadAllText(statePath)) is JsonObject state
+                && state["ChangedBytes"]!.GetValue<long>() == 5
+                && state["SavedAtUtc"]!.GetValue<DateTime>() >= lastEdit;
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException)
         {
+            return false;
         }
-
-        return -1;
     }
 
     private static async Task<AutomationElement> WaitForRecoveryDialogAsync(AppSession app)
