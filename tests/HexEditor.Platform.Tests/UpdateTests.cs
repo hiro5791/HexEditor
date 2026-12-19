@@ -123,8 +123,9 @@ public sealed class UpdateTests : IDisposable
         UpdateCheckResult result = await service.CheckAsync(manual: true);
         Assert.Equal(UpdateCheckOutcome.Failed, result.Outcome);
         Assert.Equal(UpdateFailure.NoConnection, result.Failure);
-        // 15 秒は要求が届いてから取り消されるまでで測る (遅い環境の起動の時間を含めない)。
-        Assert.InRange(_feed.HangDuration, TimeSpan.FromSeconds(14), TimeSpan.FromSeconds(16));
+        // 15 秒は要求が届いてから取り消されるまでで測る (遅い環境の起動の時間を含めない)。上限は、混んだ CI のランナーで取り消しが
+        // 届くのが遅れる分を見込む (arm64 のランナーで 16.3 秒。CI の run 50387129618)。短すぎないことは下限で確かめる。
+        Assert.InRange(_feed.HangDuration, TimeSpan.FromSeconds(14), TimeSpan.FromSeconds(20));
         UpdateMessage message = UpdatePresentation.ForCheck(result, service.Current, service.Kind)!;
         Assert.Equal("Update_Failed", message.MessageKey);
         Assert.Equal(["Update_Reason_NoConnection"], message.Arguments);
