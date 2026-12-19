@@ -574,8 +574,16 @@ if ($TestZip) {
         $app = Expand-TestBuild (Join-Path $WorkDir 'import')
         $a = Start-TestApp -Exe (Join-Path $app 'HexEditor.exe')
         try {
-            $offer = Send-TestCommand $a 'importFromOtherDistribution'
-            Assert-True (@($offer.buttons | Where-Object { $_.id -eq 'Start_ImportFrom_Installer' }).Count -eq 1) 'no import button on the start page'
+            # The button is added while the app starts. Ask again for a while instead of once (CI run 50387129618 saw no
+            # button), and show what the app reported if it never appears.
+            $offer = $null
+            $deadline = [DateTime]::UtcNow.AddSeconds(15)
+            do {
+                $offer = Send-TestCommand $a 'importFromOtherDistribution'
+                if (@($offer.buttons | Where-Object { $_.id -eq 'Start_ImportFrom_Installer' }).Count -eq 1) { break }
+                Start-Sleep -Milliseconds 500
+            } while ([DateTime]::UtcNow -lt $deadline)
+            Assert-True (@($offer.buttons | Where-Object { $_.id -eq 'Start_ImportFrom_Installer' }).Count -eq 1) "no import button on the start page: $($offer | ConvertTo-Json -Compress -Depth 5)"
             [void](Send-TestCommand $a 'invoke' @{ id = 'Start_ImportFrom_Installer' })
             # The dialog of PKG-31 spec 2: settings and key bindings are on by default; "Import".
             # Wait until the dialog's buttons exist ('ready'): ShowAsync opens the popup at once ('count'), but the template
