@@ -33,8 +33,21 @@ public sealed class ViewMiscTests
         JsonObject render = await app.RenderAsync();
         (double X, double Y) point = CellPoint(render, 0x1F4F);
 
-        // 2. 300 ms ではまだ出ない。
-        Assert.False((await HoverAsync(app, point, 300))["open"]!.GetValue<bool>());
+        // 2. 300 ms ではまだ出ない。混んだ CI のランナーでは、マウスを移してから状態を読むまでに 500 ms を超えることがあり、そのときは
+        // 出ていて正しい (CI の run 50925428405)。450 ms 以内に読めたときだけ確かめ、読めなければセルを離れてやり直す (最大 5 回)。
+        (double X, double Y) away = CellPoint(render, 0x1F00);
+        for (int attempt = 0; attempt < 5; attempt++)
+        {
+            await PointerAsync(app, "move", away);
+            await Task.Delay(200);
+            var watch = System.Diagnostics.Stopwatch.StartNew();
+            bool open = (await HoverAsync(app, point, 300))["open"]!.GetValue<bool>();
+            if (watch.ElapsedMilliseconds <= 450)
+            {
+                Assert.False(open);
+                break;
+            }
+        }
 
         // 3. 合計 700 ms で出る。
         await Task.Delay(400);
