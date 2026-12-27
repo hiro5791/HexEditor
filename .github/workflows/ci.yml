@@ -674,9 +674,12 @@ jobs:
           test "$(head -c 3 SHA256SUMS | xxd -p)" != "efbbbf"
           ! grep -q $'\r' SHA256SUMS
 
+  # Intel の Mac で動かす。arm64 の Mac (macos-latest) は混んでいて、ジョブが始まる前に打ち切られることがあった
+  # (「The job was not acquired by Runner」、2026-12-15・12-23・12-27)。確かめる shasum は同じ。
+  # macos-15-intel は 2027 年の秋ごろに提供が終わる予定なので、その前に変える。
   checksum-interop-macos:
     needs: checksum-interop-create
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 10
     steps:
       - uses: actions/download-artifact@v4
